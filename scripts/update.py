@@ -157,9 +157,18 @@ def us_universe() -> dict[str, dict]:
 
 
 def eu_universe() -> dict[str, dict]:
-    df = pd.read_csv(DATA / "universe_eu.csv", dtype=str, comment="#")
-    return {r["ticker"].strip(): {"name": None, "exchange": r["exchange"].strip()}
+    df = pd.read_csv(DATA / "universe_eu.csv", dtype=str, comment="#", keep_default_na=False)
+    return {r["ticker"].strip(): {"name": (r.get("name") or "").strip() or None, "exchange": r["exchange"].strip()}
             for _, r in df.iterrows() if isinstance(r["ticker"], str)}
+
+
+def write_ticker_list(universe: dict, meta: dict):
+    """data/tickers.json – všechny akcie z univerza pro našeptávání ve formuláři nákupu."""
+    rows = []
+    for t, u in sorted(universe.items()):
+        name = meta.get(t, {}).get("name") or u.get("name") or t
+        rows.append([t, name, ccy_of(t)])
+    save_json(DATA / "tickers.json", {"updated": str(date.today()), "fields": ["ticker", "name", "currency"], "rows": rows})
 
 
 # ---------------------------------------------------------------- prices
@@ -604,8 +613,9 @@ def main():
     fx_now = {c: float(fx[c].dropna().iloc[-1]) for c in fx.columns}
 
     # 1–2) výběr propadů a růstů
+    universe = {**us_universe(), **eu_universe()}
+    write_ticker_list(universe, meta)
     if todo:
-        universe = {**us_universe(), **eu_universe()}
         start = min(todo) - timedelta(days=7 + 40)
         close, vol = download_prices(list(universe), start, last, cfg)
         log.info("Staženo cen: %d tickerů", close.shape[1])

@@ -1,7 +1,15 @@
 /* Propadlíci – statický frontend. Čte jen data/*.json a localStorage. */
 "use strict";
 
-const D = { weeks: null, market: null, calendar: null, fx: null, prices: null, config: null };
+const D = { weeks: null, market: null, calendar: null, fx: null, prices: null, config: null, tickers: null };
+let TICKERS = null; // Map ticker -> {name, currency}
+function tickerMap() {
+  if (!TICKERS) {
+    TICKERS = new Map();
+    (D.tickers?.rows || []).forEach(([t, name, currency]) => TICKERS.set(t, { name, currency }));
+  }
+  return TICKERS;
+}
 const LS_KEY = "propadlici.nakupy.v1";
 const LS_SIM = "propadlici.simulace.v1";
 let charts = [];
@@ -39,9 +47,9 @@ async function getJSON(path) {
   } catch { return null; }
 }
 async function loadAll() {
-  const [weeks, market, calendar, fx, prices, config] = await Promise.all(
-    ["data/weeks.json", "data/market.json", "data/calendar.json", "data/fx.json", "data/prices.json", "config.json"].map(getJSON));
-  Object.assign(D, { weeks, market, calendar, fx, prices, config });
+  const [weeks, market, calendar, fx, prices, config, tickers] = await Promise.all(
+    ["data/weeks.json", "data/market.json", "data/calendar.json", "data/fx.json", "data/prices.json", "config.json", "data/tickers.json"].map(getJSON));
+  Object.assign(D, { weeks, market, calendar, fx, prices, config, tickers });
 }
 const allWeeks = () => (D.weeks?.weeks || []);
 const allPicks = () => allWeeks().flatMap((w) => [
@@ -86,7 +94,8 @@ function priceAtFrom(series, iso) {
 function tickerInfo(ticker) {
   const t = D.prices?.tickers?.[ticker];
   const p = allPicks().find((x) => x.ticker === ticker);
-  return { name: t?.name || p?.name || ticker, currency: t?.currency || p?.currency || guessCcy(ticker) };
+  const u = tickerMap().get(ticker);
+  return { name: t?.name || p?.name || u?.name || ticker, currency: t?.currency || p?.currency || u?.currency || guessCcy(ticker) };
 }
 function guessCcy(t) {
   const m = { L: "GBP", DE: "EUR", PA: "EUR", AS: "EUR", MI: "EUR", MC: "EUR", BR: "EUR", LS: "EUR", IR: "EUR", VI: "EUR", HE: "EUR", SW: "CHF", ST: "SEK", CO: "DKK", OL: "NOK", WA: "PLN", PR: "CZK" };
@@ -563,13 +572,16 @@ function renderSimulace(root) {
 /* ------------------------------------------------------------ stránka: Moje nákupy */
 function renderNakupy(root, params) {
   const list = loadPurchases().map(evalPosition);
-  const tickers = [...new Set([...allPicks().map((p) => p.ticker), ...Object.keys(D.prices?.tickers || {})])].sort();
+  const names = new Map(tickerMap());
+  allPicks().forEach((p) => names.set(p.ticker, { name: p.name, currency: p.currency }));
+  Object.entries(D.prices?.tickers || {}).forEach(([t, x]) => { if (!names.has(t)) names.set(t, { name: x.name, currency: x.currency }); });
+  const tickers = [...names.keys()].sort();
   const pre = Object.fromEntries(params);
   root.innerHTML = `<h1>Moje nákupy</h1>
     <div class="card"><h3 style="font-size:1rem">Nový nákup</h3>
     <form id="buy-form" class="form" autocomplete="off">
-      <label>Ticker<input name="ticker" list="tick-list" required value="${esc(pre.ticker || "")}" placeholder="např. AAPL, SAP.DE"></label>
-      <datalist id="tick-list">${tickers.map((t) => `<option value="${esc(t)}">${esc(tickerInfo(t).name)}</option>`).join("")}</datalist>
+      <label class="wide ac-wrap">Akcie (ticker nebo název)<input name="ticker" required value="${esc(pre.ticker || "")}" placeholder="např. Nvidia, NVDA, SAP, ČEZ" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="ac-list">
+        <div class="ac-list" id="ac-list" role="listbox" hidden></div></label>
       <label>Datum<input name="date" type="date" required value="${esc(pre.date || todayIso())}"></label>
       <label>Cena za kus<input name="price" type="number" step="any" min="0" required value="${esc(pre.price || "")}"></label>
       <label>Měna<select name="currency">${Object.keys(CCY_SYM).map((c) => `<option ${c === (pre.ccy || "USD") ? "selected" : ""}>${c}</option>`).join("")}</select></label>
@@ -578,7 +590,9 @@ function renderNakupy(root, params) {
       <label>Poplatek (€)<input name="fee" type="number" step="any" min="0" value="0"></label>
       <label class="wide">Poznámka<input name="note" maxlength="200"></label>
       <button class="primary" type="submit">Přidat nákup</button>
-    </form></div>
+    </form>
+    <p class="muted small" style="margin:0">Akcie, které aplikace zatím nesleduje (třeba starší nákupy), nemají aktuální cenu. Po přidání klikni dole na
+      <b>Exportovat</b>, nahraj <code>watchlist.json</code> do složky <code>data/</code> v repu a spusť workflow – od té doby se jejich cena stahuje.</p></div>
 
     <h2>Otevřené pozice</h2><div id="open-box"></div>
     <h2>Uzavřené pozice</h2><div id="closed-box"></div>
@@ -590,6 +604,7 @@ function renderNakupy(root, params) {
       <label class="check"><span>Importovat zálohu</span><input type="file" id="file-import" accept="application/json,.json"></label></div></div>`;
 
   const form = $("#buy-form");
+  setupTickerSearch(form.ticker, $("#ac-list"), tickers, names);
   form.ticker.addEventListener("change", () => {
     const t = form.ticker.value.trim().toUpperCase();
     form.currency.value = tickerInfo(t).currency;
@@ -608,8 +623,10 @@ function renderNakupy(root, params) {
       if (!r) return alert("Chybí kurz měny – zadej počet kusů.");
       qty = (amount * r) / price;
     }
+    const tk = fd.ticker.trim().toUpperCase();
+    if (!names.has(tk) && !confirm(`Ticker „${tk}“ v seznamu není. Zkontroluj formát Yahoo (např. NVDA, SAP.DE, CEZ.PR). Přesto přidat?`)) return;
     const all = loadPurchases();
-    all.push({ id: Date.now().toString(36), ticker: fd.ticker.trim().toUpperCase(), date: fd.date, price, currency: fd.currency, qty, fee: Number(fd.fee) || 0, note: fd.note || "" });
+    all.push({ id: Date.now().toString(36), ticker: tk, date: fd.date, price, currency: fd.currency, qty, fee: Number(fd.fee) || 0, note: fd.note || "" });
     savePurchases(all);
     history.replaceState(null, "", "#nakupy");
     route();
@@ -656,6 +673,46 @@ function renderNakupy(root, params) {
   }));
   $("#btn-export").onclick = exportData;
   $("#file-import").onchange = (e) => importData(e.target.files[0]);
+}
+/* našeptávač akcií: hledá v tickeru (od začátku) i v názvu (kdekoli), bez ohledu na diakritiku */
+const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function setupTickerSearch(input, box, tickers, names) {
+  const index = tickers.map((t) => ({ t, name: names.get(t)?.name || t, nt: norm(t), nn: norm(names.get(t)?.name) }));
+  let items = [], active = -1;
+  const close = () => { box.hidden = true; active = -1; input.setAttribute("aria-expanded", "false"); };
+  const choose = (i) => {
+    if (!items[i]) return;
+    input.value = items[i].t;
+    close();
+    input.dispatchEvent(new Event("change"));
+  };
+  const show = () => {
+    const q = norm(input.value.trim());
+    if (!q) return close();
+    const score = (x) => (x.nt === q ? 0 : x.nt.startsWith(q) ? 1 : x.nn.startsWith(q) ? 2 : x.nn.includes(q) ? 3 : 9);
+    items = index.map((x) => ({ ...x, s: score(x) })).filter((x) => x.s < 9)
+      .sort((a, b) => a.s - b.s || a.t.length - b.t.length || a.t.localeCompare(b.t)).slice(0, 12);
+    active = -1;
+    if (!items.length) {
+      box.innerHTML = `<div class="ac-empty">Nic nenalezeno – zkus ticker ve formátu Yahoo (např. NVDA, SAP.DE, CEZ.PR).</div>`;
+    } else {
+      box.innerHTML = items.map((x, i) => `<div class="ac-item" role="option" data-i="${i}"><b>${esc(x.t)}</b> <span class="muted">${esc(x.name)}</span></div>`).join("");
+    }
+    box.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+  };
+  const mark = () => box.querySelectorAll(".ac-item").forEach((el, i) => el.classList.toggle("active", i === active));
+  input.addEventListener("input", show);
+  input.addEventListener("focus", () => { if (input.value) show(); });
+  input.addEventListener("keydown", (e) => {
+    if (box.hidden) return;
+    if (e.key === "ArrowDown") { active = Math.min(active + 1, items.length - 1); mark(); e.preventDefault(); }
+    else if (e.key === "ArrowUp") { active = Math.max(active - 1, 0); mark(); e.preventDefault(); }
+    else if (e.key === "Enter" && items.length) { choose(active >= 0 ? active : 0); e.preventDefault(); }
+    else if (e.key === "Escape") close();
+  });
+  box.addEventListener("mousedown", (e) => { const el = e.target.closest(".ac-item"); if (el) { e.preventDefault(); choose(+el.dataset.i); } });
+  input.addEventListener("blur", () => setTimeout(close, 100));
 }
 function download(name, obj) {
   const a = document.createElement("a");

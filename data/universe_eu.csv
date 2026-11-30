@@ -1,594 +1,594 @@
-ticker,exchange
-AZN.L,Londýn
-SHEL.L,Londýn
-HSBA.L,Londýn
-ULVR.L,Londýn
-BP.L,Londýn
-GSK.L,Londýn
-RIO.L,Londýn
-REL.L,Londýn
-DGE.L,Londýn
-BATS.L,Londýn
-LSEG.L,Londýn
-GLEN.L,Londýn
-NG.L,Londýn
-BARC.L,Londýn
-LLOY.L,Londýn
-CPG.L,Londýn
-RR.L,Londýn
-AAL.L,Londýn
-NWG.L,Londýn
-PRU.L,Londýn
-BA.L,Londýn
-EXPN.L,Londýn
-VOD.L,Londýn
-TSCO.L,Londýn
-AHT.L,Londýn
-HLN.L,Londýn
-IMB.L,Londýn
-SSE.L,Londýn
-STAN.L,Londýn
-LGEN.L,Londýn
-AV.L,Londýn
-III.L,Londýn
-SGRO.L,Londýn
-BT-A.L,Londýn
-ABF.L,Londýn
-SMIN.L,Londýn
-WPP.L,Londýn
-IHG.L,Londýn
-SN.L,Londýn
-SPX.L,Londýn
-CRDA.L,Londýn
-NXT.L,Londýn
-BNZL.L,Londýn
-KGF.L,Londýn
-SBRY.L,Londýn
-MKS.L,Londýn
-ITRK.L,Londýn
-RKT.L,Londýn
-RMV.L,Londýn
-AUTO.L,Londýn
-HLMA.L,Londýn
-INF.L,Londýn
-ENT.L,Londýn
-WTB.L,Londýn
-BRBY.L,Londýn
-JD.L,Londýn
-PSN.L,Londýn
-BDEV.L,Londýn
-TW.L,Londýn
-PSON.L,Londýn
-SDR.L,Londýn
-MNG.L,Londýn
-ADM.L,Londýn
-HIK.L,Londýn
-CNA.L,Londýn
-UU.L,Londýn
-SVT.L,Londýn
-DCC.L,Londýn
-IMI.L,Londýn
-WEIR.L,Londýn
-MNDI.L,Londýn
-ANTO.L,Londýn
-FRES.L,Londýn
-EDV.L,Londýn
-BKG.L,Londýn
-LAND.L,Londýn
-BLND.L,Londýn
-SMT.L,Londýn
-ICG.L,Londýn
-HL.L,Londýn
-PHNX.L,Londýn
-BEZ.L,Londýn
-HSX.L,Londýn
-DPLM.L,Londýn
-CCH.L,Londýn
-AAF.L,Londýn
-RTO.L,Londýn
-BME.L,Londýn
-IAG.L,Londýn
-EZJ.L,Londýn
-OCDO.L,Londýn
-JMAT.L,Londýn
-BAB.L,Londýn
-QQ.L,Londýn
-SAP.DE,Xetra
-SIE.DE,Xetra
-ALV.DE,Xetra
-DTE.DE,Xetra
-MBG.DE,Xetra
-BMW.DE,Xetra
-VOW3.DE,Xetra
-BAS.DE,Xetra
-BAYN.DE,Xetra
-MUV2.DE,Xetra
-DBK.DE,Xetra
-ADS.DE,Xetra
-IFX.DE,Xetra
-DB1.DE,Xetra
-RWE.DE,Xetra
-EOAN.DE,Xetra
-DHL.DE,Xetra
-HEN3.DE,Xetra
-MRK.DE,Xetra
-BEI.DE,Xetra
-CON.DE,Xetra
-HEI.DE,Xetra
-MTX.DE,Xetra
-RHM.DE,Xetra
-SY1.DE,Xetra
-VNA.DE,Xetra
-FRE.DE,Xetra
-FME.DE,Xetra
-SHL.DE,Xetra
-ENR.DE,Xetra
-PAH3.DE,Xetra
-P911.DE,Xetra
-CBK.DE,Xetra
-HNR1.DE,Xetra
-ZAL.DE,Xetra
-PUM.DE,Xetra
-QIA.DE,Xetra
-SRT3.DE,Xetra
-HFG.DE,Xetra
-LEG.DE,Xetra
-TLX.DE,Xetra
-TKA.DE,Xetra
-LHA.DE,Xetra
-BOSS.DE,Xetra
-EVK.DE,Xetra
-KGX.DE,Xetra
-G1A.DE,Xetra
-NEM.DE,Xetra
-AIXA.DE,Xetra
-DHER.DE,Xetra
-TMV.DE,Xetra
-AFX.DE,Xetra
-NDA.DE,Xetra
-KBX.DE,Xetra
-1COV.DE,Xetra
-BNR.DE,Xetra
-WCH.DE,Xetra
-FRA.DE,Xetra
-TUI1.DE,Xetra
-HOT.DE,Xetra
-R3NK.DE,Xetra
-HAG.DE,Xetra
-RAA.DE,Xetra
-EVD.DE,Xetra
-TEG.DE,Xetra
-GXI.DE,Xetra
-LXS.DE,Xetra
-JUN3.DE,Xetra
-SDF.DE,Xetra
-BC8.DE,Xetra
-DWNI.DE,Xetra
-MC.PA,Paříž
-OR.PA,Paříž
-TTE.PA,Paříž
-SAN.PA,Paříž
-AIR.PA,Paříž
-SU.PA,Paříž
-AI.PA,Paříž
-RMS.PA,Paříž
-EL.PA,Paříž
-BNP.PA,Paříž
-CS.PA,Paříž
-DG.PA,Paříž
-SAF.PA,Paříž
-KER.PA,Paříž
-RI.PA,Paříž
-BN.PA,Paříž
-ACA.PA,Paříž
-GLE.PA,Paříž
-ENGI.PA,Paříž
-CAP.PA,Paříž
-VIE.PA,Paříž
-ORA.PA,Paříž
-SGO.PA,Paříž
-DSY.PA,Paříž
-HO.PA,Paříž
-LR.PA,Paříž
-PUB.PA,Paříž
-ML.PA,Paříž
-RNO.PA,Paříž
-EN.PA,Paříž
-VIV.PA,Paříž
-AC.PA,Paříž
-ERF.PA,Paříž
-STMPA.PA,Paříž
-BIM.PA,Paříž
-SW.PA,Paříž
-URW.PA,Paříž
-TEP.PA,Paříž
-AMUN.PA,Paříž
-BVI.PA,Paříž
-EDEN.PA,Paříž
-GET.PA,Paříž
-ALO.PA,Paříž
-FGR.PA,Paříž
-RXL.PA,Paříž
-SK.PA,Paříž
-DIM.PA,Paříž
-FR.PA,Paříž
-UBI.PA,Paříž
-COFA.PA,Paříž
-IPN.PA,Paříž
-RCO.PA,Paříž
-NEX.PA,Paříž
-SPIE.PA,Paříž
-ELIS.PA,Paříž
-ASML.AS,Amsterdam
-INGA.AS,Amsterdam
-PRX.AS,Amsterdam
-AD.AS,Amsterdam
-HEIA.AS,Amsterdam
-PHIA.AS,Amsterdam
-ADYEN.AS,Amsterdam
-WKL.AS,Amsterdam
-ASM.AS,Amsterdam
-BESI.AS,Amsterdam
-AKZA.AS,Amsterdam
-KPN.AS,Amsterdam
-NN.AS,Amsterdam
-ABN.AS,Amsterdam
-RAND.AS,Amsterdam
-IMCD.AS,Amsterdam
-UMG.AS,Amsterdam
-EXO.AS,Amsterdam
-MT.AS,Amsterdam
-AGN.AS,Amsterdam
-HEIO.AS,Amsterdam
-ASRNL.AS,Amsterdam
-JDEP.AS,Amsterdam
-AALB.AS,Amsterdam
-SBMO.AS,Amsterdam
-FUR.AS,Amsterdam
-CRBN.AS,Amsterdam
-VPK.AS,Amsterdam
-INPST.AS,Amsterdam
-ALLFG.AS,Amsterdam
-BAMNB.AS,Amsterdam
-OCI.AS,Amsterdam
-ENEL.MI,Milán
-ISP.MI,Milán
-UCG.MI,Milán
-ENI.MI,Milán
-RACE.MI,Milán
-STLAM.MI,Milán
-G.MI,Milán
-STMMI.MI,Milán
-PRY.MI,Milán
-TIT.MI,Milán
-MONC.MI,Milán
-MB.MI,Milán
-BMED.MI,Milán
-CPR.MI,Milán
-LDO.MI,Milán
-TRN.MI,Milán
-SRG.MI,Milán
-TEN.MI,Milán
-PST.MI,Milán
-FBK.MI,Milán
-AMP.MI,Milán
-HER.MI,Milán
-A2A.MI,Milán
-IG.MI,Milán
-REC.MI,Milán
-BAMI.MI,Milán
-BPE.MI,Milán
-BGN.MI,Milán
-DIA.MI,Milán
-INW.MI,Milán
-NEXI.MI,Milán
-IVG.MI,Milán
-UNI.MI,Milán
-PIRC.MI,Milán
-AZM.MI,Milán
-ERG.MI,Milán
-BZU.MI,Milán
-SAN.MC,Madrid
-BBVA.MC,Madrid
-ITX.MC,Madrid
-IBE.MC,Madrid
-CABK.MC,Madrid
-TEF.MC,Madrid
-REP.MC,Madrid
-AMS.MC,Madrid
-FER.MC,Madrid
-AENA.MC,Madrid
-CLNX.MC,Madrid
-ELE.MC,Madrid
-NTGY.MC,Madrid
-GRF.MC,Madrid
-ACS.MC,Madrid
-SAB.MC,Madrid
-BKT.MC,Madrid
-MAP.MC,Madrid
-RED.MC,Madrid
-ENG.MC,Madrid
-MRL.MC,Madrid
-LOG.MC,Madrid
-ANA.MC,Madrid
-COL.MC,Madrid
-VIS.MC,Madrid
-CIE.MC,Madrid
-IDR.MC,Madrid
-ACX.MC,Madrid
-SCYR.MC,Madrid
-UNI.MC,Madrid
-FDR.MC,Madrid
-MEL.MC,Madrid
-ROVI.MC,Madrid
-NESN.SW,Curych
-ROG.SW,Curych
-NOVN.SW,Curych
-UBSG.SW,Curych
-ZURN.SW,Curych
-ABBN.SW,Curych
-CFR.SW,Curych
-SIKA.SW,Curych
-LONN.SW,Curych
-ALC.SW,Curych
-GIVN.SW,Curych
-HOLN.SW,Curych
-PGHN.SW,Curych
-SREN.SW,Curych
-SCMN.SW,Curych
-GEBN.SW,Curych
-SLHN.SW,Curych
-SOON.SW,Curych
-STMN.SW,Curych
-LOGN.SW,Curych
-KNIN.SW,Curych
-SGSN.SW,Curych
-BALN.SW,Curych
-BAER.SW,Curych
-VACN.SW,Curych
-TEMN.SW,Curych
-SCHP.SW,Curych
-LISN.SW,Curych
-LISP.SW,Curych
-SDZ.SW,Curych
-HELN.SW,Curych
-UHR.SW,Curych
-AMS.SW,Curych
-CLN.SW,Curych
-GALE.SW,Curych
-SPSN.SW,Curych
-BEAN.SW,Curych
-BCVN.SW,Curych
-EMSN.SW,Curych
-FHZN.SW,Curych
-DKSH.SW,Curych
-BARN.SW,Curych
-ADEN.SW,Curych
-BUCN.SW,Curych
-GFN.SW,Curych
-VOLV-B.ST,Stockholm
-ATCO-A.ST,Stockholm
-ATCO-B.ST,Stockholm
-INVE-B.ST,Stockholm
-ERIC-B.ST,Stockholm
-ASSA-B.ST,Stockholm
-SAND.ST,Stockholm
-HEXA-B.ST,Stockholm
-SEB-A.ST,Stockholm
-SWED-A.ST,Stockholm
-SHB-A.ST,Stockholm
-ESSITY-B.ST,Stockholm
-EPI-A.ST,Stockholm
-ALFA.ST,Stockholm
-SKF-B.ST,Stockholm
-HM-B.ST,Stockholm
-TELIA.ST,Stockholm
-EVO.ST,Stockholm
-NIBE-B.ST,Stockholm
-BOL.ST,Stockholm
-SCA-B.ST,Stockholm
-SKA-B.ST,Stockholm
-GETI-B.ST,Stockholm
-SAAB-B.ST,Stockholm
-INDU-C.ST,Stockholm
-LIFCO-B.ST,Stockholm
-ADDT-B.ST,Stockholm
-SINCH.ST,Stockholm
-TEL2-B.ST,Stockholm
-KINV-B.ST,Stockholm
-EQT.ST,Stockholm
-HUSQ-B.ST,Stockholm
-ELUX-B.ST,Stockholm
-TREL-B.ST,Stockholm
-CAST.ST,Stockholm
-BALD-B.ST,Stockholm
-FABG.ST,Stockholm
-SAGA-B.ST,Stockholm
-LATO-B.ST,Stockholm
-HOLM-B.ST,Stockholm
-AAK.ST,Stockholm
-BEIJ-B.ST,Stockholm
-THULE.ST,Stockholm
-SECU-B.ST,Stockholm
-SWEC-B.ST,Stockholm
-INDT.ST,Stockholm
-EMBRAC-B.ST,Stockholm
-SOBI.ST,Stockholm
-NOVO-B.CO,Kodaň
-DSV.CO,Kodaň
-MAERSK-B.CO,Kodaň
-MAERSK-A.CO,Kodaň
-ORSTED.CO,Kodaň
-CARL-B.CO,Kodaň
-COLO-B.CO,Kodaň
-DANSKE.CO,Kodaň
-GMAB.CO,Kodaň
-NSIS-B.CO,Kodaň
-PNDORA.CO,Kodaň
-VWS.CO,Kodaň
-DEMANT.CO,Kodaň
-GN.CO,Kodaň
-TRYG.CO,Kodaň
-ROCK-B.CO,Kodaň
-JYSK.CO,Kodaň
-AMBU-B.CO,Kodaň
-ISS.CO,Kodaň
-FLS.CO,Kodaň
-NKT.CO,Kodaň
-ZEAL.CO,Kodaň
-BAVA.CO,Kodaň
-RBREW.CO,Kodaň
-SYDB.CO,Kodaň
-EQNR.OL,Oslo
-DNB.OL,Oslo
-NHY.OL,Oslo
-TEL.OL,Oslo
-YAR.OL,Oslo
-ORK.OL,Oslo
-MOWI.OL,Oslo
-AKRBP.OL,Oslo
-SALM.OL,Oslo
-GJF.OL,Oslo
-STB.OL,Oslo
-KOG.OL,Oslo
-SUBC.OL,Oslo
-TOM.OL,Oslo
-AUTO.OL,Oslo
-NAS.OL,Oslo
-FRO.OL,Oslo
-BAKKA.OL,Oslo
-SCHA.OL,Oslo
-SCHB.OL,Oslo
-VAR.OL,Oslo
-TGS.OL,Oslo
-NOD.OL,Oslo
-AKER.OL,Oslo
-ADE.OL,Oslo
-BWLPG.OL,Oslo
-LSG.OL,Oslo
-PROTCT.OL,Oslo
-AUSS.OL,Oslo
-MPCC.OL,Oslo
-ELK.OL,Oslo
-NOKIA.HE,Helsinky
-NDA-FI.HE,Helsinky
-SAMPO.HE,Helsinky
-KNEBV.HE,Helsinky
-UPM.HE,Helsinky
-NESTE.HE,Helsinky
-FORTUM.HE,Helsinky
-STERV.HE,Helsinky
-WRT1V.HE,Helsinky
-ELISA.HE,Helsinky
-OUT1V.HE,Helsinky
-METSO.HE,Helsinky
-KESKOB.HE,Helsinky
-ORNBV.HE,Helsinky
-HUH1V.HE,Helsinky
-KCR.HE,Helsinky
-VALMT.HE,Helsinky
-TYRES.HE,Helsinky
-TIETO.HE,Helsinky
-QTCOM.HE,Helsinky
-FSKRS.HE,Helsinky
-KOJAMO.HE,Helsinky
-CGCBV.HE,Helsinky
-PKN.WA,Varšava
-PKO.WA,Varšava
-PZU.WA,Varšava
-PEO.WA,Varšava
-KGH.WA,Varšava
-LPP.WA,Varšava
-DNP.WA,Varšava
-ALE.WA,Varšava
-CDR.WA,Varšava
-SPL.WA,Varšava
-MBK.WA,Varšava
-OPL.WA,Varšava
-CPS.WA,Varšava
-PGE.WA,Varšava
-KTY.WA,Varšava
-ACP.WA,Varšava
-JSW.WA,Varšava
-TPE.WA,Varšava
-ALR.WA,Varšava
-BDX.WA,Varšava
-PCO.WA,Varšava
-KRU.WA,Varšava
-ENA.WA,Varšava
-MIL.WA,Varšava
-BHW.WA,Varšava
-ING.WA,Varšava
-CCC.WA,Varšava
-XTB.WA,Varšava
-ASB.WA,Varšava
-TXT.WA,Varšava
-BFT.WA,Varšava
-DOM.WA,Varšava
-ATT.WA,Varšava
-GPW.WA,Varšava
-EAT.WA,Varšava
-11B.WA,Varšava
-ZAB.WA,Varšava
-CEZ.PR,Praha
-KOMB.PR,Praha
-MONET.PR,Praha
-ERBAG.PR,Praha
-KOFOL.PR,Praha
-COLT.PR,Praha
-TABAK.PR,Praha
-VIG.PR,Praha
-ABI.BR,Brusel
-KBC.BR,Brusel
-UCB.BR,Brusel
-ARGX.BR,Brusel
-SOLB.BR,Brusel
-AGS.BR,Brusel
-GBLB.BR,Brusel
-UMI.BR,Brusel
-ACKB.BR,Brusel
-SYENS.BR,Brusel
-DIE.BR,Brusel
-ELI.BR,Brusel
-WDP.BR,Brusel
-AED.BR,Brusel
-PROX.BR,Brusel
-SOF.BR,Brusel
-COFB.BR,Brusel
-LOTB.BR,Brusel
-BEKB.BR,Brusel
-MELE.BR,Brusel
-EDP.LS,Lisabon
-EDPR.LS,Lisabon
-GALP.LS,Lisabon
-JMT.LS,Lisabon
-BCP.LS,Lisabon
-NOS.LS,Lisabon
-SON.LS,Lisabon
-RENE.LS,Lisabon
-NVG.LS,Lisabon
-ALTR.LS,Lisabon
-KRZ.IR,Dublin
-BIRG.IR,Dublin
-AIBG.IR,Dublin
-GL9.IR,Dublin
-KRX.IR,Dublin
-DHG.IR,Dublin
-RYA.IR,Dublin
-OMV.VI,Vídeň
-EBS.VI,Vídeň
-VER.VI,Vídeň
-RBI.VI,Vídeň
-ANDR.VI,Vídeň
-BG.VI,Vídeň
-VIG.VI,Vídeň
-WIE.VI,Vídeň
-VOE.VI,Vídeň
-CAI.VI,Vídeň
-POST.VI,Vídeň
-LNZ.VI,Vídeň
-SBO.VI,Vídeň
-ATS.VI,Vídeň
-EVN.VI,Vídeň
-UQA.VI,Vídeň
-DOC.VI,Vídeň
+ticker,exchange,name
+AZN.L,Londýn,AstraZeneca PLC
+SHEL.L,Londýn,Shell plc
+HSBA.L,Londýn,HSBC Holdings plc
+ULVR.L,Londýn,Unilever PLC
+BP.L,Londýn,BP p.l.c.
+GSK.L,Londýn,GSK plc
+RIO.L,Londýn,Rio Tinto Group
+REL.L,Londýn,RELX PLC
+DGE.L,Londýn,Diageo plc
+BATS.L,Londýn,British American Tobacco p.l.c.
+LSEG.L,Londýn,London Stock Exchange Group plc
+GLEN.L,Londýn,Glencore plc
+NG.L,Londýn,National Grid plc
+BARC.L,Londýn,Barclays PLC
+LLOY.L,Londýn,Lloyds Banking Group plc
+CPG.L,Londýn,Compass Group PLC
+RR.L,Londýn,Rolls-Royce Holdings plc
+AAL.L,Londýn,Anglo American plc
+NWG.L,Londýn,NatWest Group plc
+PRU.L,Londýn,Prudential plc
+BA.L,Londýn,BAE Systems plc
+EXPN.L,Londýn,Experian plc
+VOD.L,Londýn,Vodafone Group Public Limited Company
+TSCO.L,Londýn,Tesco PLC
+AHT.L,Londýn,Ashtead Group plc
+HLN.L,Londýn,Haleon plc
+IMB.L,Londýn,Imperial Brands PLC
+SSE.L,Londýn,SSE plc
+STAN.L,Londýn,Standard Chartered PLC
+LGEN.L,Londýn,Legal & General Group Plc
+AV.L,Londýn,Aviva plc
+III.L,Londýn,3i Group Ord
+SGRO.L,Londýn,SEGRO Plc
+BT-A.L,Londýn,BT Group plc
+ABF.L,Londýn,Associated British Foods plc
+SMIN.L,Londýn,Smiths Group plc
+WPP.L,Londýn,WPP plc
+IHG.L,Londýn,InterContinental Hotels Group PLC
+SN.L,Londýn,Smith & Nephew plc
+SPX.L,Londýn,Spirax Group plc
+CRDA.L,Londýn,Croda International Plc
+NXT.L,Londýn,NEXT plc
+BNZL.L,Londýn,Bunzl plc
+KGF.L,Londýn,Kingfisher plc
+SBRY.L,Londýn,J Sainsbury plc
+MKS.L,Londýn,Marks and Spencer Group plc
+ITRK.L,Londýn,Intertek Group plc
+RKT.L,Londýn,Reckitt Benckiser Group plc
+RMV.L,Londýn,Rightmove plc
+AUTO.L,Londýn,Autotrader Group plc
+HLMA.L,Londýn,Halma plc
+INF.L,Londýn,Informa plc
+ENT.L,Londýn,Entain Plc
+WTB.L,Londýn,Whitbread plc
+BRBY.L,Londýn,Burberry Group plc
+JD.L,Londýn,JD Sports Fashion Plc
+PSN.L,Londýn,Persimmon Plc
+BDEV.L,Londýn,Barratt Redrow plc
+TW.L,Londýn,Taylor Wimpey plc
+PSON.L,Londýn,Pearson plc
+SDR.L,Londýn,Schroders PLC
+MNG.L,Londýn,M&G plc
+ADM.L,Londýn,Admiral Group plc
+HIK.L,Londýn,Hikma Pharmaceuticals PLC
+CNA.L,Londýn,Centrica plc
+UU.L,Londýn,United Utilities Group PLC
+SVT.L,Londýn,Severn Trent PLC
+DCC.L,Londýn,DCC Energy plc
+IMI.L,Londýn,IMI plc
+WEIR.L,Londýn,Weir PLC
+MNDI.L,Londýn,Mondi plc
+ANTO.L,Londýn,Antofagasta plc
+FRES.L,Londýn,Fresnillo plc
+EDV.L,Londýn,Endeavour Mining plc
+BKG.L,Londýn,The Berkeley Group Holdings plc
+LAND.L,Londýn,Land Securities Group Plc
+BLND.L,Londýn,British Land Company PLC
+SMT.L,Londýn,Scottish Mortgage Ord
+ICG.L,Londýn,ICG plc
+HL.L,Londýn,
+PHNX.L,Londýn,Phoenix Group Holdings plc
+BEZ.L,Londýn,Beazley PLC
+HSX.L,Londýn,Hiscox Ltd
+DPLM.L,Londýn,Diploma PLC
+CCH.L,Londýn,Coca-Cola HBC AG
+AAF.L,Londýn,Airtel Africa Plc
+RTO.L,Londýn,Rentokil Initial plc
+BME.L,Londýn,B&M European Value Retail plc
+IAG.L,Londýn,International Consolidated Airlines Group S.A.
+EZJ.L,Londýn,easyJet plc
+OCDO.L,Londýn,Ocado Group plc
+JMAT.L,Londýn,Johnson Matthey Plc
+BAB.L,Londýn,Babcock International Group PLC
+QQ.L,Londýn,QinetiQ Group plc
+SAP.DE,Xetra,SAP SE
+SIE.DE,Xetra,Siemens Aktiengesellschaft
+ALV.DE,Xetra,Allianz SE
+DTE.DE,Xetra,Deutsche Telekom AG
+MBG.DE,Xetra,Mercedes-Benz Group AG
+BMW.DE,Xetra,Bayerische Motoren Werke Aktiengesellschaft
+VOW3.DE,Xetra,Volkswagen AG
+BAS.DE,Xetra,BASF SE
+BAYN.DE,Xetra,Bayer Aktiengesellschaft
+MUV2.DE,Xetra,Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München
+DBK.DE,Xetra,Deutsche Bank Aktiengesellschaft
+ADS.DE,Xetra,adidas AG
+IFX.DE,Xetra,Infineon Technologies AG
+DB1.DE,Xetra,Deutsche Börse AG
+RWE.DE,Xetra,RWE Aktiengesellschaft
+EOAN.DE,Xetra,E.ON SE
+DHL.DE,Xetra,DHL AG
+HEN3.DE,Xetra,Henkel AG & Co. KGaA
+MRK.DE,Xetra,Merck KGaA
+BEI.DE,Xetra,Beiersdorf Aktiengesellschaft
+CON.DE,Xetra,Continental Aktiengesellschaft
+HEI.DE,Xetra,Heidelberg Materials AG
+MTX.DE,Xetra,MTU Aero Engines AG
+RHM.DE,Xetra,Rheinmetall AG
+SY1.DE,Xetra,Symrise AG
+VNA.DE,Xetra,Vonovia SE
+FRE.DE,Xetra,Fresenius SE & Co. KGaA
+FME.DE,Xetra,Fresenius Medical Care AG
+SHL.DE,Xetra,Siemens Healthineers AG
+ENR.DE,Xetra,Siemens Energy AG
+PAH3.DE,Xetra,Porsche Automobil Holding SE
+P911.DE,Xetra,Dr. Ing. h.c. F. Porsche AG
+CBK.DE,Xetra,Commerzbank AG
+HNR1.DE,Xetra,Hannover Rück SE
+ZAL.DE,Xetra,Zalando SE
+PUM.DE,Xetra,PUMA SE
+QIA.DE,Xetra,Qiagen N.V.
+SRT3.DE,Xetra,Sartorius Aktiengesellschaft
+HFG.DE,Xetra,HelloFresh SE
+LEG.DE,Xetra,LEG Immobilien SE
+TLX.DE,Xetra,Talanx AG
+TKA.DE,Xetra,thyssenkrupp AG
+LHA.DE,Xetra,Deutsche Lufthansa AG
+BOSS.DE,Xetra,Hugo Boss AG
+EVK.DE,Xetra,Evonik Industries AG
+KGX.DE,Xetra,KION GROUP AG
+G1A.DE,Xetra,GEA Group Aktiengesellschaft
+NEM.DE,Xetra,Nemetschek SE
+AIXA.DE,Xetra,AIXTRON SE
+DHER.DE,Xetra,Delivery Hero SE
+TMV.DE,Xetra,TeamViewer SE
+AFX.DE,Xetra,Carl Zeiss Meditec AG
+NDA.DE,Xetra,Aurubis AG
+KBX.DE,Xetra,Knorr-Bremse AG
+1COV.DE,Xetra,Covestro AG
+BNR.DE,Xetra,Brenntag SE
+WCH.DE,Xetra,Wacker Chemie AG
+FRA.DE,Xetra,Fraport AG
+TUI1.DE,Xetra,TUI AG
+HOT.DE,Xetra,HOCHTIEF Aktiengesellschaft
+R3NK.DE,Xetra,RENK Group AG
+HAG.DE,Xetra,Hensoldt AG
+RAA.DE,Xetra,RATIONAL Aktiengesellschaft
+EVD.DE,Xetra,CTS Eventim AG & Co. KGaA
+TEG.DE,Xetra,TAG Immobilien AG
+GXI.DE,Xetra,Gerresheimer AG
+LXS.DE,Xetra,LANXESS Aktiengesellschaft
+JUN3.DE,Xetra,Jungheinrich Aktiengesellschaft
+SDF.DE,Xetra,K+S Aktiengesellschaft
+BC8.DE,Xetra,Bechtle AG
+DWNI.DE,Xetra,Deutsche Wohnen SE
+MC.PA,Paříž,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne"
+OR.PA,Paříž,L'Oréal S.A.
+TTE.PA,Paříž,TotalEnergies SE
+SAN.PA,Paříž,Sanofi
+AIR.PA,Paříž,Airbus SE
+SU.PA,Paříž,Schneider Electric S.E.
+AI.PA,Paříž,L'Air Liquide S.A.
+RMS.PA,Paříž,Hermès International Société en commandite par actions
+EL.PA,Paříž,EssilorLuxottica Société anonyme
+BNP.PA,Paříž,BNP Paribas SA
+CS.PA,Paříž,AXA SA
+DG.PA,Paříž,Vinci SA
+SAF.PA,Paříž,Safran SA
+KER.PA,Paříž,Kering SA
+RI.PA,Paříž,Pernod Ricard SA
+BN.PA,Paříž,Danone S.A.
+ACA.PA,Paříž,Crédit Agricole S.A.
+GLE.PA,Paříž,Société Générale Société anonyme
+ENGI.PA,Paříž,Engie SA
+CAP.PA,Paříž,Capgemini SE
+VIE.PA,Paříž,Veolia Environnement SA
+ORA.PA,Paříž,Orange S.A.
+SGO.PA,Paříž,Compagnie de Saint-Gobain S.A.
+DSY.PA,Paříž,Dassault Systèmes SE
+HO.PA,Paříž,Thales S.A.
+LR.PA,Paříž,Legrand SA
+PUB.PA,Paříž,Publicis Groupe S.A.
+ML.PA,Paříž,Compagnie Générale des Établissements Michelin Société en commandite par actions
+RNO.PA,Paříž,Renault SA
+EN.PA,Paříž,Bouygues SA
+VIV.PA,Paříž,Vivendi SE
+AC.PA,Paříž,Accor SA
+ERF.PA,Paříž,Eurofins Scientific SE
+STMPA.PA,Paříž,STMicroelectronics N.V.
+BIM.PA,Paříž,bioMérieux S.A.
+SW.PA,Paříž,Sodexo S.A.
+URW.PA,Paříž,Unibail-Rodamco-Westfield SE
+TEP.PA,Paříž,Teleperformance SE
+AMUN.PA,Paříž,Amundi S.A.
+BVI.PA,Paříž,Bureau Veritas SA
+EDEN.PA,Paříž,Edenred SE
+GET.PA,Paříž,Getlink SE
+ALO.PA,Paříž,Alstom SA
+FGR.PA,Paříž,Eiffage SA
+RXL.PA,Paříž,Rexel S.A.
+SK.PA,Paříž,SEB SA
+DIM.PA,Paříž,Sartorius Stedim Biotech S.A.
+FR.PA,Paříž,Valeo SE
+UBI.PA,Paříž,Ubisoft Entertainment SA
+COFA.PA,Paříž,COFACE SA
+IPN.PA,Paříž,Ipsen S.A.
+RCO.PA,Paříž,Rémy Cointreau SA
+NEX.PA,Paříž,Nexans S.A.
+SPIE.PA,Paříž,SPIE SA
+ELIS.PA,Paříž,Elis SA
+ASML.AS,Amsterdam,ASML Holding N.V.
+INGA.AS,Amsterdam,ING Groep N.V.
+PRX.AS,Amsterdam,Prosus N.V.
+AD.AS,Amsterdam,Koninklijke Ahold Delhaize N.V.
+HEIA.AS,Amsterdam,Heineken N.V.
+PHIA.AS,Amsterdam,Koninklijke Philips N.V.
+ADYEN.AS,Amsterdam,Adyen N.V.
+WKL.AS,Amsterdam,Wolters Kluwer N.V.
+ASM.AS,Amsterdam,ASM International NV
+BESI.AS,Amsterdam,BE Semiconductor Industries N.V.
+AKZA.AS,Amsterdam,Akzo Nobel N.V.
+KPN.AS,Amsterdam,Koninklijke KPN N.V.
+NN.AS,Amsterdam,NN Group N.V.
+ABN.AS,Amsterdam,ABN AMRO Bank N.V.
+RAND.AS,Amsterdam,Randstad N.V.
+IMCD.AS,Amsterdam,IMCD N.V.
+UMG.AS,Amsterdam,Universal Music Group N.V.
+EXO.AS,Amsterdam,Exor N.V.
+MT.AS,Amsterdam,ArcelorMittal S.A.
+AGN.AS,Amsterdam,Aegon Ltd.
+HEIO.AS,Amsterdam,Heineken Holding N.V.
+ASRNL.AS,Amsterdam,ASR Nederland N.V.
+JDEP.AS,Amsterdam,
+AALB.AS,Amsterdam,Aalberts N.V.
+SBMO.AS,Amsterdam,SBM Offshore N.V.
+FUR.AS,Amsterdam,Fugro N.V.
+CRBN.AS,Amsterdam,Corbion N.V.
+VPK.AS,Amsterdam,Koninklijke Vopak N.V.
+INPST.AS,Amsterdam,Inpost SA
+ALLFG.AS,Amsterdam,Allfunds Group plc
+BAMNB.AS,Amsterdam,Koninklijke BAM Groep nv
+OCI.AS,Amsterdam,OCI N.V.
+ENEL.MI,Milán,Enel SpA
+ISP.MI,Milán,Intesa Sanpaolo S.p.A.
+UCG.MI,Milán,UniCredit S.p.A.
+ENI.MI,Milán,Eni S.p.A.
+RACE.MI,Milán,Ferrari N.V.
+STLAM.MI,Milán,Stellantis N.V.
+G.MI,Milán,Assicurazioni Generali S.p.A.
+STMMI.MI,Milán,STMicroelectronics N.V.
+PRY.MI,Milán,Prysmian S.p.A.
+TIT.MI,Milán,Telecom Italia S.p.A.
+MONC.MI,Milán,Moncler S.p.A.
+MB.MI,Milán,Mediobanca Banca di Credito Finanziario S.p.A.
+BMED.MI,Milán,Banca Mediolanum S.p.A.
+CPR.MI,Milán,Davide Campari-Milano N.V.
+LDO.MI,Milán,Leonardo S.p.a.
+TRN.MI,Milán,Terna S.p.A.
+SRG.MI,Milán,Snam S.p.A.
+TEN.MI,Milán,Tenaris S.A.
+PST.MI,Milán,Poste Italiane S.p.A.
+FBK.MI,Milán,FinecoBank Banca Fineco S.p.A.
+AMP.MI,Milán,Amplifon S.p.A.
+HER.MI,Milán,Hera S.p.A.
+A2A.MI,Milán,A2A S.p.A.
+IG.MI,Milán,Italgas S.p.A.
+REC.MI,Milán,Recordati Industria Chimica e Farmaceutica S.p.A.
+BAMI.MI,Milán,Banco BPM S.p.A.
+BPE.MI,Milán,BPER Banca SpA
+BGN.MI,Milán,Banca Generali S.p.A.
+DIA.MI,Milán,DiaSorin S.p.A.
+INW.MI,Milán,Infrastrutture Wireless Italiane S.p.A.
+NEXI.MI,Milán,Nexi S.p.A.
+IVG.MI,Milán,Iveco Group N.V.
+UNI.MI,Milán,Unipol Assicurazioni S.p.A.
+PIRC.MI,Milán,Pirelli & C. S.p.A.
+AZM.MI,Milán,Azimut Holding S.p.A.
+ERG.MI,Milán,ERG S.p.A.
+BZU.MI,Milán,Buzzi S.p.A.
+SAN.MC,Madrid,"Banco Santander, S.A."
+BBVA.MC,Madrid,"Banco Bilbao Vizcaya Argentaria, S.A."
+ITX.MC,Madrid,"Industria de Diseño Textil, S.A."
+IBE.MC,Madrid,"Iberdrola, S.A."
+CABK.MC,Madrid,"CaixaBank, S.A."
+TEF.MC,Madrid,"Telefónica, S.A."
+REP.MC,Madrid,"Repsol, S.A."
+AMS.MC,Madrid,"Amadeus IT Group, S.A."
+FER.MC,Madrid,Ferrovial N.V.
+AENA.MC,Madrid,"Aena S.M.E., S.A."
+CLNX.MC,Madrid,"Cellnex Telecom, S.A."
+ELE.MC,Madrid,"Endesa, S.A."
+NTGY.MC,Madrid,"Naturgy Energy Group, S.A."
+GRF.MC,Madrid,"Grifols, S.A."
+ACS.MC,Madrid,"ACS, Actividades de Construcción y Servicios, S.A."
+SAB.MC,Madrid,"Banco de Sabadell, S.A."
+BKT.MC,Madrid,"Bankinter, S.A."
+MAP.MC,Madrid,"Mapfre, S.A."
+RED.MC,Madrid,"Redeia Corporación, S.A."
+ENG.MC,Madrid,"Enagás, S.A."
+MRL.MC,Madrid,"MERLIN Properties SOCIMI, S.A."
+LOG.MC,Madrid,"Logista Integral, S.A."
+ANA.MC,Madrid,"Acciona, S.A."
+COL.MC,Madrid,"Colonial SFL, Socimi S. A."
+VIS.MC,Madrid,"Viscofan, S.A."
+CIE.MC,Madrid,"CIE Automotive, S.A."
+IDR.MC,Madrid,"Indra Sistemas, S.A."
+ACX.MC,Madrid,"Acerinox, S.A."
+SCYR.MC,Madrid,"Sacyr, S.A."
+UNI.MC,Madrid,"Unicaja Banco, S.A."
+FDR.MC,Madrid,"Fluidra, S.A."
+MEL.MC,Madrid,"Meliá Hotels International, S.A."
+ROVI.MC,Madrid,"Laboratorios Farmaceuticos Rovi, S.A."
+NESN.SW,Curych,Nestlé S.A.
+ROG.SW,Curych,Roche Holding AG
+NOVN.SW,Curych,Novartis AG
+UBSG.SW,Curych,UBS Group AG
+ZURN.SW,Curych,Zurich Insurance Group AG
+ABBN.SW,Curych,ABB Ltd
+CFR.SW,Curych,Compagnie Financière Richemont SA
+SIKA.SW,Curych,Sika AG
+LONN.SW,Curych,Lonza Group AG
+ALC.SW,Curych,Alcon Inc.
+GIVN.SW,Curych,Givaudan SA
+HOLN.SW,Curych,Holcim AG
+PGHN.SW,Curych,Partners Group Holding AG
+SREN.SW,Curych,Swiss Re AG
+SCMN.SW,Curych,Swisscom AG
+GEBN.SW,Curych,Geberit AG
+SLHN.SW,Curych,Swiss Life Holding AG
+SOON.SW,Curych,Sonova Holding AG
+STMN.SW,Curych,Straumann Holding AG
+LOGN.SW,Curych,Logitech International S.A.
+KNIN.SW,Curych,Kuehne + Nagel International AG
+SGSN.SW,Curych,SGS SA
+BALN.SW,Curych,Baloise Holding AG
+BAER.SW,Curych,Julius Bär Gruppe AG
+VACN.SW,Curych,VAT Group AG
+TEMN.SW,Curych,Temenos AG
+SCHP.SW,Curych,Schindler Holding AG
+LISN.SW,Curych,Chocoladefabriken Lindt & Sprüngli AG
+LISP.SW,Curych,Chocoladefabriken Lindt & Sprüngli AG
+SDZ.SW,Curych,Sandoz Group AG
+HELN.SW,Curych,Helvetia Holding AG
+UHR.SW,Curych,The Swatch Group AG
+AMS.SW,Curych,ams-OSRAM AG
+CLN.SW,Curych,Clariant AG
+GALE.SW,Curych,Galenica AG
+SPSN.SW,Curych,Swiss Prime Site AG
+BEAN.SW,Curych,BELIMO Holding AG
+BCVN.SW,Curych,Banque Cantonale Vaudoise
+EMSN.SW,Curych,EMS-CHEMIE HOLDING AG
+FHZN.SW,Curych,Flughafen Zürich AG
+DKSH.SW,Curych,DKSH Holding AG
+BARN.SW,Curych,Barry Callebaut AG
+ADEN.SW,Curych,Adecco Group AG
+BUCN.SW,Curych,Bucher Industries AG
+GFN.SW,Curych,
+VOLV-B.ST,Stockholm,AB Volvo (publ)
+ATCO-A.ST,Stockholm,Atlas Copco AB (publ)
+ATCO-B.ST,Stockholm,Atlas Copco AB (publ)
+INVE-B.ST,Stockholm,Investor AB (publ)
+ERIC-B.ST,Stockholm,Telefonaktiebolaget LM Ericsson (publ)
+ASSA-B.ST,Stockholm,ASSA ABLOY AB (publ)
+SAND.ST,Stockholm,Sandvik AB (publ)
+HEXA-B.ST,Stockholm,Hexagon AB (publ)
+SEB-A.ST,Stockholm,Skandinaviska Enskilda Banken AB (publ)
+SWED-A.ST,Stockholm,Swedbank AB (publ)
+SHB-A.ST,Stockholm,Svenska Handelsbanken AB (publ)
+ESSITY-B.ST,Stockholm,Essity AB (publ)
+EPI-A.ST,Stockholm,Epiroc AB (publ)
+ALFA.ST,Stockholm,Alfa Laval AB (publ)
+SKF-B.ST,Stockholm,AB SKF (publ)
+HM-B.ST,Stockholm,H & M Hennes & Mauritz AB (publ)
+TELIA.ST,Stockholm,Telia Company AB (publ)
+EVO.ST,Stockholm,Evolution AB (publ)
+NIBE-B.ST,Stockholm,NIBE Industrier AB (publ)
+BOL.ST,Stockholm,Boliden AB (publ)
+SCA-B.ST,Stockholm,Svenska Cellulosa Aktiebolaget SCA (publ)
+SKA-B.ST,Stockholm,Skanska AB (publ)
+GETI-B.ST,Stockholm,Getinge AB (publ)
+SAAB-B.ST,Stockholm,Saab AB (publ)
+INDU-C.ST,Stockholm,AB Industrivärden (publ)
+LIFCO-B.ST,Stockholm,Lifco AB (publ)
+ADDT-B.ST,Stockholm,Addtech AB (publ.)
+SINCH.ST,Stockholm,Sinch AB (publ)
+TEL2-B.ST,Stockholm,Tele2 AB (publ)
+KINV-B.ST,Stockholm,Kinnevik AB
+EQT.ST,Stockholm,EQT AB (publ)
+HUSQ-B.ST,Stockholm,Husqvarna AB (publ)
+ELUX-B.ST,Stockholm,AB Electrolux (publ)
+TREL-B.ST,Stockholm,Trelleborg AB (publ)
+CAST.ST,Stockholm,Castellum AB (publ)
+BALD-B.ST,Stockholm,Fastighets AB Balder (publ)
+FABG.ST,Stockholm,Fabege AB (publ)
+SAGA-B.ST,Stockholm,AB Sagax (publ)
+LATO-B.ST,Stockholm,Investment AB Latour (publ)
+HOLM-B.ST,Stockholm,Holmen AB (publ)
+AAK.ST,Stockholm,AAK AB (publ.)
+BEIJ-B.ST,Stockholm,Beijer Ref AB (publ)
+THULE.ST,Stockholm,Thule Group AB (publ)
+SECU-B.ST,Stockholm,Securitas AB (publ)
+SWEC-B.ST,Stockholm,Sweco AB (publ)
+INDT.ST,Stockholm,Indutrade AB (publ)
+EMBRAC-B.ST,Stockholm,Embracer Group AB (publ)
+SOBI.ST,Stockholm,Swedish Orphan Biovitrum AB (publ)
+NOVO-B.CO,Kodaň,Novo Nordisk A/S
+DSV.CO,Kodaň,DSV A/S
+MAERSK-B.CO,Kodaň,A.P. Møller - Mærsk A/S
+MAERSK-A.CO,Kodaň,A.P. Møller - Mærsk A/S
+ORSTED.CO,Kodaň,Ørsted A/S
+CARL-B.CO,Kodaň,Carlsberg A/S
+COLO-B.CO,Kodaň,Coloplast A/S
+DANSKE.CO,Kodaň,Danske Bank A/S
+GMAB.CO,Kodaň,Genmab A/S
+NSIS-B.CO,Kodaň,Novozymes A/S
+PNDORA.CO,Kodaň,Pandora A/S
+VWS.CO,Kodaň,Vestas Wind Systems A/S
+DEMANT.CO,Kodaň,Demant A/S
+GN.CO,Kodaň,GN Store Nord A/S
+TRYG.CO,Kodaň,Tryg A/S
+ROCK-B.CO,Kodaň,Rockwool A/S
+JYSK.CO,Kodaň,Jyske Bank A/S
+AMBU-B.CO,Kodaň,Ambu A/S
+ISS.CO,Kodaň,ISS A/S
+FLS.CO,Kodaň,FLSmidth & Co. A/S
+NKT.CO,Kodaň,NKT A/S
+ZEAL.CO,Kodaň,Zealand Pharma A/S
+BAVA.CO,Kodaň,Bavarian Nordic A/S
+RBREW.CO,Kodaň,Royal Unibrew A/S
+SYDB.CO,Kodaň,Sydbank A/S
+EQNR.OL,Oslo,Equinor ASA
+DNB.OL,Oslo,DNB Bank ASA
+NHY.OL,Oslo,Norsk Hydro ASA
+TEL.OL,Oslo,Telenor ASA
+YAR.OL,Oslo,Yara International ASA
+ORK.OL,Oslo,Orkla ASA
+MOWI.OL,Oslo,Mowi ASA
+AKRBP.OL,Oslo,Aker BP ASA
+SALM.OL,Oslo,SalMar ASA
+GJF.OL,Oslo,Gjensidige Forsikring ASA
+STB.OL,Oslo,Storebrand ASA
+KOG.OL,Oslo,Kongsberg Gruppen ASA
+SUBC.OL,Oslo,Subsea 7 S.A.
+TOM.OL,Oslo,Tomra Systems ASA
+AUTO.OL,Oslo,AutoStore Holdings Ltd.
+NAS.OL,Oslo,Norwegian Air Shuttle ASA
+FRO.OL,Oslo,Frontline plc
+BAKKA.OL,Oslo,P/F Bakkafrost
+SCHA.OL,Oslo,Schibsted ASA (A)
+SCHB.OL,Oslo,Schibsted ASA (B)
+VAR.OL,Oslo,Vår Energi ASA
+TGS.OL,Oslo,TGS ASA
+NOD.OL,Oslo,Nordic Semiconductor ASA
+AKER.OL,Oslo,Aker ASA
+ADE.OL,Oslo,
+BWLPG.OL,Oslo,BW LPG Limited
+LSG.OL,Oslo,Lerøy Seafood Group ASA
+PROTCT.OL,Oslo,
+AUSS.OL,Oslo,Austevoll Seafood ASA
+MPCC.OL,Oslo,MPC Container Ships ASA
+ELK.OL,Oslo,Elkem ASA
+NOKIA.HE,Helsinky,Nokia Oyj
+NDA-FI.HE,Helsinky,Nordea Bank Abp
+SAMPO.HE,Helsinky,Sampo Oyj
+KNEBV.HE,Helsinky,KONE Oyj
+UPM.HE,Helsinky,UPM-Kymmene Oyj
+NESTE.HE,Helsinky,Neste Oyj
+FORTUM.HE,Helsinky,Fortum Oyj
+STERV.HE,Helsinky,Stora Enso Oyj
+WRT1V.HE,Helsinky,Wärtsilä Oyj Abp
+ELISA.HE,Helsinky,Elisa Oyj
+OUT1V.HE,Helsinky,Outokumpu Oyj
+METSO.HE,Helsinky,Metso Oyj
+KESKOB.HE,Helsinky,Kesko Oyj
+ORNBV.HE,Helsinky,Orion Oyj
+HUH1V.HE,Helsinky,Huhtamäki Oyj
+KCR.HE,Helsinky,Konecranes Plc
+VALMT.HE,Helsinky,Valmet Oyj
+TYRES.HE,Helsinky,Nokian Renkaat Oyj
+TIETO.HE,Helsinky,Tieto Oyj
+QTCOM.HE,Helsinky,Qt Group Oyj
+FSKRS.HE,Helsinky,Fiskars Oyj Abp
+KOJAMO.HE,Helsinky,
+CGCBV.HE,Helsinky,
+PKN.WA,Varšava,Orlen S.A.
+PKO.WA,Varšava,Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna
+PZU.WA,Varšava,Powszechny Zaklad Ubezpieczen SA
+PEO.WA,Varšava,Bank Polska Kasa Opieki S.A.
+KGH.WA,Varšava,KGHM Polska Miedz S.A.
+LPP.WA,Varšava,LPP SA
+DNP.WA,Varšava,Dino Polska S.A.
+ALE.WA,Varšava,Allegro.eu S.A.
+CDR.WA,Varšava,CD Projekt Red S.A.
+SPL.WA,Varšava,Santander Bank Polska S.A.
+MBK.WA,Varšava,mBank S.A.
+OPL.WA,Varšava,Orange Polska S.A.
+CPS.WA,Varšava,Cyfrowy Polsat S.A.
+PGE.WA,Varšava,PGE Polska Grupa Energetyczna S.A.
+KTY.WA,Varšava,Grupa Kety S.A.
+ACP.WA,Varšava,Asseco Poland S.A.
+JSW.WA,Varšava,Jastrzebska Spólka Weglowa S.A.
+TPE.WA,Varšava,TAURON Polska Energia S.A.
+ALR.WA,Varšava,Alior Bank S.A.
+BDX.WA,Varšava,Budimex SA
+PCO.WA,Varšava,Pepco Group N.V.
+KRU.WA,Varšava,KRUK Spólka Akcyjna
+ENA.WA,Varšava,ENEA S.A.
+MIL.WA,Varšava,Bank Millennium S.A.
+BHW.WA,Varšava,Bank Handlowy w Warszawie S.A.
+ING.WA,Varšava,ING Bank Slaski S.A.
+CCC.WA,Varšava,
+XTB.WA,Varšava,XTB S.A.
+ASB.WA,Varšava,ASBISc Enterprises Plc
+TXT.WA,Varšava,Text S.A.
+BFT.WA,Varšava,Benefit Systems S.A.
+DOM.WA,Varšava,Dom Development S.A.
+ATT.WA,Varšava,Grupa Azoty S.A.
+GPW.WA,Varšava,Gielda Papierów Wartosciowych w Warszawie S.A.
+EAT.WA,Varšava,AmRest Holdings SE
+11B.WA,Varšava,11 bit studios S.A.
+ZAB.WA,Varšava,Zabka Group S.A.
+CEZ.PR,Praha,"CEZ, a. s."
+KOMB.PR,Praha,"Komercní banka, a.s."
+MONET.PR,Praha,"MONETA Money Bank, a.s."
+ERBAG.PR,Praha,Erste Group Bank AG
+KOFOL.PR,Praha,Kofola CeskoSlovensko a.s.
+COLT.PR,Praha,Colt CZ Group SE
+TABAK.PR,Praha,Philip Morris CR a.s.
+VIG.PR,Praha,Vienna Insurance Group AG
+ABI.BR,Brusel,Anheuser-Busch InBev SA/NV
+KBC.BR,Brusel,KBC Group NV
+UCB.BR,Brusel,UCB SA
+ARGX.BR,Brusel,argenx SE
+SOLB.BR,Brusel,Solvay SA
+AGS.BR,Brusel,ageas SA/NV
+GBLB.BR,Brusel,Groupe Bruxelles Lambert SA
+UMI.BR,Brusel,Umicore SA
+ACKB.BR,Brusel,Ackermans & Van Haaren NV
+SYENS.BR,Brusel,Syensqo SA/NV
+DIE.BR,Brusel,D'Ieteren Group SA
+ELI.BR,Brusel,Elia Group SA/NV
+WDP.BR,Brusel,Warehouses De Pauw SA
+AED.BR,Brusel,Aedifica NV/SA
+PROX.BR,Brusel,Proximus PLC
+SOF.BR,Brusel,Sofina Société Anonyme
+COFB.BR,Brusel,
+LOTB.BR,Brusel,Lotus Bakeries NV
+BEKB.BR,Brusel,NV Bekaert SA
+MELE.BR,Brusel,Melexis NV
+EDP.LS,Lisabon,"EDP, S.A."
+EDPR.LS,Lisabon,"EDP Renewables, S.A."
+GALP.LS,Lisabon,"Galp Energia, SGPS, S.A."
+JMT.LS,Lisabon,"Jerónimo Martins, SGPS, S.A."
+BCP.LS,Lisabon,"Banco Comercial Português, S.A."
+NOS.LS,Lisabon,"NOS, S.G.P.S., S.A."
+SON.LS,Lisabon,"Sonae, SGPS, S.A."
+RENE.LS,Lisabon,"REN - Redes Energéticas Nacionais, SGPS, S.A."
+NVG.LS,Lisabon,"The Navigator Company, S.A."
+ALTR.LS,Lisabon,"Altri, SGPS, S.A."
+KRZ.IR,Dublin,Kerry Group plc
+BIRG.IR,Dublin,Bank of Ireland Group plc
+AIBG.IR,Dublin,AIB Group plc
+GL9.IR,Dublin,Glanbia plc
+KRX.IR,Dublin,Kingspan Group plc
+DHG.IR,Dublin,
+RYA.IR,Dublin,Ryanair Holdings plc
+OMV.VI,Vídeň,OMV Aktiengesellschaft
+EBS.VI,Vídeň,Erste Group Bank AG
+VER.VI,Vídeň,VERBUND AG
+RBI.VI,Vídeň,Raiffeisen Bank International AG
+ANDR.VI,Vídeň,Andritz AG
+BG.VI,Vídeň,BAWAG Group AG
+VIG.VI,Vídeň,Vienna Insurance Group AG
+WIE.VI,Vídeň,Wienerberger AG
+VOE.VI,Vídeň,Voestalpine AG
+CAI.VI,Vídeň,CA Immobilien Anlagen AG
+POST.VI,Vídeň,Österreichische Post AG
+LNZ.VI,Vídeň,Lenzing Aktiengesellschaft
+SBO.VI,Vídeň,SBO AG
+ATS.VI,Vídeň,AT & S Austria Technologie & Systemtechnik Aktiengesellschaft
+EVN.VI,Vídeň,EVN AG
+UQA.VI,Vídeň,UNIQA Insurance Group AG
+DOC.VI,Vídeň,DO & CO Aktiengesellschaft
