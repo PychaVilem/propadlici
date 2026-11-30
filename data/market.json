@@ -1,0 +1,94 @@
+{
+ "updated": "2026-11-30T06:27+00:00",
+ "week": "2026-11-27",
+ "indices": [
+  {
+   "ticker": "^GSPC",
+   "name": "S&P 500",
+   "change_pct": 5.6,
+   "close": 7297.49
+  },
+  {
+   "ticker": "^NDX",
+   "name": "Nasdaq 100",
+   "change_pct": 6.78,
+   "close": 26726.39
+  },
+  {
+   "ticker": "^STOXX",
+   "name": "STOXX Europe 600",
+   "change_pct": 2.91,
+   "close": 643.85
+  },
+  {
+   "ticker": "^GDAXI",
+   "name": "DAX",
+   "change_pct": 2.57,
+   "close": 25441.24
+  },
+  {
+   "ticker": "FPXAA.PR",
+   "name": "PX (Praha)",
+   "change_pct": null,
+   "close": 2582.23
+  }
+ ],
+ "sectors": [
+  {
+   "ticker": "XLK",
+   "name": "Technologie",
+   "change_pct": 7.48
+  },
+  {
+   "ticker": "XLF",
+   "name": "Finance",
+   "change_pct": 4.75
+  },
+  {
+   "ticker": "XLE",
+   "name": "Energie",
+   "change_pct": 1.92
+  },
+  {
+   "ticker": "XLV",
+   "name": "Zdravotnictví",
+   "change_pct": 3.93
+  },
+  {
+   "ticker": "XLI",
+   "name": "Průmysl",
+   "change_pct": 5.88
+  },
+  {
+   "ticker": "XLY",
+   "name": "Zbytná spotřeba",
+   "change_pct": 6.68
+  },
+  {
+   "ticker": "XLP",
+   "name": "Základní spotřeba",
+   "change_pct": 2.45
+  },
+  {
+   "ticker": "XLU",
+   "name": "Utility",
+   "change_pct": 2.44
+  },
+  {
+   "ticker": "XLB",
+   "name": "Materiály",
+   "change_pct": 7.88
+  },
+  {
+   "ticker": "XLRE",
+   "name": "Nemovitosti",
+   "change_pct": 3.96
+  },
+  {
+   "ticker": "XLC",
+   "name": "Komunikace",
+   "change_pct": 7.45
+  }
+ ],
+ "summary": null
+}

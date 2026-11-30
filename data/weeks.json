@@ -1,0 +1,5822 @@
+{
+ "updated": "2026-11-30T06:27+00:00",
+ "last_friday": "2026-11-27",
+ "weeks": [
+  {
+   "date": "2026-11-27",
+   "losers": [
+    {
+     "ticker": "CENTA",
+     "name": "Central Garden & Pet Company",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Consumer Defensive",
+     "change_pct": -18.94,
+     "price_at_pick": 32.1,
+     "currency": "USD",
+     "market_cap_usd": 2013264525,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 32.1
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CHA",
+     "name": "Chagee Holdings Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Consumer Cyclical",
+     "change_pct": -18.35,
+     "price_at_pick": 10.72,
+     "currency": "USD",
+     "market_cap_usd": 2044982906,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 10.72
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "PLBL",
+     "name": "Polibeli Group Ltd",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Consumer Cyclical",
+     "change_pct": -15.5,
+     "price_at_pick": 8.23,
+     "currency": "USD",
+     "market_cap_usd": 3015368710,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 8.23
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ROCK-B.CO",
+     "name": "Rockwool A/S",
+     "market": "Evropa",
+     "exchange": "Kodaň",
+     "sector": "Industrials",
+     "change_pct": -14.32,
+     "price_at_pick": 174.1,
+     "currency": "DKK",
+     "market_cap_usd": 5266203894,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 174.1
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "NTNX",
+     "name": "Nutanix, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -14.24,
+     "price_at_pick": 46.5,
+     "currency": "USD",
+     "market_cap_usd": 12682051160,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 46.5
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "DY",
+     "name": "Dycom Industries, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": -12.23,
+     "price_at_pick": 180.42,
+     "currency": "USD",
+     "market_cap_usd": 5380362500,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 180.42
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "DK",
+     "name": "Delek US Holdings, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Energy",
+     "change_pct": -10.64,
+     "price_at_pick": 53.44,
+     "currency": "USD",
+     "market_cap_usd": 3239220253,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 53.44
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CBK.DE",
+     "name": "Commerzbank AG",
+     "market": "Evropa",
+     "exchange": "Xetra",
+     "sector": "Financial Services",
+     "change_pct": -10.12,
+     "price_at_pick": 32.67,
+     "currency": "EUR",
+     "market_cap_usd": 38562052565,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 32.67
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "^STOXX"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "KYMR",
+     "name": "Kymera Therapeutics, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 52.22,
+     "price_at_pick": 175.53,
+     "currency": "USD",
+     "market_cap_usd": 17334482056,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 175.53
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "STOK",
+     "name": "Stoke Therapeutics, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 37.52,
+     "price_at_pick": 36.87,
+     "currency": "USD",
+     "market_cap_usd": 2411529031,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 36.87
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "VERA",
+     "name": "Vera Therapeutics, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 34.62,
+     "price_at_pick": 34.26,
+     "currency": "USD",
+     "market_cap_usd": 2476955739,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 34.26
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ANF",
+     "name": "Abercrombie & Fitch Co.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": 33.72,
+     "price_at_pick": 184.43,
+     "currency": "USD",
+     "market_cap_usd": 7826171839,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 184.43
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "COGT",
+     "name": "Cogent Biosciences, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 33.41,
+     "price_at_pick": 35.64,
+     "currency": "USD",
+     "market_cap_usd": 6201162163,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 35.64
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CELC",
+     "name": "Celcuity Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 32.95,
+     "price_at_pick": 70.93,
+     "currency": "USD",
+     "market_cap_usd": 3484529467,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 70.93
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AYA",
+     "name": "Aya Gold & Silver Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Basic Materials",
+     "change_pct": 31.42,
+     "price_at_pick": 22.84,
+     "currency": "USD",
+     "market_cap_usd": 3293421862,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 22.84
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "NAMS",
+     "name": "NewAmsterdam Pharma Company N.V.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 31.12,
+     "price_at_pick": 24.14,
+     "currency": "USD",
+     "market_cap_usd": 2895110079,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-27",
+       "price": 24.14
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "losers": [
+    {
+     "ticker": "EMBJ",
+     "name": "Embraer S.A.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": -77.66,
+     "price_at_pick": 17.59,
+     "currency": "USD",
+     "market_cap_usd": 12521145059,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 17.59
+      },
+      {
+       "date": "2026-11-27",
+       "price": 18.88
+      }
+     ],
+     "returns": {
+      "1w": 7.33
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SNEX",
+     "name": "StoneX Group Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -36.01,
+     "price_at_pick": 36.63,
+     "currency": "USD",
+     "market_cap_usd": 4452928534,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 36.63
+      },
+      {
+       "date": "2026-11-27",
+       "price": 38.05
+      }
+     ],
+     "returns": {
+      "1w": 3.88
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "IREN",
+     "name": "IREN Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -34.95,
+     "price_at_pick": 11.82,
+     "currency": "USD",
+     "market_cap_usd": 5015904114,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 11.82
+      },
+      {
+       "date": "2026-11-27",
+       "price": 13.61
+      }
+     ],
+     "returns": {
+      "1w": 15.14
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AAOI",
+     "name": "Applied Optoelectronics, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -33.99,
+     "price_at_pick": 32.93,
+     "currency": "USD",
+     "market_cap_usd": 2989105720,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 32.93
+      },
+      {
+       "date": "2026-11-27",
+       "price": 40.9
+      }
+     ],
+     "returns": {
+      "1w": 24.2
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "GDS",
+     "name": "GDS Holdings Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -32.71,
+     "price_at_pick": 13.33,
+     "currency": "USD",
+     "market_cap_usd": 2671033566,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 13.33
+      },
+      {
+       "date": "2026-11-27",
+       "price": 13.49
+      }
+     ],
+     "returns": {
+      "1w": 1.2
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "QBTS",
+     "name": "D-Wave Quantum Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -31.8,
+     "price_at_pick": 6.52,
+     "currency": "USD",
+     "market_cap_usd": 2478010707,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 6.52
+      },
+      {
+       "date": "2026-11-27",
+       "price": 7.58
+      }
+     ],
+     "returns": {
+      "1w": 16.26
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "GUNN",
+     "name": "Gunnison Copper Corp.",
+     "market": "USA",
+     "exchange": "NYSE American",
+     "sector": "Basic Materials",
+     "change_pct": -31.56,
+     "price_at_pick": 5.27,
+     "currency": "USD",
+     "market_cap_usd": 2714333627,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 5.27
+      },
+      {
+       "date": "2026-11-27",
+       "price": 6.38
+      }
+     ],
+     "returns": {
+      "1w": 21.06
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "MSTR",
+     "name": "Strategy Inc",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -30.3,
+     "price_at_pick": 77.8,
+     "currency": "USD",
+     "market_cap_usd": 33100698661,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 77.8
+      },
+      {
+       "date": "2026-11-27",
+       "price": 81.62
+      }
+     ],
+     "returns": {
+      "1w": 4.91
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "SLS",
+     "name": "SELLAS Life Sciences Group, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 73.79,
+     "price_at_pick": 13.66,
+     "currency": "USD",
+     "market_cap_usd": 2965973665,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 13.66
+      },
+      {
+       "date": "2026-11-27",
+       "price": 13.66
+      }
+     ],
+     "returns": {
+      "1w": 0.0
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "PLBL",
+     "name": "Polibeli Group Ltd",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Consumer Cyclical",
+     "change_pct": 34.53,
+     "price_at_pick": 9.74,
+     "currency": "USD",
+     "market_cap_usd": 3568613874,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 9.74
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.23
+      }
+     ],
+     "returns": {
+      "1w": -15.5
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "TU",
+     "name": "TELUS Corporation",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Communication Services",
+     "change_pct": 29.78,
+     "price_at_pick": 11.07,
+     "currency": "USD",
+     "market_cap_usd": 17601299515,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 11.07
+      },
+      {
+       "date": "2026-11-27",
+       "price": 10.79
+      }
+     ],
+     "returns": {
+      "1w": -2.53
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "INSM",
+     "name": "Insmed Incorporated",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 16.65,
+     "price_at_pick": 141.33,
+     "currency": "USD",
+     "market_cap_usd": 31057373476,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 141.33
+      },
+      {
+       "date": "2026-11-27",
+       "price": 170.44
+      }
+     ],
+     "returns": {
+      "1w": 20.6
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BILL",
+     "name": "BILL Holdings, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": 12.78,
+     "price_at_pick": 61.44,
+     "currency": "USD",
+     "market_cap_usd": 5286771246,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 61.44
+      },
+      {
+       "date": "2026-11-27",
+       "price": 61.73
+      }
+     ],
+     "returns": {
+      "1w": 0.47
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ACM",
+     "name": "AECOM",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 11.56,
+     "price_at_pick": 78.65,
+     "currency": "USD",
+     "market_cap_usd": 10130911180,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 78.65
+      },
+      {
+       "date": "2026-11-27",
+       "price": 84.19
+      }
+     ],
+     "returns": {
+      "1w": 7.04
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SRRK",
+     "name": "Scholar Rock Holding Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 11.4,
+     "price_at_pick": 48.13,
+     "currency": "USD",
+     "market_cap_usd": 5872075656,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 48.13
+      },
+      {
+       "date": "2026-11-27",
+       "price": 53.63
+      }
+     ],
+     "returns": {
+      "1w": 11.43
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "TSN",
+     "name": "Tyson Foods, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Defensive",
+     "change_pct": 10.71,
+     "price_at_pick": 65.12,
+     "currency": "USD",
+     "market_cap_usd": 22435805356,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-20",
+       "price": 65.12
+      },
+      {
+       "date": "2026-11-27",
+       "price": 63.2
+      }
+     ],
+     "returns": {
+      "1w": -2.95
+     },
+     "bench_returns": {
+      "1w": 5.58
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "losers": [
+    {
+     "ticker": "IBRX",
+     "name": "ImmunityBio, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -30.28,
+     "price_at_pick": 6.02,
+     "currency": "USD",
+     "market_cap_usd": 6404232939,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 6.02
+      },
+      {
+       "date": "2026-11-20",
+       "price": 6.02
+      },
+      {
+       "date": "2026-11-27",
+       "price": 5.6
+      }
+     ],
+     "returns": {
+      "1w": 0.0,
+      "2w": -6.98
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BZ",
+     "name": "Kanzhun Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Communication Services",
+     "change_pct": -26.57,
+     "price_at_pick": 12.96,
+     "currency": "USD",
+     "market_cap_usd": 5670074018,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 12.96
+      },
+      {
+       "date": "2026-11-20",
+       "price": 12.87
+      },
+      {
+       "date": "2026-11-27",
+       "price": 15.24
+      }
+     ],
+     "returns": {
+      "1w": -0.69,
+      "2w": 17.59
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "IONS",
+     "name": "Ionis Pharmaceuticals, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -26.28,
+     "price_at_pick": 29.06,
+     "currency": "USD",
+     "market_cap_usd": 4839800517,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 29.06
+      },
+      {
+       "date": "2026-11-20",
+       "price": 26.58
+      },
+      {
+       "date": "2026-11-27",
+       "price": 29.16
+      }
+     ],
+     "returns": {
+      "1w": -8.53,
+      "2w": 0.34
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LEGN",
+     "name": "Legend Biotech Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -25.21,
+     "price_at_pick": 17.5,
+     "currency": "USD",
+     "market_cap_usd": 3394457798,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 17.5
+      },
+      {
+       "date": "2026-11-20",
+       "price": 15.25
+      },
+      {
+       "date": "2026-11-27",
+       "price": 18.11
+      }
+     ],
+     "returns": {
+      "1w": -12.86,
+      "2w": 3.49
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "HIMS",
+     "name": "Hims & Hers Health, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": -24.12,
+     "price_at_pick": 19.73,
+     "currency": "USD",
+     "market_cap_usd": 4624956979,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 19.73
+      },
+      {
+       "date": "2026-11-20",
+       "price": 14.6
+      },
+      {
+       "date": "2026-11-27",
+       "price": 15.0
+      }
+     ],
+     "returns": {
+      "1w": -26.0,
+      "2w": -23.97
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CTVA",
+     "name": "Corteva, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Basic Materials",
+     "change_pct": -20.76,
+     "price_at_pick": 9.43,
+     "currency": "USD",
+     "market_cap_usd": 6292856094,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 9.43
+      },
+      {
+       "date": "2026-11-20",
+       "price": 7.89
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.26
+      }
+     ],
+     "returns": {
+      "1w": -16.33,
+      "2w": -12.41
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RGTI",
+     "name": "Rigetti Computing, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -18.13,
+     "price_at_pick": 9.62,
+     "currency": "USD",
+     "market_cap_usd": 3297572594,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 9.62
+      },
+      {
+       "date": "2026-11-20",
+       "price": 7.16
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.53
+      }
+     ],
+     "returns": {
+      "1w": -25.57,
+      "2w": -11.33
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ARWR",
+     "name": "Arrowhead Pharmaceuticals, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -17.85,
+     "price_at_pick": 47.78,
+     "currency": "USD",
+     "market_cap_usd": 6754563059,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 47.78
+      },
+      {
+       "date": "2026-11-20",
+       "price": 41.37
+      },
+      {
+       "date": "2026-11-27",
+       "price": 49.95
+      }
+     ],
+     "returns": {
+      "1w": -13.42,
+      "2w": 4.54
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "MOD",
+     "name": "Modexus Solutions, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 40.42,
+     "price_at_pick": 135.66,
+     "currency": "USD",
+     "market_cap_usd": 7216694091,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 135.66
+      },
+      {
+       "date": "2026-11-20",
+       "price": 124.67
+      },
+      {
+       "date": "2026-11-27",
+       "price": 140.85
+      }
+     ],
+     "returns": {
+      "1w": -8.1,
+      "2w": 3.83
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AAON",
+     "name": "AAON, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Industrials",
+     "change_pct": 40.32,
+     "price_at_pick": 80.25,
+     "currency": "USD",
+     "market_cap_usd": 6617618434,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 80.25
+      },
+      {
+       "date": "2026-11-20",
+       "price": 75.21
+      },
+      {
+       "date": "2026-11-27",
+       "price": 75.9
+      }
+     ],
+     "returns": {
+      "1w": -6.28,
+      "2w": -5.42
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "PLBL",
+     "name": "Polibeli Group Ltd",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Consumer Cyclical",
+     "change_pct": 35.33,
+     "price_at_pick": 7.24,
+     "currency": "USD",
+     "market_cap_usd": 2652645199,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 7.24
+      },
+      {
+       "date": "2026-11-20",
+       "price": 9.74
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.23
+      }
+     ],
+     "returns": {
+      "1w": 34.53,
+      "2w": 13.67
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LFTO",
+     "name": "Liftoff Mobile, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Communication Services",
+     "change_pct": 34.8,
+     "price_at_pick": 24.44,
+     "currency": "USD",
+     "market_cap_usd": 4141217927,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 24.44
+      },
+      {
+       "date": "2026-11-20",
+       "price": 22.86
+      },
+      {
+       "date": "2026-11-27",
+       "price": 26.14
+      }
+     ],
+     "returns": {
+      "1w": -6.46,
+      "2w": 6.96
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LQDA",
+     "name": "Liquidia Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 29.3,
+     "price_at_pick": 57.41,
+     "currency": "USD",
+     "market_cap_usd": 5173010821,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 57.41
+      },
+      {
+       "date": "2026-11-20",
+       "price": 54.43
+      },
+      {
+       "date": "2026-11-27",
+       "price": 57.61
+      }
+     ],
+     "returns": {
+      "1w": -5.19,
+      "2w": 0.35
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "TOP",
+     "name": "TOP Financial Group Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": 28.3,
+     "price_at_pick": 17.0,
+     "currency": "USD",
+     "market_cap_usd": 2103010602,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 17.0
+      },
+      {
+       "date": "2026-11-20",
+       "price": 15.71
+      },
+      {
+       "date": "2026-11-27",
+       "price": 17.3
+      }
+     ],
+     "returns": {
+      "1w": -7.59,
+      "2w": 1.76
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "FRVO",
+     "name": "Fervo Energy Company",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Utilities",
+     "change_pct": 27.46,
+     "price_at_pick": 11.51,
+     "currency": "USD",
+     "market_cap_usd": 3395690063,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 11.51
+      },
+      {
+       "date": "2026-11-20",
+       "price": 9.99
+      },
+      {
+       "date": "2026-11-27",
+       "price": 10.24
+      }
+     ],
+     "returns": {
+      "1w": -13.21,
+      "2w": -11.03
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LGN",
+     "name": "Legence Corp.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Industrials",
+     "change_pct": 25.4,
+     "price_at_pick": 35.0,
+     "currency": "USD",
+     "market_cap_usd": 2705226930,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-13",
+       "price": 35.0
+      },
+      {
+       "date": "2026-11-20",
+       "price": 32.31
+      },
+      {
+       "date": "2026-11-27",
+       "price": 34.81
+      }
+     ],
+     "returns": {
+      "1w": -7.69,
+      "2w": -0.54
+     },
+     "bench_returns": {
+      "1w": -8.56,
+      "2w": -3.45
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "losers": [
+    {
+     "ticker": "CDLR",
+     "name": "Cadeler plc",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": -76.6,
+     "price_at_pick": 6.73,
+     "currency": "USD",
+     "market_cap_usd": 2391874573,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 6.73
+      },
+      {
+       "date": "2026-11-13",
+       "price": 6.65
+      },
+      {
+       "date": "2026-11-20",
+       "price": 6.37
+      },
+      {
+       "date": "2026-11-27",
+       "price": 5.59
+      }
+     ],
+     "returns": {
+      "1w": -1.19,
+      "2w": -5.35
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LITE",
+     "name": "Lumentum Holdings Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -35.94,
+     "price_at_pick": 538.59,
+     "currency": "USD",
+     "market_cap_usd": 48841990267,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 538.59
+      },
+      {
+       "date": "2026-11-13",
+       "price": 596.62
+      },
+      {
+       "date": "2026-11-20",
+       "price": 460.54
+      },
+      {
+       "date": "2026-11-27",
+       "price": 514.63
+      }
+     ],
+     "returns": {
+      "1w": 10.77,
+      "2w": -14.49
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CVI",
+     "name": "CVR Energy, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Energy",
+     "change_pct": -34.68,
+     "price_at_pick": 38.13,
+     "currency": "USD",
+     "market_cap_usd": 4234178265,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 38.13
+      },
+      {
+       "date": "2026-11-13",
+       "price": 40.93
+      },
+      {
+       "date": "2026-11-20",
+       "price": 32.85
+      },
+      {
+       "date": "2026-11-27",
+       "price": 30.45
+      }
+     ],
+     "returns": {
+      "1w": 7.34,
+      "2w": -13.85
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "DOX",
+     "name": "Amdocs Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -33.01,
+     "price_at_pick": 42.09,
+     "currency": "USD",
+     "market_cap_usd": 4468442776,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 42.09
+      },
+      {
+       "date": "2026-11-13",
+       "price": 44.79
+      },
+      {
+       "date": "2026-11-20",
+       "price": 41.18
+      },
+      {
+       "date": "2026-11-27",
+       "price": 43.62
+      }
+     ],
+     "returns": {
+      "1w": 6.41,
+      "2w": -2.16
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ALO.PA",
+     "name": "Alstom SA",
+     "market": "Evropa",
+     "exchange": "Paříž",
+     "sector": "Industrials",
+     "change_pct": -32.23,
+     "price_at_pick": 10.715,
+     "currency": "EUR",
+     "market_cap_usd": 5413309627,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 10.715
+      },
+      {
+       "date": "2026-11-13",
+       "price": 10.16
+      },
+      {
+       "date": "2026-11-20",
+       "price": 8.38
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.864
+      }
+     ],
+     "returns": {
+      "1w": -5.18,
+      "2w": -21.79
+     },
+     "bench_returns": {
+      "1w": 2.44,
+      "2w": -3.5
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "FSLY",
+     "name": "Fastly, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -31.43,
+     "price_at_pick": 15.85,
+     "currency": "USD",
+     "market_cap_usd": 2555020061,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 15.85
+      },
+      {
+       "date": "2026-11-13",
+       "price": 16.62
+      },
+      {
+       "date": "2026-11-20",
+       "price": 14.91
+      },
+      {
+       "date": "2026-11-27",
+       "price": 16.53
+      }
+     ],
+     "returns": {
+      "1w": 4.86,
+      "2w": -5.93
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "STVN",
+     "name": "Stevanato Group S.p.A.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": -29.98,
+     "price_at_pick": 13.57,
+     "currency": "USD",
+     "market_cap_usd": 3706355928,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 13.57
+      },
+      {
+       "date": "2026-11-13",
+       "price": 15.8
+      },
+      {
+       "date": "2026-11-20",
+       "price": 15.65
+      },
+      {
+       "date": "2026-11-27",
+       "price": 14.92
+      }
+     ],
+     "returns": {
+      "1w": 16.43,
+      "2w": 15.33
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AXTI",
+     "name": "AXT, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -29.39,
+     "price_at_pick": 38.88,
+     "currency": "USD",
+     "market_cap_usd": 2555285077,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 38.88
+      },
+      {
+       "date": "2026-11-13",
+       "price": 41.84
+      },
+      {
+       "date": "2026-11-20",
+       "price": 30.57
+      },
+      {
+       "date": "2026-11-27",
+       "price": 36.37
+      }
+     ],
+     "returns": {
+      "1w": 7.61,
+      "2w": -21.37
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "APP",
+     "name": "AppLovin Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Communication Services",
+     "change_pct": 71.21,
+     "price_at_pick": 391.22,
+     "currency": "USD",
+     "market_cap_usd": 129619819847,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 391.22
+      },
+      {
+       "date": "2026-11-13",
+       "price": 409.1
+      },
+      {
+       "date": "2026-11-20",
+       "price": 348.29
+      },
+      {
+       "date": "2026-11-27",
+       "price": 399.21
+      }
+     ],
+     "returns": {
+      "1w": 4.57,
+      "2w": -10.97
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ARDT",
+     "name": "Ardent Health, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": 43.81,
+     "price_at_pick": 17.3,
+     "currency": "USD",
+     "market_cap_usd": 2412249493,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 17.3
+      },
+      {
+       "date": "2026-11-13",
+       "price": 17.8
+      },
+      {
+       "date": "2026-11-20",
+       "price": 15.08
+      },
+      {
+       "date": "2026-11-27",
+       "price": 16.45
+      }
+     ],
+     "returns": {
+      "1w": 2.89,
+      "2w": -12.83
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "XERS",
+     "name": "Xeris Biopharma Holdings, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 41.92,
+     "price_at_pick": 15.2,
+     "currency": "USD",
+     "market_cap_usd": 2777040543,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 15.2
+      },
+      {
+       "date": "2026-11-13",
+       "price": 16.66
+      },
+      {
+       "date": "2026-11-20",
+       "price": 16.97
+      },
+      {
+       "date": "2026-11-27",
+       "price": 17.93
+      }
+     ],
+     "returns": {
+      "1w": 9.61,
+      "2w": 11.64
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "U",
+     "name": "Unity Software Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": 36.58,
+     "price_at_pick": 51.49,
+     "currency": "USD",
+     "market_cap_usd": 22852740971,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 51.49
+      },
+      {
+       "date": "2026-11-13",
+       "price": 52.81
+      },
+      {
+       "date": "2026-11-20",
+       "price": 44.75
+      },
+      {
+       "date": "2026-11-27",
+       "price": 50.3
+      }
+     ],
+     "returns": {
+      "1w": 2.56,
+      "2w": -13.09
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "VCEL",
+     "name": "Vericel Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 35.67,
+     "price_at_pick": 54.62,
+     "currency": "USD",
+     "market_cap_usd": 2787245983,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 54.62
+      },
+      {
+       "date": "2026-11-13",
+       "price": 56.96
+      },
+      {
+       "date": "2026-11-20",
+       "price": 57.52
+      },
+      {
+       "date": "2026-11-27",
+       "price": 61.37
+      }
+     ],
+     "returns": {
+      "1w": 4.28,
+      "2w": 5.31
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BETA",
+     "name": "BETA Technologies, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 35.26,
+     "price_at_pick": 27.12,
+     "currency": "USD",
+     "market_cap_usd": 6372199252,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 27.12
+      },
+      {
+       "date": "2026-11-13",
+       "price": 23.33
+      },
+      {
+       "date": "2026-11-20",
+       "price": 17.13
+      },
+      {
+       "date": "2026-11-27",
+       "price": 17.16
+      }
+     ],
+     "returns": {
+      "1w": -13.97,
+      "2w": -36.84
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "TMDX",
+     "name": "TransMedics Group, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 33.72,
+     "price_at_pick": 88.24,
+     "currency": "USD",
+     "market_cap_usd": 3064917762,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 88.24
+      },
+      {
+       "date": "2026-11-13",
+       "price": 91.38
+      },
+      {
+       "date": "2026-11-20",
+       "price": 85.25
+      },
+      {
+       "date": "2026-11-27",
+       "price": 96.18
+      }
+     ],
+     "returns": {
+      "1w": 3.56,
+      "2w": -3.39
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RUN",
+     "name": "Sunrun Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 33.42,
+     "price_at_pick": 9.98,
+     "currency": "USD",
+     "market_cap_usd": 2414767286,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-11-06",
+       "price": 9.98
+      },
+      {
+       "date": "2026-11-13",
+       "price": 8.63
+      },
+      {
+       "date": "2026-11-20",
+       "price": 6.6
+      },
+      {
+       "date": "2026-11-27",
+       "price": 6.97
+      }
+     ],
+     "returns": {
+      "1w": -13.53,
+      "2w": -33.87
+     },
+     "bench_returns": {
+      "1w": 2.59,
+      "2w": -6.19
+     },
+     "verdict": "ceka",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "losers": [
+    {
+     "ticker": "XP",
+     "name": "XP Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -53.01,
+     "price_at_pick": 14.29,
+     "currency": "USD",
+     "market_cap_usd": 7084676489,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 14.29
+      },
+      {
+       "date": "2026-11-06",
+       "price": 15.14
+      },
+      {
+       "date": "2026-11-13",
+       "price": 15.49
+      },
+      {
+       "date": "2026-11-20",
+       "price": 13.13
+      },
+      {
+       "date": "2026-11-27",
+       "price": 16.99
+      }
+     ],
+     "returns": {
+      "1w": 5.95,
+      "2w": 8.4,
+      "4w": 18.89
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "IOVA",
+     "name": "Iovance Biotherapeutics, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -39.82,
+     "price_at_pick": 8.48,
+     "currency": "USD",
+     "market_cap_usd": 3923315469,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 8.48
+      },
+      {
+       "date": "2026-11-06",
+       "price": 8.04
+      },
+      {
+       "date": "2026-11-13",
+       "price": 7.76
+      },
+      {
+       "date": "2026-11-20",
+       "price": 6.9
+      },
+      {
+       "date": "2026-11-27",
+       "price": 7.12
+      }
+     ],
+     "returns": {
+      "1w": -5.19,
+      "2w": -8.49,
+      "4w": -16.04
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BBD",
+     "name": "Banco Bradesco S.A.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Financial Services",
+     "change_pct": -37.35,
+     "price_at_pick": 2.55,
+     "currency": "USD",
+     "market_cap_usd": 28471713064,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 2.55
+      },
+      {
+       "date": "2026-11-06",
+       "price": 2.54
+      },
+      {
+       "date": "2026-11-13",
+       "price": 2.57
+      },
+      {
+       "date": "2026-11-20",
+       "price": 2.23
+      },
+      {
+       "date": "2026-11-27",
+       "price": 2.8
+      }
+     ],
+     "returns": {
+      "1w": -0.39,
+      "2w": 0.78,
+      "4w": 9.8
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RDDT",
+     "name": "Reddit, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Communication Services",
+     "change_pct": -36.41,
+     "price_at_pick": 91.73,
+     "currency": "USD",
+     "market_cap_usd": 17712488593,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 91.73
+      },
+      {
+       "date": "2026-11-06",
+       "price": 95.1
+      },
+      {
+       "date": "2026-11-13",
+       "price": 98.45
+      },
+      {
+       "date": "2026-11-20",
+       "price": 85.33
+      },
+      {
+       "date": "2026-11-27",
+       "price": 93.83
+      }
+     ],
+     "returns": {
+      "1w": 3.67,
+      "2w": 7.33,
+      "4w": 2.29
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "NOW",
+     "name": "ServiceNow, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": -33.87,
+     "price_at_pick": 105.12,
+     "currency": "USD",
+     "market_cap_usd": 109105837891,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 105.12
+      },
+      {
+       "date": "2026-11-06",
+       "price": 101.97
+      },
+      {
+       "date": "2026-11-13",
+       "price": 102.25
+      },
+      {
+       "date": "2026-11-20",
+       "price": 87.61
+      },
+      {
+       "date": "2026-11-27",
+       "price": 92.8
+      }
+     ],
+     "returns": {
+      "1w": -3.0,
+      "2w": -2.73,
+      "4w": -11.72
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "PAGS",
+     "name": "PagSeguro Digital Ltd.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": -30.59,
+     "price_at_pick": 7.94,
+     "currency": "USD",
+     "market_cap_usd": 2181414853,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 7.94
+      },
+      {
+       "date": "2026-11-06",
+       "price": 7.6
+      },
+      {
+       "date": "2026-11-13",
+       "price": 7.98
+      },
+      {
+       "date": "2026-11-20",
+       "price": 7.31
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.27
+      }
+     ],
+     "returns": {
+      "1w": -4.28,
+      "2w": 0.5,
+      "4w": 4.16
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SBS",
+     "name": "Companhia de Saneamento Básico do Estado de São Paulo - SABESP",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Utilities",
+     "change_pct": -29.06,
+     "price_at_pick": 4.54,
+     "currency": "USD",
+     "market_cap_usd": 16010161657,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 4.54
+      },
+      {
+       "date": "2026-11-06",
+       "price": 4.81
+      },
+      {
+       "date": "2026-11-13",
+       "price": 4.92
+      },
+      {
+       "date": "2026-11-20",
+       "price": 4.49
+      },
+      {
+       "date": "2026-11-27",
+       "price": 5.41
+      }
+     ],
+     "returns": {
+      "1w": 5.95,
+      "2w": 8.37,
+      "4w": 19.16
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ALNY",
+     "name": "Alnylam Pharmaceuticals, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -26.35,
+     "price_at_pick": 165.0,
+     "currency": "USD",
+     "market_cap_usd": 22099700040,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 165.0
+      },
+      {
+       "date": "2026-11-06",
+       "price": 155.94
+      },
+      {
+       "date": "2026-11-13",
+       "price": 165.04
+      },
+      {
+       "date": "2026-11-20",
+       "price": 143.82
+      },
+      {
+       "date": "2026-11-27",
+       "price": 162.7
+      }
+     ],
+     "returns": {
+      "1w": -5.49,
+      "2w": 0.02,
+      "4w": -1.39
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "GMAB.CO",
+     "name": "Genmab A/S",
+     "market": "Evropa",
+     "exchange": "Kodaň",
+     "sector": "Healthcare",
+     "change_pct": 47.96,
+     "price_at_pick": 3912.0,
+     "currency": "DKK",
+     "market_cap_usd": 35247346836,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 3912.0
+      },
+      {
+       "date": "2026-11-06",
+       "price": 3527.0
+      },
+      {
+       "date": "2026-11-13",
+       "price": 3448.0
+      },
+      {
+       "date": "2026-11-20",
+       "price": 3469.0
+      },
+      {
+       "date": "2026-11-27",
+       "price": 3910.0
+      }
+     ],
+     "returns": {
+      "1w": -9.84,
+      "2w": -11.86,
+      "4w": -0.05
+     },
+     "bench_returns": {
+      "1w": 0.24,
+      "2w": 2.69,
+      "4w": -0.45
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "SGRY",
+     "name": "Surgery Partners, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 47.37,
+     "price_at_pick": 23.21,
+     "currency": "USD",
+     "market_cap_usd": 3037753066,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 23.21
+      },
+      {
+       "date": "2026-11-06",
+       "price": 23.2
+      },
+      {
+       "date": "2026-11-13",
+       "price": 26.95
+      },
+      {
+       "date": "2026-11-20",
+       "price": 26.78
+      },
+      {
+       "date": "2026-11-27",
+       "price": 26.75
+      }
+     ],
+     "returns": {
+      "1w": -0.04,
+      "2w": 16.11,
+      "4w": 15.25
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ADT",
+     "name": "ADT Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 42.9,
+     "price_at_pick": 9.86,
+     "currency": "USD",
+     "market_cap_usd": 7203036514,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 9.86
+      },
+      {
+       "date": "2026-11-06",
+       "price": 9.86
+      },
+      {
+       "date": "2026-11-13",
+       "price": 9.9
+      },
+      {
+       "date": "2026-11-20",
+       "price": 9.87
+      },
+      {
+       "date": "2026-11-27",
+       "price": 9.95
+      }
+     ],
+     "returns": {
+      "1w": 0.0,
+      "2w": 0.41,
+      "4w": 0.91
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "GKOS",
+     "name": "Glaukos Corporation",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": 32.83,
+     "price_at_pick": 237.6,
+     "currency": "USD",
+     "market_cap_usd": 14065176673,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 237.6
+      },
+      {
+       "date": "2026-11-06",
+       "price": 224.41
+      },
+      {
+       "date": "2026-11-13",
+       "price": 245.72
+      },
+      {
+       "date": "2026-11-20",
+       "price": 237.31
+      },
+      {
+       "date": "2026-11-27",
+       "price": 264.06
+      }
+     ],
+     "returns": {
+      "1w": -5.55,
+      "2w": 3.42,
+      "4w": 11.14
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AXGN",
+     "name": "Axogen, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 29.72,
+     "price_at_pick": 49.37,
+     "currency": "USD",
+     "market_cap_usd": 2948905336,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 49.37
+      },
+      {
+       "date": "2026-11-06",
+       "price": 50.02
+      },
+      {
+       "date": "2026-11-13",
+       "price": 55.93
+      },
+      {
+       "date": "2026-11-20",
+       "price": 55.75
+      },
+      {
+       "date": "2026-11-27",
+       "price": 60.62
+      }
+     ],
+     "returns": {
+      "1w": 1.32,
+      "2w": 13.29,
+      "4w": 22.79
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "HRI",
+     "name": "Herc Holdings Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 29.39,
+     "price_at_pick": 165.76,
+     "currency": "USD",
+     "market_cap_usd": 5546892337,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 165.76
+      },
+      {
+       "date": "2026-11-06",
+       "price": 151.94
+      },
+      {
+       "date": "2026-11-13",
+       "price": 165.39
+      },
+      {
+       "date": "2026-11-20",
+       "price": 133.55
+      },
+      {
+       "date": "2026-11-27",
+       "price": 144.96
+      }
+     ],
+     "returns": {
+      "1w": -8.34,
+      "2w": -0.22,
+      "4w": -12.55
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BHC",
+     "name": "Bausch Health Companies Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": 27.33,
+     "price_at_pick": 8.2,
+     "currency": "USD",
+     "market_cap_usd": 3068987000,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 8.2
+      },
+      {
+       "date": "2026-11-06",
+       "price": 8.18
+      },
+      {
+       "date": "2026-11-13",
+       "price": 8.35
+      },
+      {
+       "date": "2026-11-20",
+       "price": 8.22
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.67
+      }
+     ],
+     "returns": {
+      "1w": -0.24,
+      "2w": 1.83,
+      "4w": 5.73
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "HAYW",
+     "name": "Hayward Holdings, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 27.23,
+     "price_at_pick": 16.12,
+     "currency": "USD",
+     "market_cap_usd": 3359249087,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-30",
+       "price": 16.12
+      },
+      {
+       "date": "2026-11-06",
+       "price": 16.24
+      },
+      {
+       "date": "2026-11-13",
+       "price": 16.45
+      },
+      {
+       "date": "2026-11-20",
+       "price": 15.84
+      },
+      {
+       "date": "2026-11-27",
+       "price": 16.69
+      }
+     ],
+     "returns": {
+      "1w": 0.74,
+      "2w": 2.05,
+      "4w": 3.54
+     },
+     "bench_returns": {
+      "1w": -2.7,
+      "2w": -0.18,
+      "4w": -3.63
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "losers": [
+    {
+     "ticker": "CRS",
+     "name": "Carpenter Technology Corporation",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": -24.51,
+     "price_at_pick": 284.66,
+     "currency": "USD",
+     "market_cap_usd": 14102265237,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 284.66
+      },
+      {
+       "date": "2026-10-30",
+       "price": 283.08
+      },
+      {
+       "date": "2026-11-06",
+       "price": 278.31
+      },
+      {
+       "date": "2026-11-13",
+       "price": 291.57
+      },
+      {
+       "date": "2026-11-20",
+       "price": 254.0
+      },
+      {
+       "date": "2026-11-27",
+       "price": 264.14
+      }
+     ],
+     "returns": {
+      "1w": -0.56,
+      "2w": -2.23,
+      "4w": -10.77
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "FPS",
+     "name": "Forgent Power Solutions, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": -23.55,
+     "price_at_pick": 24.22,
+     "currency": "USD",
+     "market_cap_usd": 6649046028,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 24.22
+      },
+      {
+       "date": "2026-10-30",
+       "price": 25.81
+      },
+      {
+       "date": "2026-11-06",
+       "price": 19.48
+      },
+      {
+       "date": "2026-11-13",
+       "price": 22.12
+      },
+      {
+       "date": "2026-11-20",
+       "price": 18.0
+      },
+      {
+       "date": "2026-11-27",
+       "price": 19.66
+      }
+     ],
+     "returns": {
+      "1w": 6.56,
+      "2w": -19.57,
+      "4w": -25.68
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CORT",
+     "name": "Corcept Therapeutics Incorporated",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -22.06,
+     "price_at_pick": 85.86,
+     "currency": "USD",
+     "market_cap_usd": 9396785406,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 85.86
+      },
+      {
+       "date": "2026-10-30",
+       "price": 81.12
+      },
+      {
+       "date": "2026-11-06",
+       "price": 72.77
+      },
+      {
+       "date": "2026-11-13",
+       "price": 72.94
+      },
+      {
+       "date": "2026-11-20",
+       "price": 63.62
+      },
+      {
+       "date": "2026-11-27",
+       "price": 66.38
+      }
+     ],
+     "returns": {
+      "1w": -5.52,
+      "2w": -15.25,
+      "4w": -25.9
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LKQ",
+     "name": "LKQ Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Consumer Cyclical",
+     "change_pct": -21.64,
+     "price_at_pick": 17.42,
+     "currency": "USD",
+     "market_cap_usd": 4396774521,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 17.42
+      },
+      {
+       "date": "2026-10-30",
+       "price": 18.56
+      },
+      {
+       "date": "2026-11-06",
+       "price": 20.05
+      },
+      {
+       "date": "2026-11-13",
+       "price": 19.47
+      },
+      {
+       "date": "2026-11-20",
+       "price": 18.51
+      },
+      {
+       "date": "2026-11-27",
+       "price": 19.86
+      }
+     ],
+     "returns": {
+      "1w": 6.54,
+      "2w": 15.1,
+      "4w": 6.26
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SE",
+     "name": "Sea Limited",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": -20.41,
+     "price_at_pick": 74.63,
+     "currency": "USD",
+     "market_cap_usd": 45709718195,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 74.63
+      },
+      {
+       "date": "2026-10-30",
+       "price": 74.24
+      },
+      {
+       "date": "2026-11-06",
+       "price": 75.73
+      },
+      {
+       "date": "2026-11-13",
+       "price": 75.36
+      },
+      {
+       "date": "2026-11-20",
+       "price": 62.63
+      },
+      {
+       "date": "2026-11-27",
+       "price": 69.11
+      }
+     ],
+     "returns": {
+      "1w": -0.52,
+      "2w": 1.47,
+      "4w": -16.08
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ATS.VI",
+     "name": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+     "market": "Evropa",
+     "exchange": "Vídeň",
+     "sector": "Technology",
+     "change_pct": -20.21,
+     "price_at_pick": 139.0,
+     "currency": "EUR",
+     "market_cap_usd": 5897291509,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 139.0
+      },
+      {
+       "date": "2026-10-30",
+       "price": 134.4
+      },
+      {
+       "date": "2026-11-06",
+       "price": 105.8
+      },
+      {
+       "date": "2026-11-13",
+       "price": 123.4
+      },
+      {
+       "date": "2026-11-20",
+       "price": 97.5
+      },
+      {
+       "date": "2026-11-27",
+       "price": 105.0
+      }
+     ],
+     "returns": {
+      "1w": -3.31,
+      "2w": -23.88,
+      "4w": -29.86
+     },
+     "bench_returns": {
+      "1w": 1.73,
+      "2w": 1.98,
+      "4w": -1.59
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "RGC",
+     "name": "Regencell Bioscience Holdings Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -20.02,
+     "price_at_pick": 7.67,
+     "currency": "USD",
+     "market_cap_usd": 3803433202,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 7.67
+      },
+      {
+       "date": "2026-10-30",
+       "price": 6.71
+      },
+      {
+       "date": "2026-11-06",
+       "price": 5.27
+      },
+      {
+       "date": "2026-11-13",
+       "price": 4.94
+      },
+      {
+       "date": "2026-11-20",
+       "price": 4.18
+      },
+      {
+       "date": "2026-11-27",
+       "price": 4.98
+      }
+     ],
+     "returns": {
+      "1w": -12.52,
+      "2w": -31.29,
+      "4w": -45.5
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "FCFS",
+     "name": "FirstCash Holdings, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -19.75,
+     "price_at_pick": 172.75,
+     "currency": "USD",
+     "market_cap_usd": 7408845165,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 172.75
+      },
+      {
+       "date": "2026-10-30",
+       "price": 181.25
+      },
+      {
+       "date": "2026-11-06",
+       "price": 185.67
+      },
+      {
+       "date": "2026-11-13",
+       "price": 184.7
+      },
+      {
+       "date": "2026-11-20",
+       "price": 165.7
+      },
+      {
+       "date": "2026-11-27",
+       "price": 179.47
+      }
+     ],
+     "returns": {
+      "1w": 4.92,
+      "2w": 7.48,
+      "4w": -4.08
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "BRZE",
+     "name": "Braze, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 56.37,
+     "price_at_pick": 45.88,
+     "currency": "USD",
+     "market_cap_usd": 5211706743,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 45.88
+      },
+      {
+       "date": "2026-10-30",
+       "price": 45.75
+      },
+      {
+       "date": "2026-11-06",
+       "price": 45.79
+      },
+      {
+       "date": "2026-11-13",
+       "price": 46.64
+      },
+      {
+       "date": "2026-11-20",
+       "price": 46.28
+      },
+      {
+       "date": "2026-11-27",
+       "price": 46.51
+      }
+     ],
+     "returns": {
+      "1w": -0.28,
+      "2w": -0.2,
+      "4w": 0.87
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RHI",
+     "name": "Robert Half Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 37.71,
+     "price_at_pick": 45.87,
+     "currency": "USD",
+     "market_cap_usd": 4694809344,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 45.87
+      },
+      {
+       "date": "2026-10-30",
+       "price": 43.73
+      },
+      {
+       "date": "2026-11-06",
+       "price": 41.84
+      },
+      {
+       "date": "2026-11-13",
+       "price": 42.0
+      },
+      {
+       "date": "2026-11-20",
+       "price": 37.44
+      },
+      {
+       "date": "2026-11-27",
+       "price": 37.83
+      }
+     ],
+     "returns": {
+      "1w": -4.67,
+      "2w": -8.79,
+      "4w": -18.38
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "UCB.BR",
+     "name": "UCB SA",
+     "market": "Evropa",
+     "exchange": "Brusel",
+     "sector": "Healthcare",
+     "change_pct": 33.28,
+     "price_at_pick": 272.7,
+     "currency": "EUR",
+     "market_cap_usd": 56780260042,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 272.7
+      },
+      {
+       "date": "2026-10-30",
+       "price": 281.4
+      },
+      {
+       "date": "2026-11-06",
+       "price": 290.9
+      },
+      {
+       "date": "2026-11-13",
+       "price": 296.5
+      },
+      {
+       "date": "2026-11-20",
+       "price": 279.6
+      },
+      {
+       "date": "2026-11-27",
+       "price": 289.5
+      }
+     ],
+     "returns": {
+      "1w": 3.19,
+      "2w": 6.67,
+      "4w": 2.53
+     },
+     "bench_returns": {
+      "1w": 1.73,
+      "2w": 1.98,
+      "4w": -1.59
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "IRON",
+     "name": "Disc Medicine, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 31.09,
+     "price_at_pick": 74.51,
+     "currency": "USD",
+     "market_cap_usd": 3393248235,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 74.51
+      },
+      {
+       "date": "2026-10-30",
+       "price": 80.84
+      },
+      {
+       "date": "2026-11-06",
+       "price": 78.91
+      },
+      {
+       "date": "2026-11-13",
+       "price": 80.0
+      },
+      {
+       "date": "2026-11-20",
+       "price": 75.14
+      },
+      {
+       "date": "2026-11-27",
+       "price": 89.95
+      }
+     ],
+     "returns": {
+      "1w": 8.5,
+      "2w": 5.91,
+      "4w": 0.85
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BHVN",
+     "name": "Biohaven Ltd.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": 28.76,
+     "price_at_pick": 13.88,
+     "currency": "USD",
+     "market_cap_usd": 2096695898,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 13.88
+      },
+      {
+       "date": "2026-10-30",
+       "price": 15.42
+      },
+      {
+       "date": "2026-11-06",
+       "price": 14.48
+      },
+      {
+       "date": "2026-11-13",
+       "price": 13.82
+      },
+      {
+       "date": "2026-11-20",
+       "price": 12.39
+      },
+      {
+       "date": "2026-11-27",
+       "price": 14.96
+      }
+     ],
+     "returns": {
+      "1w": 11.1,
+      "2w": 4.32,
+      "4w": -10.73
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "NTSK",
+     "name": "Netskope, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 27.79,
+     "price_at_pick": 24.28,
+     "currency": "USD",
+     "market_cap_usd": 9920510802,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 24.28
+      },
+      {
+       "date": "2026-10-30",
+       "price": 24.3
+      },
+      {
+       "date": "2026-11-06",
+       "price": 21.3
+      },
+      {
+       "date": "2026-11-13",
+       "price": 21.75
+      },
+      {
+       "date": "2026-11-20",
+       "price": 23.93
+      },
+      {
+       "date": "2026-11-27",
+       "price": 28.5
+      }
+     ],
+     "returns": {
+      "1w": 0.08,
+      "2w": -12.27,
+      "4w": -1.44
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "MANE",
+     "name": "Veradermics, Incorporated",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": 27.53,
+     "price_at_pick": 138.78,
+     "currency": "USD",
+     "market_cap_usd": 5855887553,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 138.78
+      },
+      {
+       "date": "2026-10-30",
+       "price": 139.69
+      },
+      {
+       "date": "2026-11-06",
+       "price": 138.78
+      },
+      {
+       "date": "2026-11-13",
+       "price": 129.66
+      },
+      {
+       "date": "2026-11-20",
+       "price": 119.52
+      },
+      {
+       "date": "2026-11-27",
+       "price": 130.38
+      }
+     ],
+     "returns": {
+      "1w": 0.66,
+      "2w": 0.0,
+      "4w": -13.88
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "APPN",
+     "name": "Appian Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 27.16,
+     "price_at_pick": 52.35,
+     "currency": "USD",
+     "market_cap_usd": 3736920567,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-23",
+       "price": 52.35
+      },
+      {
+       "date": "2026-10-30",
+       "price": 49.1
+      },
+      {
+       "date": "2026-11-06",
+       "price": 51.6
+      },
+      {
+       "date": "2026-11-13",
+       "price": 54.51
+      },
+      {
+       "date": "2026-11-20",
+       "price": 51.79
+      },
+      {
+       "date": "2026-11-27",
+       "price": 56.13
+      }
+     ],
+     "returns": {
+      "1w": -6.21,
+      "2w": -1.43,
+      "4w": -1.07
+     },
+     "bench_returns": {
+      "1w": -0.56,
+      "2w": -3.25,
+      "4w": -9.23
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "losers": [
+    {
+     "ticker": "CIFR",
+     "name": "Cipher Digital Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -33.58,
+     "price_at_pick": 8.98,
+     "currency": "USD",
+     "market_cap_usd": 4098158506,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 8.98
+      },
+      {
+       "date": "2026-10-23",
+       "price": 7.94
+      },
+      {
+       "date": "2026-10-30",
+       "price": 7.29
+      },
+      {
+       "date": "2026-11-06",
+       "price": 6.545
+      },
+      {
+       "date": "2026-11-13",
+       "price": 6.86
+      },
+      {
+       "date": "2026-11-20",
+       "price": 5.435
+      },
+      {
+       "date": "2026-11-27",
+       "price": 5.68
+      }
+     ],
+     "returns": {
+      "1w": -11.58,
+      "2w": -18.82,
+      "4w": -23.61
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AAOI",
+     "name": "Applied Optoelectronics, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -31.07,
+     "price_at_pick": 75.57,
+     "currency": "USD",
+     "market_cap_usd": 6859602681,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 75.57
+      },
+      {
+       "date": "2026-10-23",
+       "price": 67.51
+      },
+      {
+       "date": "2026-10-30",
+       "price": 69.05
+      },
+      {
+       "date": "2026-11-06",
+       "price": 50.13
+      },
+      {
+       "date": "2026-11-13",
+       "price": 49.89
+      },
+      {
+       "date": "2026-11-20",
+       "price": 32.93
+      },
+      {
+       "date": "2026-11-27",
+       "price": 40.9
+      }
+     ],
+     "returns": {
+      "1w": -10.67,
+      "2w": -8.63,
+      "4w": -33.98
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "FRVO",
+     "name": "Fervo Energy Company",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Utilities",
+     "change_pct": -29.6,
+     "price_at_pick": 9.68,
+     "currency": "USD",
+     "market_cap_usd": 2855801928,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 9.68
+      },
+      {
+       "date": "2026-10-23",
+       "price": 8.04
+      },
+      {
+       "date": "2026-10-30",
+       "price": 8.28
+      },
+      {
+       "date": "2026-11-06",
+       "price": 9.03
+      },
+      {
+       "date": "2026-11-13",
+       "price": 11.51
+      },
+      {
+       "date": "2026-11-20",
+       "price": 9.99
+      },
+      {
+       "date": "2026-11-27",
+       "price": 10.24
+      }
+     ],
+     "returns": {
+      "1w": -16.94,
+      "2w": -14.46,
+      "4w": 18.9
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "OUST",
+     "name": "Ouster, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -28.75,
+     "price_at_pick": 28.43,
+     "currency": "USD",
+     "market_cap_usd": 2075309537,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 28.43
+      },
+      {
+       "date": "2026-10-23",
+       "price": 29.69
+      },
+      {
+       "date": "2026-10-30",
+       "price": 29.74
+      },
+      {
+       "date": "2026-11-06",
+       "price": 34.795
+      },
+      {
+       "date": "2026-11-13",
+       "price": 33.48
+      },
+      {
+       "date": "2026-11-20",
+       "price": 23.8
+      },
+      {
+       "date": "2026-11-27",
+       "price": 28.23
+      }
+     ],
+     "returns": {
+      "1w": 4.43,
+      "2w": 4.61,
+      "4w": 17.76
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "VICR",
+     "name": "Vicor Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -28.03,
+     "price_at_pick": 191.5,
+     "currency": "USD",
+     "market_cap_usd": 8837456900,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 191.5
+      },
+      {
+       "date": "2026-10-23",
+       "price": 176.04
+      },
+      {
+       "date": "2026-10-30",
+       "price": 191.09
+      },
+      {
+       "date": "2026-11-06",
+       "price": 146.88
+      },
+      {
+       "date": "2026-11-13",
+       "price": 159.05
+      },
+      {
+       "date": "2026-11-20",
+       "price": 125.09
+      },
+      {
+       "date": "2026-11-27",
+       "price": 131.17
+      }
+     ],
+     "returns": {
+      "1w": -8.07,
+      "2w": -0.21,
+      "4w": -16.95
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SMTC",
+     "name": "Semtech Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -27.0,
+     "price_at_pick": 136.73,
+     "currency": "USD",
+     "market_cap_usd": 12821275067,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 136.73
+      },
+      {
+       "date": "2026-10-23",
+       "price": 132.0
+      },
+      {
+       "date": "2026-10-30",
+       "price": 127.38
+      },
+      {
+       "date": "2026-11-06",
+       "price": 103.21
+      },
+      {
+       "date": "2026-11-13",
+       "price": 114.59
+      },
+      {
+       "date": "2026-11-20",
+       "price": 87.63
+      },
+      {
+       "date": "2026-11-27",
+       "price": 97.36
+      }
+     ],
+     "returns": {
+      "1w": -3.46,
+      "2w": -6.84,
+      "4w": -16.19
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "DOCN",
+     "name": "DigitalOcean Holdings, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": -26.8,
+     "price_at_pick": 98.69,
+     "currency": "USD",
+     "market_cap_usd": 11645105960,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 98.69
+      },
+      {
+       "date": "2026-10-23",
+       "price": 93.22
+      },
+      {
+       "date": "2026-10-30",
+       "price": 89.65
+      },
+      {
+       "date": "2026-11-06",
+       "price": 72.48
+      },
+      {
+       "date": "2026-11-13",
+       "price": 86.32
+      },
+      {
+       "date": "2026-11-20",
+       "price": 66.76
+      },
+      {
+       "date": "2026-11-27",
+       "price": 73.48
+      }
+     ],
+     "returns": {
+      "1w": -5.54,
+      "2w": -9.16,
+      "4w": -12.53
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "VIAV",
+     "name": "Viavi Solutions Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -26.57,
+     "price_at_pick": 33.38,
+     "currency": "USD",
+     "market_cap_usd": 8208880695,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 33.38
+      },
+      {
+       "date": "2026-10-23",
+       "price": 30.45
+      },
+      {
+       "date": "2026-10-30",
+       "price": 29.92
+      },
+      {
+       "date": "2026-11-06",
+       "price": 28.47
+      },
+      {
+       "date": "2026-11-13",
+       "price": 30.72
+      },
+      {
+       "date": "2026-11-20",
+       "price": 26.71
+      },
+      {
+       "date": "2026-11-27",
+       "price": 28.15
+      }
+     ],
+     "returns": {
+      "1w": -8.78,
+      "2w": -10.37,
+      "4w": -7.97
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "RGC",
+     "name": "Regencell Bioscience Holdings Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 30.48,
+     "price_at_pick": 9.59,
+     "currency": "USD",
+     "market_cap_usd": 4755531242,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 9.59
+      },
+      {
+       "date": "2026-10-23",
+       "price": 7.67
+      },
+      {
+       "date": "2026-10-30",
+       "price": 6.71
+      },
+      {
+       "date": "2026-11-06",
+       "price": 5.27
+      },
+      {
+       "date": "2026-11-13",
+       "price": 4.94
+      },
+      {
+       "date": "2026-11-20",
+       "price": 4.18
+      },
+      {
+       "date": "2026-11-27",
+       "price": 4.98
+      }
+     ],
+     "returns": {
+      "1w": -20.02,
+      "2w": -30.03,
+      "4w": -48.49
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LQDA",
+     "name": "Liquidia Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 25.46,
+     "price_at_pick": 34.35,
+     "currency": "USD",
+     "market_cap_usd": 3095156145,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 34.35
+      },
+      {
+       "date": "2026-10-23",
+       "price": 42.65
+      },
+      {
+       "date": "2026-10-30",
+       "price": 45.06
+      },
+      {
+       "date": "2026-11-06",
+       "price": 44.4
+      },
+      {
+       "date": "2026-11-13",
+       "price": 57.41
+      },
+      {
+       "date": "2026-11-20",
+       "price": 54.43
+      },
+      {
+       "date": "2026-11-27",
+       "price": 57.61
+      }
+     ],
+     "returns": {
+      "1w": 24.16,
+      "2w": 31.18,
+      "4w": 67.13
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BSP",
+     "name": "Bending Spoons S.p.A.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 23.84,
+     "price_at_pick": 47.07,
+     "currency": "USD",
+     "market_cap_usd": 30912711825,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 47.07
+      },
+      {
+       "date": "2026-10-23",
+       "price": 44.08
+      },
+      {
+       "date": "2026-10-30",
+       "price": 45.52
+      },
+      {
+       "date": "2026-11-06",
+       "price": 42.41
+      },
+      {
+       "date": "2026-11-13",
+       "price": 41.08
+      },
+      {
+       "date": "2026-11-20",
+       "price": 41.05
+      },
+      {
+       "date": "2026-11-27",
+       "price": 45.03
+      }
+     ],
+     "returns": {
+      "1w": -6.35,
+      "2w": -3.29,
+      "4w": -12.73
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "FIGS",
+     "name": "FIGS, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": 21.17,
+     "price_at_pick": 19.12,
+     "currency": "USD",
+     "market_cap_usd": 3169553514,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 19.12
+      },
+      {
+       "date": "2026-10-23",
+       "price": 20.2
+      },
+      {
+       "date": "2026-10-30",
+       "price": 21.31
+      },
+      {
+       "date": "2026-11-06",
+       "price": 19.82
+      },
+      {
+       "date": "2026-11-13",
+       "price": 22.05
+      },
+      {
+       "date": "2026-11-20",
+       "price": 20.07
+      },
+      {
+       "date": "2026-11-27",
+       "price": 22.59
+      }
+     ],
+     "returns": {
+      "1w": 5.65,
+      "2w": 11.45,
+      "4w": 15.32
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RCO.PA",
+     "name": "Rémy Cointreau SA",
+     "market": "Evropa",
+     "exchange": "Paříž",
+     "sector": "Consumer Defensive",
+     "change_pct": 20.56,
+     "price_at_pick": 51.55,
+     "currency": "EUR",
+     "market_cap_usd": 2962437851,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 51.55
+      },
+      {
+       "date": "2026-10-23",
+       "price": 52.15
+      },
+      {
+       "date": "2026-10-30",
+       "price": 50.65
+      },
+      {
+       "date": "2026-11-06",
+       "price": 52.1
+      },
+      {
+       "date": "2026-11-13",
+       "price": 51.85
+      },
+      {
+       "date": "2026-11-20",
+       "price": 50.45
+      },
+      {
+       "date": "2026-11-27",
+       "price": 55.8
+      }
+     ],
+     "returns": {
+      "1w": 1.16,
+      "2w": -1.75,
+      "4w": 0.58
+     },
+     "bench_returns": {
+      "1w": -1.39,
+      "2w": 0.31,
+      "4w": 3.01
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "BBWI",
+     "name": "Bath & Body Works, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": 16.15,
+     "price_at_pick": 20.14,
+     "currency": "USD",
+     "market_cap_usd": 3984190526,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 20.14
+      },
+      {
+       "date": "2026-10-23",
+       "price": 20.95
+      },
+      {
+       "date": "2026-10-30",
+       "price": 22.77
+      },
+      {
+       "date": "2026-11-06",
+       "price": 21.36
+      },
+      {
+       "date": "2026-11-13",
+       "price": 21.39
+      },
+      {
+       "date": "2026-11-20",
+       "price": 18.66
+      },
+      {
+       "date": "2026-11-27",
+       "price": 20.47
+      }
+     ],
+     "returns": {
+      "1w": 4.02,
+      "2w": 13.06,
+      "4w": 6.21
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RHM.DE",
+     "name": "Rheinmetall AG",
+     "market": "Evropa",
+     "exchange": "Xetra",
+     "sector": "Industrials",
+     "change_pct": 16.09,
+     "price_at_pick": 1090.2,
+     "currency": "EUR",
+     "market_cap_usd": 55561339355,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 1090.2
+      },
+      {
+       "date": "2026-10-23",
+       "price": 1019.0
+      },
+      {
+       "date": "2026-10-30",
+       "price": 1037.6
+      },
+      {
+       "date": "2026-11-06",
+       "price": 812.7
+      },
+      {
+       "date": "2026-11-13",
+       "price": 765.5
+      },
+      {
+       "date": "2026-11-20",
+       "price": 693.4
+      },
+      {
+       "date": "2026-11-27",
+       "price": 791.1
+      }
+     ],
+     "returns": {
+      "1w": -6.53,
+      "2w": -4.82,
+      "4w": -29.78
+     },
+     "bench_returns": {
+      "1w": -1.39,
+      "2w": 0.31,
+      "4w": 3.01
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "^STOXX"
+    },
+    {
+     "ticker": "FICO",
+     "name": "Fair Isaac Corporation",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": 15.52,
+     "price_at_pick": 771.19,
+     "currency": "USD",
+     "market_cap_usd": 16488758688,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-16",
+       "price": 771.19
+      },
+      {
+       "date": "2026-10-23",
+       "price": 815.31
+      },
+      {
+       "date": "2026-10-30",
+       "price": 711.23
+      },
+      {
+       "date": "2026-11-06",
+       "price": 704.55
+      },
+      {
+       "date": "2026-11-13",
+       "price": 720.19
+      },
+      {
+       "date": "2026-11-20",
+       "price": 694.31
+      },
+      {
+       "date": "2026-11-27",
+       "price": 708.57
+      }
+     ],
+     "returns": {
+      "1w": 5.72,
+      "2w": -7.77,
+      "4w": -6.61
+     },
+     "bench_returns": {
+      "1w": -0.43,
+      "2w": -0.99,
+      "4w": -1.16
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "losers": [
+    {
+     "ticker": "AEHR",
+     "name": "Aehr Test Systems, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -21.05,
+     "price_at_pick": 84.64,
+     "currency": "USD",
+     "market_cap_usd": 2775751090,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 84.64
+      },
+      {
+       "date": "2026-10-16",
+       "price": 60.6
+      },
+      {
+       "date": "2026-10-23",
+       "price": 55.31
+      },
+      {
+       "date": "2026-10-30",
+       "price": 54.89
+      },
+      {
+       "date": "2026-11-06",
+       "price": 53.57
+      },
+      {
+       "date": "2026-11-13",
+       "price": 56.98
+      },
+      {
+       "date": "2026-11-20",
+       "price": 39.84
+      },
+      {
+       "date": "2026-11-27",
+       "price": 43.6
+      }
+     ],
+     "returns": {
+      "1w": -28.4,
+      "2w": -34.65,
+      "4w": -36.71
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "AXTI",
+     "name": "AXT, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -20.27,
+     "price_at_pick": 68.46,
+     "currency": "USD",
+     "market_cap_usd": 4499352089,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 68.46
+      },
+      {
+       "date": "2026-10-16",
+       "price": 51.47
+      },
+      {
+       "date": "2026-10-23",
+       "price": 52.08
+      },
+      {
+       "date": "2026-10-30",
+       "price": 55.06
+      },
+      {
+       "date": "2026-11-06",
+       "price": 38.88
+      },
+      {
+       "date": "2026-11-13",
+       "price": 41.84
+      },
+      {
+       "date": "2026-11-20",
+       "price": 30.57
+      },
+      {
+       "date": "2026-11-27",
+       "price": 36.37
+      }
+     ],
+     "returns": {
+      "1w": -24.82,
+      "2w": -23.93,
+      "4w": -43.21
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "EQPT",
+     "name": "EquipmentShare.com Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Industrials",
+     "change_pct": -18.46,
+     "price_at_pick": 15.085,
+     "currency": "USD",
+     "market_cap_usd": 3827671575,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 15.085
+      },
+      {
+       "date": "2026-10-16",
+       "price": 13.585
+      },
+      {
+       "date": "2026-10-23",
+       "price": 16.01
+      },
+      {
+       "date": "2026-10-30",
+       "price": 17.18
+      },
+      {
+       "date": "2026-11-06",
+       "price": 14.68
+      },
+      {
+       "date": "2026-11-13",
+       "price": 15.42
+      },
+      {
+       "date": "2026-11-20",
+       "price": 13.5
+      },
+      {
+       "date": "2026-11-27",
+       "price": 16.29
+      }
+     ],
+     "returns": {
+      "1w": -9.94,
+      "2w": 6.13,
+      "4w": -2.68
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CLSK",
+     "name": "CleanSpark, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -17.62,
+     "price_at_pick": 10.495,
+     "currency": "USD",
+     "market_cap_usd": 2734049744,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 10.495
+      },
+      {
+       "date": "2026-10-16",
+       "price": 8.4
+      },
+      {
+       "date": "2026-10-23",
+       "price": 7.88
+      },
+      {
+       "date": "2026-10-30",
+       "price": 7.67
+      },
+      {
+       "date": "2026-11-06",
+       "price": 6.16
+      },
+      {
+       "date": "2026-11-13",
+       "price": 6.65
+      },
+      {
+       "date": "2026-11-20",
+       "price": 4.89
+      },
+      {
+       "date": "2026-11-27",
+       "price": 5.15
+      }
+     ],
+     "returns": {
+      "1w": -19.96,
+      "2w": -24.92,
+      "4w": -41.31
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SPHR",
+     "name": "Sphere Entertainment Co.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Communication Services",
+     "change_pct": -17.03,
+     "price_at_pick": 106.41,
+     "currency": "USD",
+     "market_cap_usd": 3860927794,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 106.41
+      },
+      {
+       "date": "2026-10-16",
+       "price": 103.53
+      },
+      {
+       "date": "2026-10-23",
+       "price": 108.94
+      },
+      {
+       "date": "2026-10-30",
+       "price": 109.14
+      },
+      {
+       "date": "2026-11-06",
+       "price": 120.02
+      },
+      {
+       "date": "2026-11-13",
+       "price": 125.56
+      },
+      {
+       "date": "2026-11-20",
+       "price": 119.27
+      },
+      {
+       "date": "2026-11-27",
+       "price": 132.28
+      }
+     ],
+     "returns": {
+      "1w": -2.71,
+      "2w": 2.38,
+      "4w": 12.79
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ano",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "INFQ",
+     "name": "Infleqtion, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": -16.05,
+     "price_at_pick": 11.04,
+     "currency": "USD",
+     "market_cap_usd": 2497766264,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 11.04
+      },
+      {
+       "date": "2026-10-16",
+       "price": 8.55
+      },
+      {
+       "date": "2026-10-23",
+       "price": 8.75
+      },
+      {
+       "date": "2026-10-30",
+       "price": 8.88
+      },
+      {
+       "date": "2026-11-06",
+       "price": 8.89
+      },
+      {
+       "date": "2026-11-13",
+       "price": 8.48
+      },
+      {
+       "date": "2026-11-20",
+       "price": 6.32
+      },
+      {
+       "date": "2026-11-27",
+       "price": 7.05
+      }
+     ],
+     "returns": {
+      "1w": -22.55,
+      "2w": -20.74,
+      "4w": -19.47
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "IREN",
+     "name": "IREN Limited",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -15.73,
+     "price_at_pick": 35.19,
+     "currency": "USD",
+     "market_cap_usd": 14933135655,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 35.19
+      },
+      {
+       "date": "2026-10-16",
+       "price": 26.99
+      },
+      {
+       "date": "2026-10-23",
+       "price": 24.905
+      },
+      {
+       "date": "2026-10-30",
+       "price": 23.95
+      },
+      {
+       "date": "2026-11-06",
+       "price": 21.64
+      },
+      {
+       "date": "2026-11-13",
+       "price": 18.17
+      },
+      {
+       "date": "2026-11-20",
+       "price": 11.82
+      },
+      {
+       "date": "2026-11-27",
+       "price": 13.61
+      }
+     ],
+     "returns": {
+      "1w": -23.3,
+      "2w": -29.23,
+      "4w": -38.51
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "MAAS",
+     "name": "Maase Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -15.62,
+     "price_at_pick": 11.56,
+     "currency": "USD",
+     "market_cap_usd": 5112067871,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 11.56
+      },
+      {
+       "date": "2026-10-16",
+       "price": 12.02
+      },
+      {
+       "date": "2026-10-23",
+       "price": 12.2
+      },
+      {
+       "date": "2026-10-30",
+       "price": 12.25
+      },
+      {
+       "date": "2026-11-06",
+       "price": 10.19
+      },
+      {
+       "date": "2026-11-13",
+       "price": 9.98
+      },
+      {
+       "date": "2026-11-20",
+       "price": 9.18
+      },
+      {
+       "date": "2026-11-27",
+       "price": 11.13
+      }
+     ],
+     "returns": {
+      "1w": 3.98,
+      "2w": 5.54,
+      "4w": -11.85
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "kategorie": null,
+     "bench": "SPY"
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "XP",
+     "name": "XP Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": 49.86,
+     "price_at_pick": 32.22,
+     "currency": "USD",
+     "market_cap_usd": 15973987806,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 32.22
+      },
+      {
+       "date": "2026-10-16",
+       "price": 29.23
+      },
+      {
+       "date": "2026-10-23",
+       "price": 30.41
+      },
+      {
+       "date": "2026-10-30",
+       "price": 14.29
+      },
+      {
+       "date": "2026-11-06",
+       "price": 15.14
+      },
+      {
+       "date": "2026-11-13",
+       "price": 15.49
+      },
+      {
+       "date": "2026-11-20",
+       "price": 13.13
+      },
+      {
+       "date": "2026-11-27",
+       "price": 16.99
+      }
+     ],
+     "returns": {
+      "1w": -9.28,
+      "2w": -5.62,
+      "4w": -53.01
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "INTR",
+     "name": "Inter & Co, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": 40.15,
+     "price_at_pick": 7.68,
+     "currency": "USD",
+     "market_cap_usd": 3391051877,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 7.68
+      },
+      {
+       "date": "2026-10-16",
+       "price": 6.73
+      },
+      {
+       "date": "2026-10-23",
+       "price": 7.19
+      },
+      {
+       "date": "2026-10-30",
+       "price": 4.01
+      },
+      {
+       "date": "2026-11-06",
+       "price": 3.86
+      },
+      {
+       "date": "2026-11-13",
+       "price": 4.15
+      },
+      {
+       "date": "2026-11-20",
+       "price": 3.6
+      },
+      {
+       "date": "2026-11-27",
+       "price": 4.66
+      }
+     ],
+     "returns": {
+      "1w": -12.37,
+      "2w": -6.38,
+      "4w": -49.74
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "OPCH",
+     "name": "Option Care Health, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 37.23,
+     "price_at_pick": 31.07,
+     "currency": "USD",
+     "market_cap_usd": 4654276758,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 31.07
+      },
+      {
+       "date": "2026-10-16",
+       "price": 31.2
+      },
+      {
+       "date": "2026-10-23",
+       "price": 31.22
+      },
+      {
+       "date": "2026-10-30",
+       "price": 31.83
+      },
+      {
+       "date": "2026-11-06",
+       "price": 31.65
+      },
+      {
+       "date": "2026-11-13",
+       "price": 31.65
+      },
+      {
+       "date": "2026-11-20",
+       "price": 31.59
+      },
+      {
+       "date": "2026-11-27",
+       "price": 31.68
+      }
+     ],
+     "returns": {
+      "1w": 0.42,
+      "2w": 0.48,
+      "4w": 1.87
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "PTC",
+     "name": "PTC Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 35.01,
+     "price_at_pick": 194.45,
+     "currency": "USD",
+     "market_cap_usd": 21200044310,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 194.45
+      },
+      {
+       "date": "2026-10-16",
+       "price": 192.98
+      },
+      {
+       "date": "2026-10-23",
+       "price": 193.8
+      },
+      {
+       "date": "2026-10-30",
+       "price": 195.54
+      },
+      {
+       "date": "2026-11-06",
+       "price": 195.07
+      },
+      {
+       "date": "2026-11-13",
+       "price": 196.0
+      },
+      {
+       "date": "2026-11-20",
+       "price": 195.1
+      },
+      {
+       "date": "2026-11-27",
+       "price": 196.85
+      }
+     ],
+     "returns": {
+      "1w": -0.76,
+      "2w": -0.33,
+      "4w": 0.32
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "STNE",
+     "name": "StoneCo Ltd.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 30.47,
+     "price_at_pick": 12.46,
+     "currency": "USD",
+     "market_cap_usd": 2830165530,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 12.46
+      },
+      {
+       "date": "2026-10-16",
+       "price": 11.28
+      },
+      {
+       "date": "2026-10-23",
+       "price": 11.48
+      },
+      {
+       "date": "2026-10-30",
+       "price": 7.75
+      },
+      {
+       "date": "2026-11-06",
+       "price": 7.51
+      },
+      {
+       "date": "2026-11-13",
+       "price": 7.92
+      },
+      {
+       "date": "2026-11-20",
+       "price": 7.15
+      },
+      {
+       "date": "2026-11-27",
+       "price": 8.1
+      }
+     ],
+     "returns": {
+      "1w": -9.47,
+      "2w": -7.87,
+      "4w": -39.73
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "PCVX",
+     "name": "Vaxcyte, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 26.38,
+     "price_at_pick": 71.38,
+     "currency": "USD",
+     "market_cap_usd": 11299452209,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 71.38
+      },
+      {
+       "date": "2026-10-16",
+       "price": 63.62
+      },
+      {
+       "date": "2026-10-23",
+       "price": 60.43
+      },
+      {
+       "date": "2026-10-30",
+       "price": 62.03
+      },
+      {
+       "date": "2026-11-06",
+       "price": 63.89
+      },
+      {
+       "date": "2026-11-13",
+       "price": 63.37
+      },
+      {
+       "date": "2026-11-20",
+       "price": 55.39
+      },
+      {
+       "date": "2026-11-27",
+       "price": 63.42
+      }
+     ],
+     "returns": {
+      "1w": -10.87,
+      "2w": -15.34,
+      "4w": -10.49
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SBS",
+     "name": "Companhia de Saneamento Básico do Estado de São Paulo - SABESP",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Utilities",
+     "change_pct": 25.28,
+     "price_at_pick": 6.74,
+     "currency": "USD",
+     "market_cap_usd": 23768389166,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 6.74
+      },
+      {
+       "date": "2026-10-16",
+       "price": 6.26
+      },
+      {
+       "date": "2026-10-23",
+       "price": 6.4
+      },
+      {
+       "date": "2026-10-30",
+       "price": 4.54
+      },
+      {
+       "date": "2026-11-06",
+       "price": 4.81
+      },
+      {
+       "date": "2026-11-13",
+       "price": 4.92
+      },
+      {
+       "date": "2026-11-20",
+       "price": 4.49
+      },
+      {
+       "date": "2026-11-27",
+       "price": 5.41
+      }
+     ],
+     "returns": {
+      "1w": -7.12,
+      "2w": -5.04,
+      "4w": -28.64
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ne",
+     "typ": null,
+     "bench": "SPY"
+    },
+    {
+     "ticker": "RXO",
+     "name": "RXO, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Industrials",
+     "change_pct": 24.38,
+     "price_at_pick": 29.08,
+     "currency": "USD",
+     "market_cap_usd": 4796776696,
+     "duvod": null,
+     "zdroje": [],
+     "ai": "neprobehlo",
+     "history": [
+      {
+       "date": "2026-10-09",
+       "price": 29.08
+      },
+      {
+       "date": "2026-10-16",
+       "price": 28.6
+      },
+      {
+       "date": "2026-10-23",
+       "price": 28.75
+      },
+      {
+       "date": "2026-10-30",
+       "price": 27.49
+      },
+      {
+       "date": "2026-11-06",
+       "price": 27.6
+      },
+      {
+       "date": "2026-11-13",
+       "price": 28.42
+      },
+      {
+       "date": "2026-11-20",
+       "price": 28.26
+      },
+      {
+       "date": "2026-11-27",
+       "price": 29.47
+      }
+     ],
+     "returns": {
+      "1w": -1.65,
+      "2w": -1.13,
+      "4w": -5.09
+     },
+     "bench_returns": {
+      "1w": -1.97,
+      "2w": -2.39,
+      "4w": -5.56
+     },
+     "verdict": "ano",
+     "typ": null,
+     "bench": "SPY"
+    }
+   ]
+  }
+ ]
+}

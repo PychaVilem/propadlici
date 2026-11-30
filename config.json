@@ -1,0 +1,36 @@
+{
+  "pocet_propadu": 8,
+  "pocet_rustu": 8,
+  "min_trzni_kapitalizace_usd": 2000000000,
+  "min_prumerny_denni_objem_usd": 1000000,
+  "model": "claude-haiku-5-5",
+  "model_poznamka": "Pro kvalitnější analýzu přepni na claude-sonnet-5-5",
+  "ai_tydny_zpet": 2,
+  "davka_tickeru": 200,
+  "pauza_mezi_davkami_s": 2,
+  "simulace_castka_eur": 10,
+  "simulace_poplatek_smena_pct": 0.15,
+  "benchmark_usa": "SPY",
+  "benchmark_evropa": "^STOXX",
+  "svetovy_etf": ["VWCE.DE", "ACWI"],
+  "indexy": {
+    "^GSPC": "S&P 500",
+    "^NDX": "Nasdaq 100",
+    "^STOXX": "STOXX Europe 600",
+    "^GDAXI": "DAX",
+    "FPXAA.PR": "PX (Praha)"
+  },
+  "sektory_usa": {
+    "XLK": "Technologie",
+    "XLF": "Finance",
+    "XLE": "Energie",
+    "XLV": "Zdravotnictví",
+    "XLI": "Průmysl",
+    "XLY": "Zbytná spotřeba",
+    "XLP": "Základní spotřeba",
+    "XLU": "Utility",
+    "XLB": "Materiály",
+    "XLRE": "Nemovitosti",
+    "XLC": "Komunikace"
+  }
+}

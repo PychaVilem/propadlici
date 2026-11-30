@@ -1,0 +1,57 @@
+name: Týdenní aktualizace
+
+on:
+  schedule:
+    - cron: "30 21 * * 5"   # každý pátek 21:30 UTC
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Kolik týdnů zpětně doplnit (0 = jen poslední týden)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Keš mezivýsledků (ceny, seznamy tickerů)
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: propadlici-${{ github.run_id }}
+          restore-keys: propadlici-
+
+      - run: pip install -r requirements.txt
+
+      - name: Aktualizace dat
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python scripts/update.py --backfill "${{ github.event.inputs.backfill || '0' }}"
+
+      - name: Commit dat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.json
+          if git diff --cached --quiet; then
+            echo "Žádné změny."
+          else
+            git commit -m "Data: týden $(date -u +%Y-%m-%d)"
+            git push
+          fi

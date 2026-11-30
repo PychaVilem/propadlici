@@ -1,0 +1,185 @@
+{
+ "updated": "2026-11-30T06:27+00:00",
+ "events": [
+  {
+   "ticker": "CHA",
+   "name": "Chagee Holdings Limited",
+   "date": "2026-11-30",
+   "source": "výběr"
+  },
+  {
+   "ticker": "CTVA",
+   "name": "Corteva, Inc.",
+   "date": "2027-02-02",
+   "source": "výběr"
+  },
+  {
+   "ticker": "DOX",
+   "name": "Amdocs Limited",
+   "date": "2027-02-02",
+   "source": "výběr"
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum Holdings Inc.",
+   "date": "2027-02-02",
+   "source": "výběr"
+  },
+  {
+   "ticker": "CENTA",
+   "name": "Central Garden & Pet Company",
+   "date": "2027-02-03",
+   "source": "výběr"
+  },
+  {
+   "ticker": "MOD",
+   "name": "Modexus Solutions, Inc.",
+   "date": "2027-02-03",
+   "source": "výběr"
+  },
+  {
+   "ticker": "ROCK-B.CO",
+   "name": "Rockwool A/S",
+   "date": "2027-02-03",
+   "source": "výběr"
+  },
+  {
+   "ticker": "SNEX",
+   "name": "StoneX Group Inc.",
+   "date": "2027-02-03",
+   "source": "výběr"
+  },
+  {
+   "ticker": "ARWR",
+   "name": "Arrowhead Pharmaceuticals, Inc.",
+   "date": "2027-02-04",
+   "source": "výběr"
+  },
+  {
+   "ticker": "BILL",
+   "name": "BILL Holdings, Inc.",
+   "date": "2027-02-04",
+   "source": "výběr"
+  },
+  {
+   "ticker": "IREN",
+   "name": "IREN Limited",
+   "date": "2027-02-04",
+   "source": "výběr"
+  },
+  {
+   "ticker": "MSTR",
+   "name": "Strategy Inc",
+   "date": "2027-02-04",
+   "source": "výběr"
+  },
+  {
+   "ticker": "ACM",
+   "name": "AECOM",
+   "date": "2027-02-08",
+   "source": "výběr"
+  },
+  {
+   "ticker": "TSN",
+   "name": "Tyson Foods, Inc.",
+   "date": "2027-02-08",
+   "source": "výběr"
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin Corporation",
+   "date": "2027-02-10",
+   "source": "výběr"
+  },
+  {
+   "ticker": "FSLY",
+   "name": "Fastly, Inc.",
+   "date": "2027-02-10",
+   "source": "výběr"
+  },
+  {
+   "ticker": "U",
+   "name": "Unity Software Inc.",
+   "date": "2027-02-10",
+   "source": "výběr"
+  },
+  {
+   "ticker": "CBK.DE",
+   "name": "Commerzbank AG",
+   "date": "2027-02-11",
+   "source": "výběr"
+  },
+  {
+   "ticker": "TU",
+   "name": "TELUS Corporation",
+   "date": "2027-02-12",
+   "source": "výběr"
+  },
+  {
+   "ticker": "COGT",
+   "name": "Cogent Biosciences, Inc.",
+   "date": "2027-02-16",
+   "source": "výběr"
+  },
+  {
+   "ticker": "CVI",
+   "name": "CVR Energy, Inc.",
+   "date": "2027-02-17",
+   "source": "výběr"
+  },
+  {
+   "ticker": "NAMS",
+   "name": "NewAmsterdam Pharma Company N.V.",
+   "date": "2027-02-17",
+   "source": "výběr"
+  },
+  {
+   "ticker": "AXTI",
+   "name": "AXT, Inc.",
+   "date": "2027-02-18",
+   "source": "výběr"
+  },
+  {
+   "ticker": "INSM",
+   "name": "Insmed Incorporated",
+   "date": "2027-02-18",
+   "source": "výběr"
+  },
+  {
+   "ticker": "IBRX",
+   "name": "ImmunityBio, Inc.",
+   "date": "2027-02-22",
+   "source": "výběr"
+  },
+  {
+   "ticker": "NTNX",
+   "name": "Nutanix, Inc.",
+   "date": "2027-02-24",
+   "source": "výběr"
+  },
+  {
+   "ticker": "ANF",
+   "name": "Abercrombie & Fitch Co.",
+   "date": "2027-03-03",
+   "source": "výběr"
+  },
+  {
+   "ticker": "DY",
+   "name": "Dycom Industries, Inc.",
+   "date": "2027-03-03",
+   "source": "výběr"
+  },
+  {
+   "ticker": "BZ",
+   "name": "Kanzhun Limited",
+   "date": "2027-03-17",
+   "source": "výběr"
+  },
+  {
+   "ticker": "GDS",
+   "name": "GDS Holdings Limited",
+   "date": "2027-03-23",
+   "source": "výběr"
+  }
+ ]
+}

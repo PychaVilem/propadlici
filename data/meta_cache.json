@@ -1,0 +1,5342 @@
+{
+ "SXTC": {
+  "shares_tried": "2026-11-30",
+  "shares": 103575,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SDEV": {
+  "shares_tried": "2026-11-30",
+  "shares": 73802472,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DKI": {
+  "shares_tried": "2026-11-30",
+  "shares": 1020944,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "WHLR": {
+  "shares_tried": "2026-11-30",
+  "shares": 2220906,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VCIG": {
+  "shares_tried": "2026-11-30",
+  "shares": 535619,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRBU": {
+  "shares_tried": "2026-11-30",
+  "shares": 108036729,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XRPN": {
+  "shares_tried": "2026-11-30",
+  "shares": 58404994,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SSM": {
+  "shares_tried": "2026-11-30",
+  "shares": 3760162,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SBFM": {
+  "shares_tried": "2026-11-30",
+  "shares": 823772,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RZAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 55643389,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KAPA": {
+  "shares_tried": "2026-11-30",
+  "shares": 4685025,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INV": {
+  "shares_tried": "2026-11-30",
+  "shares": 104700186,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NIVF": {
+  "shares_tried": "2026-11-30",
+  "shares": 52596223,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NXTS": {
+  "shares_tried": "2026-11-30",
+  "shares": 666660,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SGRX": {
+  "shares_tried": "2026-11-30",
+  "shares": 516405,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AVBP": {
+  "shares_tried": "2026-11-30",
+  "shares": 51723074,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZBAO": {
+  "shares_tried": "2026-11-30",
+  "shares": 9921127,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZNB": {
+  "shares_tried": "2026-11-30",
+  "shares": 6597935,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IPW": {
+  "shares_tried": "2026-11-30",
+  "shares": 802325,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NXH": {
+  "shares_tried": "2026-11-30",
+  "shares": 110017208,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BZAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 145013417,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AMOD": {
+  "shares_tried": "2026-11-30",
+  "shares": 63915726,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NXL": {
+  "shares_tried": "2026-11-30",
+  "shares": 1236560,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FTHM": {
+  "shares_tried": "2026-11-30",
+  "shares": 34591564,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GRML": {
+  "shares_tried": "2026-11-30",
+  "shares": 14819209,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NFE": {
+  "shares_tried": "2026-11-30",
+  "shares": 16321555,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GLND": {
+  "shares_tried": "2026-11-30",
+  "shares": 43815400,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MKDW": {
+  "shares_tried": "2026-11-30",
+  "shares": 1817720,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "YFOR": {
+  "shares_tried": "2026-11-30",
+  "shares": 6508881,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CDNL": {
+  "shares_tried": "2026-11-30",
+  "shares": 21373255,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BAFN": {
+  "shares_tried": "2026-11-30",
+  "shares": 32219248,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RUBI": {
+  "shares_tried": "2026-11-30",
+  "shares": 540694,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AVAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 37292522,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARQQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 17402411,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DCX": {
+  "shares_tried": "2026-11-30",
+  "shares": 3434438,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 1488031,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZTG": {
+  "shares_tried": "2026-11-30",
+  "shares": 24087179,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GMEX": {
+  "shares_tried": "2026-11-30",
+  "shares": 671513,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AXG": {
+  "shares_tried": "2026-11-30",
+  "shares": 3212355,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ORBS": {
+  "shares_tried": "2026-11-30",
+  "shares": 382890063,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CDT": {
+  "shares_tried": "2026-11-30",
+  "shares": 1900144,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RGP": {
+  "shares_tried": "2026-11-30",
+  "shares": 34701302,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MRLN": {
+  "shares_tried": "2026-11-30",
+  "shares": 102418930,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BTTC": {
+  "shares_tried": "2026-11-30",
+  "shares": 14996962,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BENF": {
+  "shares_tried": "2026-11-30",
+  "shares": 19176656,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DTSS": {
+  "shares_tried": "2026-11-30",
+  "shares": 16737285,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALMR": {
+  "shares_tried": "2026-11-30",
+  "shares": 69481651,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FLUX": {
+  "shares_tried": "2026-11-30",
+  "shares": 21963702,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BRNX": {
+  "shares_tried": "2026-11-30",
+  "shares": 501269,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VERI": {
+  "shares_tried": "2026-11-30",
+  "shares": 121629006,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HSCS": {
+  "shares_tried": "2026-11-30",
+  "shares": 5759319,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BDRX": {
+  "shares_tried": "2026-11-30",
+  "shares": 524240,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KNDI": {
+  "shares_tried": "2026-11-30",
+  "shares": 10092537,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NUAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 140569465,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SHAZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 38478328,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EGG": {
+  "shares_tried": "2026-11-30",
+  "shares": 27845200,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AGMH": {
+  "shares_tried": "2026-11-30",
+  "shares": 3966746,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "WCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 2683152,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VJET": {
+  "shares_tried": "2026-11-30",
+  "shares": 3397626,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ANGO": {
+  "shares_tried": "2026-11-30",
+  "shares": 42054450,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KALA": {
+  "shares_tried": "2026-11-30",
+  "shares": 644660,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LNZ.VI": {
+  "shares_tried": "2026-11-30",
+  "shares": 73374542,
+  "currency": "EUR",
+  "fetched": "2026-11-30"
+ },
+ "DXST": {
+  "shares_tried": "2026-11-30",
+  "shares": 2842128,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NTCL": {
+  "shares_tried": "2026-11-30",
+  "shares": 958558,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ANTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 37943650,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AVX": {
+  "shares_tried": "2026-11-30",
+  "shares": 9480988,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XTND": {
+  "shares_tried": "2026-11-30",
+  "shares": 262289994,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LGHL": {
+  "shares_tried": "2026-11-30",
+  "shares": 46144,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VELO": {
+  "shares_tried": "2026-11-30",
+  "shares": 32260870,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IMCC": {
+  "shares_tried": "2026-11-30",
+  "shares": 614721,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HUMA": {
+  "shares_tried": "2026-11-30",
+  "shares": 277798105,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GLAS": {
+  "shares_tried": "2026-11-30",
+  "shares": 100095110,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MYSZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 1312256,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CYCU": {
+  "shares_tried": "2026-11-30",
+  "shares": 3795622,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BIAF": {
+  "shares_tried": "2026-11-30",
+  "shares": 1820006,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALDX": {
+  "shares_tried": "2026-11-30",
+  "shares": 60356541,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MTEK": {
+  "shares_tried": "2026-11-30",
+  "shares": 10559300,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EOSE": {
+  "shares_tried": "2026-11-30",
+  "shares": 366363999,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BKYI": {
+  "shares_tried": "2026-11-30",
+  "shares": 2035149,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AEHR": {
+  "shares_tried": "2026-11-30",
+  "shares": 32794791,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Aehr Test Systems, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "exchange": "NasdaqCM"
+ },
+ "TDIC": {
+  "shares_tried": "2026-11-30",
+  "shares": 4985583,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TNMG": {
+  "shares_tried": "2026-11-30",
+  "shares": 760573,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DUOT": {
+  "shares_tried": "2026-11-30",
+  "shares": 34283465,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BTBT": {
+  "shares_tried": "2026-11-30",
+  "shares": 361075850,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "YSS": {
+  "shares_tried": "2026-11-30",
+  "shares": 135569398,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GYGY": {
+  "shares_tried": "2026-11-30",
+  "shares": 14392000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SCYX": {
+  "shares_tried": "2026-11-30",
+  "shares": 9953155,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AXTI": {
+  "shares_tried": "2026-11-30",
+  "shares": 65722351,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "AXT, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "exchange": "NasdaqGS"
+ },
+ "BRUN": {
+  "shares_tried": "2026-11-30",
+  "shares": 84181141,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FISN": {
+  "shares_tried": "2026-11-30",
+  "shares": 58909588,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EMAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 628809487,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QMLS": {
+  "shares_tried": "2026-11-30",
+  "shares": 34846795,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MEDS": {
+  "shares_tried": "2026-11-30",
+  "shares": 5724857,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CHGA": {
+  "shares_tried": "2026-11-30",
+  "shares": 1936274,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ABR": {
+  "shares_tried": "2026-11-30",
+  "shares": 184176631,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "REFR": {
+  "shares_tried": "2026-11-30",
+  "shares": 34867786,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BFLR": {
+  "shares_tried": "2026-11-30",
+  "shares": 97806304,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MVIS": {
+  "shares_tried": "2026-11-30",
+  "shares": 40646944,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BNKK": {
+  "shares_tried": "2026-11-30",
+  "shares": 8583083,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PMAX": {
+  "shares_tried": "2026-11-30",
+  "shares": 3661965,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NWGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 706602,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NCPL": {
+  "shares_tried": "2026-11-30",
+  "shares": 8018428,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JELD": {
+  "shares_tried": "2026-11-30",
+  "shares": 86774941,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EQPT": {
+  "shares_tried": "2026-11-30",
+  "shares": 253740243,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "EquipmentShare.com Inc.",
+  "sector": "Industrials",
+  "industry": "Rental & Leasing Services",
+  "exchange": "NasdaqGS"
+ },
+ "PUSA": {
+  "shares_tried": "2026-11-30",
+  "shares": 170838681,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AVXL": {
+  "shares_tried": "2026-11-30",
+  "shares": 92696842,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DFNS": {
+  "shares_tried": "2026-11-30",
+  "shares": 5655334,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TNXP": {
+  "shares_tried": "2026-11-30",
+  "shares": 19431516,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARAY": {
+  "shares_tried": "2026-11-30",
+  "shares": 3000000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XRTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 2246566,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DBGI": {
+  "shares_tried": "2026-11-30",
+  "shares": 11852012,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CLSK": {
+  "shares_tried": "2026-11-30",
+  "shares": 260509745,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "CleanSpark, Inc.",
+  "sector": "Financial Services",
+  "industry": "Capital Markets",
+  "exchange": "NasdaqCM"
+ },
+ "NRGV": {
+  "shares_tried": "2026-11-30",
+  "shares": 184430566,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DGXX": {
+  "shares_tried": "2026-11-30",
+  "shares": 101400022,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FFTT": {
+  "shares_tried": "2026-11-30",
+  "shares": 3481147,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SWMR": {
+  "shares_tried": "2026-11-30",
+  "shares": 19402274,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VBIO": {
+  "shares_tried": "2026-11-30",
+  "shares": 573599,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLXN": {
+  "shares_tried": "2026-11-30",
+  "shares": 649528,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SMJF": {
+  "shares_tried": "2026-11-30",
+  "shares": 27705000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OPNW": {
+  "shares_tried": "2026-11-30",
+  "shares": 15615199,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SPHR": {
+  "shares_tried": "2026-11-30",
+  "shares": 36283504,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Sphere Entertainment Co.",
+  "sector": "Communication Services",
+  "industry": "Entertainment",
+  "exchange": "NYSE"
+ },
+ "YDES": {
+  "shares_tried": "2026-11-30",
+  "shares": 70831346,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DCOY": {
+  "shares_tried": "2026-11-30",
+  "shares": 2385282,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DPRO": {
+  "shares_tried": "2026-11-30",
+  "shares": 39142756,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OPTT": {
+  "shares_tried": "2026-11-30",
+  "shares": 16821896,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZENA": {
+  "shares_tried": "2026-11-30",
+  "shares": 201157883,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BAND": {
+  "shares_tried": "2026-11-30",
+  "shares": 32383411,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SHMD": {
+  "shares_tried": "2026-11-30",
+  "shares": 62805666,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BETR": {
+  "shares_tried": "2026-11-30",
+  "shares": 19044987,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LABT": {
+  "shares_tried": "2026-11-30",
+  "shares": 8950088,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HIVE": {
+  "shares_tried": "2026-11-30",
+  "shares": 276878228,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LPCN": {
+  "shares_tried": "2026-11-30",
+  "shares": 11073439,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INFQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 226246945,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Infleqtion, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NYSE"
+ },
+ "PFSA": {
+  "shares_tried": "2026-11-30",
+  "shares": 785612,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLNH": {
+  "shares_tried": "2026-11-30",
+  "shares": 258827640,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FCDH": {
+  "shares_tried": "2026-11-30",
+  "shares": 915383,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NAK": {
+  "shares_tried": "2026-11-30",
+  "shares": 562191662,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QCLS": {
+  "shares_tried": "2026-11-30",
+  "shares": 8619201,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KEEL": {
+  "shares_tried": "2026-11-30",
+  "shares": 617883881,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IREN": {
+  "shares_tried": "2026-11-30",
+  "shares": 424357381,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "IREN Limited",
+  "sector": "Financial Services",
+  "industry": "Capital Markets",
+  "exchange": "NasdaqGS"
+ },
+ "NVA": {
+  "shares_tried": "2026-11-30",
+  "shares": 38194368,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MAAS": {
+  "shares_tried": "2026-11-30",
+  "shares": 442220388,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Maase Inc.",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "exchange": "NasdaqGM"
+ },
+ "WFF": {
+  "shares_tried": "2026-11-30",
+  "shares": 2514797,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 2408313,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OLB": {
+  "shares_tried": "2026-11-30",
+  "shares": 31186644,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SAIQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 16818772,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SMXT": {
+  "shares_tried": "2026-11-30",
+  "shares": 4742167,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GIBO": {
+  "shares_tried": "2026-11-30",
+  "shares": 2604704,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PDSB": {
+  "shares_tried": "2026-11-30",
+  "shares": 122704544,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VEEA": {
+  "shares_tried": "2026-11-30",
+  "shares": 4071515,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QTEX": {
+  "shares_tried": "2026-11-30",
+  "shares": 70626738,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FLYE": {
+  "shares_tried": "2026-11-30",
+  "shares": 1632386,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PMI": {
+  "shares_tried": "2026-11-30",
+  "shares": 2661574,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "APUS": {
+  "shares_tried": "2026-11-30",
+  "shares": 1847626,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ADCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 140661880,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XP": {
+  "shares_tried": "2026-11-30",
+  "shares": 495778622,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "XP Inc.",
+  "sector": "Financial Services",
+  "industry": "Capital Markets",
+  "exchange": "NasdaqGS"
+ },
+ "PICS": {
+  "shares_tried": "2026-11-30",
+  "shares": 129587543,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FFR": {
+  "shares_tried": "2026-11-30",
+  "shares": 27674296,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZSQR": {
+  "shares_tried": "2026-11-30",
+  "shares": 53231351,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INTR": {
+  "shares_tried": "2026-11-30",
+  "shares": 441543223,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Inter & Co, Inc.",
+  "sector": "Financial Services",
+  "industry": "Banks - Regional",
+  "exchange": "NasdaqGS"
+ },
+ "ZYBT": {
+  "shares_tried": "2026-11-30",
+  "shares": 47391377,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OPCH": {
+  "shares_tried": "2026-11-30",
+  "shares": 149799704,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Option Care Health, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Care Facilities",
+  "exchange": "NasdaqGS"
+ },
+ "PTC": {
+  "shares_tried": "2026-11-30",
+  "shares": 109025686,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "PTC Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "PRME": {
+  "shares_tried": "2026-11-30",
+  "shares": 222992833,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QNME": {
+  "shares_tried": "2026-11-30",
+  "shares": 34969416,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CPHI": {
+  "shares_tried": "2026-11-30",
+  "shares": 43022002,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CANG": {
+  "shares_tried": "2026-11-30",
+  "shares": 41021967,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JAGX": {
+  "shares_tried": "2026-11-30",
+  "shares": 533839,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STNE": {
+  "shares_tried": "2026-11-30",
+  "shares": 227140090,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "StoneCo Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NasdaqGS"
+ },
+ "BYRN": {
+  "shares_tried": "2026-11-30",
+  "shares": 23404754,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CD": {
+  "shares_tried": "2026-11-30",
+  "shares": 110003800,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VWAV": {
+  "shares_tried": "2026-11-30",
+  "shares": 41260663,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TOPP": {
+  "shares_tried": "2026-11-30",
+  "shares": 4940000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AIFA": {
+  "shares_tried": "2026-11-30",
+  "shares": 6420316,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PCVX": {
+  "shares_tried": "2026-11-30",
+  "shares": 158299981,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Vaxcyte, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "SCTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 18937519,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SBS": {
+  "shares_tried": "2026-11-30",
+  "shares": 3526467355,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Companhia de Saneamento Básico do Estado de São Paulo - SABESP",
+  "sector": "Utilities",
+  "industry": "Utilities - Regulated Water",
+  "exchange": "NYSE"
+ },
+ "QDEL": {
+  "shares_tried": "2026-11-30",
+  "shares": 68612588,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RXO": {
+  "shares_tried": "2026-11-30",
+  "shares": 164951056,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "RXO, Inc.",
+  "sector": "Industrials",
+  "industry": "Trucking",
+  "exchange": "NYSE"
+ },
+ "RPGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 1296003,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 916903,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BBCI": {
+  "shares_tried": "2026-11-30",
+  "shares": 40258296,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GUTS": {
+  "shares_tried": "2026-11-30",
+  "shares": 13264926,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "WORX": {
+  "shares_tried": "2026-11-30",
+  "shares": 1387099,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SPRC": {
+  "shares_tried": "2026-11-30",
+  "shares": 1195689,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HUBC": {
+  "shares_tried": "2026-11-30",
+  "shares": 964994,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XXII": {
+  "shares_tried": "2026-11-30",
+  "shares": 3210207,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DAIC": {
+  "shares_tried": "2026-11-30",
+  "shares": 5386816,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SMX": {
+  "shares_tried": "2026-11-30",
+  "shares": 897717,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FRGT": {
+  "shares_tried": "2026-11-30",
+  "shares": 1895153,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CTNM": {
+  "shares_tried": "2026-11-30",
+  "shares": 39265813,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HCAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 566645,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AXNX": {
+  "shares_tried": "2026-11-30",
+  "shares": 6357090,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "UPB": {
+  "shares_tried": "2026-11-30",
+  "shares": 54811391,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CUE": {
+  "shares_tried": "2026-11-30",
+  "shares": 8359523,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "YMT": {
+  "shares_tried": "2026-11-30",
+  "shares": 2538807,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QMCO": {
+  "shares_tried": "2026-11-30",
+  "shares": 39557393,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BMEA": {
+  "shares_tried": "2026-11-30",
+  "shares": 72678080,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RKDA": {
+  "shares_tried": "2026-11-30",
+  "shares": 6065211,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CIRC": {
+  "shares_tried": "2026-11-30",
+  "shares": 117608649,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BURU": {
+  "shares_tried": "2026-11-30",
+  "shares": 37550842,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SCNI": {
+  "shares_tried": "2026-11-30",
+  "shares": 657606,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "WSHP": {
+  "shares_tried": "2026-11-30",
+  "shares": 11717133,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CAPS": {
+  "shares_tried": "2026-11-30",
+  "shares": 935385,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TWG": {
+  "shares_tried": "2026-11-30",
+  "shares": 627465,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CABO": {
+  "shares_tried": "2026-11-30",
+  "shares": 5680440,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OFAL": {
+  "shares_tried": "2026-11-30",
+  "shares": 930114,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TNYA": {
+  "shares_tried": "2026-11-30",
+  "shares": 227928240,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AGPU": {
+  "shares_tried": "2026-11-30",
+  "shares": 13650314,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CIFR": {
+  "shares_tried": "2026-11-30",
+  "shares": 456365113,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Cipher Digital Inc.",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "exchange": "NasdaqGS"
+ },
+ "AIBZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 63737951,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RETO": {
+  "shares_tried": "2026-11-30",
+  "shares": 296239,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VIVO": {
+  "shares_tried": "2026-11-30",
+  "shares": 34174599,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BLZE": {
+  "shares_tried": "2026-11-30",
+  "shares": 63200000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FMC": {
+  "shares_tried": "2026-11-30",
+  "shares": 155558399,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CISS": {
+  "shares_tried": "2026-11-30",
+  "shares": 1154945,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AKAN": {
+  "shares_tried": "2026-11-30",
+  "shares": 2639467,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SILC": {
+  "shares_tried": "2026-11-30",
+  "shares": 5747611,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CEPL": {
+  "shares_tried": "2026-11-30",
+  "shares": 33088822,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AAOI": {
+  "shares_tried": "2026-11-30",
+  "shares": 90771506,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Applied Optoelectronics, Inc.",
+  "sector": "Technology",
+  "industry": "Communication Equipment",
+  "exchange": "NasdaqGM"
+ },
+ "FJET": {
+  "shares_tried": "2026-11-30",
+  "shares": 54996019,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NCI": {
+  "shares_tried": "2026-11-30",
+  "shares": 1060280,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALMU": {
+  "shares_tried": "2026-11-30",
+  "shares": 19347892,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GRRR": {
+  "shares_tried": "2026-11-30",
+  "shares": 28615882,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INDI": {
+  "shares_tried": "2026-11-30",
+  "shares": 243722438,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ICHR": {
+  "shares_tried": "2026-11-30",
+  "shares": 37576306,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KULR": {
+  "shares_tried": "2026-11-30",
+  "shares": 46280543,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FRVO": {
+  "shares_tried": "2026-11-30",
+  "shares": 295020851,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Fervo Energy Company",
+  "sector": "Utilities",
+  "industry": "Utilities - Renewable",
+  "exchange": "NasdaqGS"
+ },
+ "ANL": {
+  "shares_tried": "2026-11-30",
+  "shares": 64397937,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MI": {
+  "shares_tried": "2026-11-30",
+  "shares": 85492497,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ATYR": {
+  "shares_tried": "2026-11-30",
+  "shares": 2549230,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VNET": {
+  "shares_tried": "2026-11-30",
+  "shares": 285233278,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FBGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 1350001,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BIYA": {
+  "shares_tried": "2026-11-30",
+  "shares": 7624346,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FUN": {
+  "shares_tried": "2026-11-30",
+  "shares": 102309821,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OUST": {
+  "shares_tried": "2026-11-30",
+  "shares": 72997169,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Ouster, Inc.",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "exchange": "NasdaqGS"
+ },
+ "SECZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 163536181,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SOS": {
+  "shares_tried": "2026-11-30",
+  "shares": 8088385,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XELB": {
+  "shares_tried": "2026-11-30",
+  "shares": 7614217,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AREC": {
+  "shares_tried": "2026-11-30",
+  "shares": 107000433,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FTFT": {
+  "shares_tried": "2026-11-30",
+  "shares": 8674730,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "REA": {
+  "shares_tried": "2026-11-30",
+  "shares": 20961020,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VICR": {
+  "shares_tried": "2026-11-30",
+  "shares": 46148600,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Vicor Corporation",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "exchange": "NasdaqGS"
+ },
+ "PDFS": {
+  "shares_tried": "2026-11-30",
+  "shares": 42251428,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FCEL": {
+  "shares_tried": "2026-11-30",
+  "shares": 79954196,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QVCG": {
+  "shares_tried": "2026-11-30",
+  "shares": 49999897,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FTH": {
+  "shares_tried": "2026-11-30",
+  "shares": 25843945,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RXT": {
+  "shares_tried": "2026-11-30",
+  "shares": 263048856,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZONE": {
+  "shares_tried": "2026-11-30",
+  "shares": 8498283,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TENX": {
+  "shares_tried": "2026-11-30",
+  "shares": 45536448,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TSSI": {
+  "shares_tried": "2026-11-30",
+  "shares": 28220220,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SMTC": {
+  "shares_tried": "2026-11-30",
+  "shares": 93770756,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Semtech Corporation",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "exchange": "NasdaqGS"
+ },
+ "CABA": {
+  "shares_tried": "2026-11-30",
+  "shares": 215720392,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DOCN": {
+  "shares_tried": "2026-11-30",
+  "shares": 117996815,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "DigitalOcean Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NYSE"
+ },
+ "QSI": {
+  "shares_tried": "2026-11-30",
+  "shares": 219742414,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BTCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 11800567,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AEVA": {
+  "shares_tried": "2026-11-30",
+  "shares": 69896274,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VIAV": {
+  "shares_tried": "2026-11-30",
+  "shares": 245922122,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Viavi Solutions Inc.",
+  "sector": "Technology",
+  "industry": "Communication Equipment",
+  "exchange": "NasdaqGS"
+ },
+ "TCRT": {
+  "shares_tried": "2026-11-30",
+  "shares": 4208359,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JBDI": {
+  "shares_tried": "2026-11-30",
+  "shares": 9514544,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XLAB": {
+  "shares_tried": "2026-11-30",
+  "shares": 64334789,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BMBL": {
+  "shares_tried": "2026-11-30",
+  "shares": 154857999,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PFAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 11765100,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JYD": {
+  "shares_tried": "2026-11-30",
+  "shares": 8458900,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SKYA": {
+  "shares_tried": "2026-11-30",
+  "shares": 3587441,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AIXI": {
+  "shares_tried": "2026-11-30",
+  "shares": 565211,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NXGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 536112,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KPLT": {
+  "shares_tried": "2026-11-30",
+  "shares": 84849055,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LHSW": {
+  "shares_tried": "2026-11-30",
+  "shares": 3183233,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RTSN": {
+  "shares_tried": "2026-11-30",
+  "shares": 8894547,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RGC": {
+  "shares_tried": "2026-11-30",
+  "shares": 495884376,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Regencell Bioscience Holdings Limited",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "exchange": "NasdaqCM"
+ },
+ "MXCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 103250292,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LQDA": {
+  "shares_tried": "2026-11-30",
+  "shares": 90106442,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Liquidia Corporation",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "exchange": "NasdaqCM"
+ },
+ "BSP": {
+  "shares_tried": "2026-11-30",
+  "shares": 656739155,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Bending Spoons S.p.A.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "MRNO": {
+  "shares_tried": "2026-11-30",
+  "shares": 79718832,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FIGS": {
+  "shares_tried": "2026-11-30",
+  "shares": 165771620,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "FIGS, Inc.",
+  "sector": "Consumer Cyclical",
+  "industry": "Apparel Manufacturing",
+  "exchange": "NYSE"
+ },
+ "RCO.PA": {
+  "shares_tried": "2026-11-30",
+  "shares": 52622783,
+  "currency": "EUR",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Rémy Cointreau SA",
+  "sector": "Consumer Defensive",
+  "industry": "Beverages - Wineries & Distilleries",
+  "exchange": "Paris"
+ },
+ "CBRL": {
+  "shares_tried": "2026-11-30",
+  "shares": 22352430,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BH": {
+  "shares_tried": "2026-11-30",
+  "shares": 3301055,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BHR": {
+  "shares_tried": "2026-11-30",
+  "shares": 68679318,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BH-A": {
+  "shares_tried": "2026-11-30",
+  "shares": 660211,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XGPU": {
+  "shares_tried": "2026-11-30",
+  "shares": 1679936,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CMCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 3263803,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BBWI": {
+  "shares_tried": "2026-11-30",
+  "shares": 197824759,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Bath & Body Works, Inc.",
+  "sector": "Consumer Cyclical",
+  "industry": "Specialty Retail",
+  "exchange": "NYSE"
+ },
+ "RHM.DE": {
+  "shares_tried": "2026-11-30",
+  "shares": 46668063,
+  "currency": "EUR",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Rheinmetall AG",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "exchange": "XETRA"
+ },
+ "VNCE": {
+  "shares_tried": "2026-11-30",
+  "shares": 12944749,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PTLO": {
+  "shares_tried": "2026-11-30",
+  "shares": 72766838,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BLMN": {
+  "shares_tried": "2026-11-30",
+  "shares": 85752395,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FICO": {
+  "shares_tried": "2026-11-30",
+  "shares": 21380929,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Fair Isaac Corporation",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NYSE"
+ },
+ "INLF": {
+  "shares_tried": "2026-11-30",
+  "shares": 527702,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EYPT": {
+  "shares_tried": "2026-11-30",
+  "shares": 113782597,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RBNE": {
+  "shares_tried": "2026-11-30",
+  "shares": 1091993,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CJMB": {
+  "shares_tried": "2026-11-30",
+  "shares": 12025958,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AARD": {
+  "shares_tried": "2026-11-30",
+  "shares": 21891271,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CHOW": {
+  "shares_tried": "2026-11-30",
+  "shares": 1189582,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SRTM": {
+  "shares_tried": "2026-11-30",
+  "shares": 504360,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IAM": {
+  "shares_tried": "2026-11-30",
+  "shares": 48933878,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AVTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 57823083,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PLAG": {
+  "shares_tried": "2026-11-30",
+  "shares": 14489869,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AIIO": {
+  "shares_tried": "2026-11-30",
+  "shares": 9447380,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NANO": {
+  "shares_tried": "2026-11-30",
+  "shares": 224428230,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MGNX": {
+  "shares_tried": "2026-11-30",
+  "shares": 63908946,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AVEX": {
+  "shares_tried": "2026-11-30",
+  "shares": 69197606,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RAIL": {
+  "shares_tried": "2026-11-30",
+  "shares": 32794790,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KALU": {
+  "shares_tried": "2026-11-30",
+  "shares": 16349886,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OPTU": {
+  "shares_tried": "2026-11-30",
+  "shares": 381431560,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NVEC": {
+  "shares_tried": "2026-11-30",
+  "shares": 4844079,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CATX": {
+  "shares_tried": "2026-11-30",
+  "shares": 120758815,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRS": {
+  "shares_tried": "2026-11-30",
+  "shares": 49540733,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Carpenter Technology Corporation",
+  "sector": "Industrials",
+  "industry": "Metal Fabrication",
+  "exchange": "NYSE"
+ },
+ "KDK": {
+  "shares_tried": "2026-11-30",
+  "shares": 204083603,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FPS": {
+  "shares_tried": "2026-11-30",
+  "shares": 274527094,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Forgent Power Solutions, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "exchange": "NYSE"
+ },
+ "FFAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 12771805,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NWCL": {
+  "shares_tried": "2026-11-30",
+  "shares": 281534950,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CORT": {
+  "shares_tried": "2026-11-30",
+  "shares": 109443109,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Corcept Therapeutics Incorporated",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqCM"
+ },
+ "FEAM": {
+  "shares_tried": "2026-11-30",
+  "shares": 49634871,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NXAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 3236567,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LKQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 252398077,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "LKQ Corporation",
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts",
+  "exchange": "NasdaqGS"
+ },
+ "UPXI": {
+  "shares_tried": "2026-11-30",
+  "shares": 88855392,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "COSM": {
+  "shares_tried": "2026-11-30",
+  "shares": 5430385,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SE": {
+  "shares_tried": "2026-11-30",
+  "shares": 612484522,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Sea Limited",
+  "sector": "Consumer Cyclical",
+  "industry": "Internet Retail",
+  "exchange": "NYSE"
+ },
+ "SJT": {
+  "shares_tried": "2026-11-30",
+  "shares": 46608797,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ATS.VI": {
+  "shares_tried": "2026-11-30",
+  "shares": 38850000,
+  "currency": "EUR",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+  "sector": "Technology",
+  "industry": "Electronic Components",
+  "exchange": "Vienna"
+ },
+ "NMRA": {
+  "shares_tried": "2026-11-30",
+  "shares": 188694709,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FCFS": {
+  "shares_tried": "2026-11-30",
+  "shares": 42887671,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "FirstCash Holdings, Inc.",
+  "sector": "Financial Services",
+  "industry": "Credit Services",
+  "exchange": "NasdaqGS"
+ },
+ "AIOK": {
+  "shares_tried": "2026-11-30",
+  "shares": 6983049,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ESLA": {
+  "shares_tried": "2026-11-30",
+  "shares": 43970085,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLN": {
+  "shares_tried": "2026-11-30",
+  "shares": 62203024,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ATGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 16462500,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XHG": {
+  "shares_tried": "2026-11-30",
+  "shares": 51547926,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "POM": {
+  "shares_tried": "2026-11-30",
+  "shares": 35966137,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STAK": {
+  "shares_tried": "2026-11-30",
+  "shares": 19210349,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XHLD": {
+  "shares_tried": "2026-11-30",
+  "shares": 16949179,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NAUT": {
+  "shares_tried": "2026-11-30",
+  "shares": 127372425,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BOLT": {
+  "shares_tried": "2026-11-30",
+  "shares": 2607490,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "YMAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 5094346,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BRZE": {
+  "shares_tried": "2026-11-30",
+  "shares": 113594303,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Braze, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "AHT": {
+  "shares_tried": "2026-11-30",
+  "shares": 6469814,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "REED": {
+  "shares_tried": "2026-11-30",
+  "shares": 29278688,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EXYN": {
+  "shares_tried": "2026-11-30",
+  "shares": 7953957,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MYGN": {
+  "shares_tried": "2026-11-30",
+  "shares": 95922196,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KRRO": {
+  "shares_tried": "2026-11-30",
+  "shares": 13725646,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "UWMC": {
+  "shares_tried": "2026-11-30",
+  "shares": 691005833,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NBTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 50946775,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RHI": {
+  "shares_tried": "2026-11-30",
+  "shares": 102350326,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Robert Half Inc.",
+  "sector": "Industrials",
+  "industry": "Staffing & Employment Services",
+  "exchange": "NYSE"
+ },
+ "OLOX": {
+  "shares_tried": "2026-11-30",
+  "shares": 7684098,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "UCB.BR": {
+  "shares_tried": "2026-11-30",
+  "shares": 190662572,
+  "currency": "EUR",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "UCB SA",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "Brussels"
+ },
+ "IRON": {
+  "shares_tried": "2026-11-30",
+  "shares": 45540842,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Disc Medicine, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
+ },
+ "BUUU": {
+  "shares_tried": "2026-11-30",
+  "shares": 198780000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TANH": {
+  "shares_tried": "2026-11-30",
+  "shares": 667669,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BLND": {
+  "shares_tried": "2026-11-30",
+  "shares": 238270480,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TRON": {
+  "shares_tried": "2026-11-30",
+  "shares": 474432064,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SNES": {
+  "shares_tried": "2026-11-30",
+  "shares": 6823881,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AMRO": {
+  "shares_tried": "2026-11-30",
+  "shares": 27716676,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CNDT": {
+  "shares_tried": "2026-11-30",
+  "shares": 155681722,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BHVN": {
+  "shares_tried": "2026-11-30",
+  "shares": 151058781,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Biohaven Ltd.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NYSE"
+ },
+ "MOBI": {
+  "shares_tried": "2026-11-30",
+  "shares": 33327912,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TRAX": {
+  "shares_tried": "2026-11-30",
+  "shares": 42017901,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NTSK": {
+  "shares_tried": "2026-11-30",
+  "shares": 408587748,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Netskope, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NasdaqGS"
+ },
+ "FRTT": {
+  "shares_tried": "2026-11-30",
+  "shares": 15192579,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MANE": {
+  "shares_tried": "2026-11-30",
+  "shares": 42195472,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Veradermics, Incorporated",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NYSE"
+ },
+ "APPN": {
+  "shares_tried": "2026-11-30",
+  "shares": 71383394,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Appian Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NasdaqGM"
+ },
+ "ABOS": {
+  "shares_tried": "2026-11-30",
+  "shares": 72327320,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JDZG": {
+  "shares_tried": "2026-11-30",
+  "shares": 10381512,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DAVI": {
+  "shares_tried": "2026-11-30",
+  "shares": 25000000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NEXR": {
+  "shares_tried": "2026-11-30",
+  "shares": 527533,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BCAX": {
+  "shares_tried": "2026-11-30",
+  "shares": 66387197,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PTHS": {
+  "shares_tried": "2026-11-30",
+  "shares": 3930709,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XRX": {
+  "shares_tried": "2026-11-30",
+  "shares": 140952877,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IOVA": {
+  "shares_tried": "2026-11-30",
+  "shares": 462655151,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Iovance Biotherapeutics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
+ },
+ "SID": {
+  "shares_tried": "2026-11-30",
+  "shares": 1326093947,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "YRD": {
+  "shares_tried": "2026-11-30",
+  "shares": 87488461,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BBD": {
+  "shares_tried": "2026-11-30",
+  "shares": 11165377881,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Banco Bradesco S.A.",
+  "sector": "Financial Services",
+  "industry": "Banks - Regional",
+  "exchange": "NYSE"
+ },
+ "ATEC": {
+  "shares_tried": "2026-11-30",
+  "shares": 153331824,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RDDT": {
+  "shares_tried": "2026-11-30",
+  "shares": 193093731,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Reddit, Inc.",
+  "sector": "Communication Services",
+  "industry": "Internet Content & Information",
+  "exchange": "NYSE"
+ },
+ "OTLY": {
+  "shares_tried": "2026-11-30",
+  "shares": 31912576,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NOW": {
+  "shares_tried": "2026-11-30",
+  "shares": 1037917000,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "ServiceNow, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NYSE"
+ },
+ "AZUL": {
+  "shares_tried": "2026-11-30",
+  "shares": 201134053,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INO": {
+  "shares_tried": "2026-11-30",
+  "shares": 187306884,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AGBK": {
+  "shares_tried": "2026-11-30",
+  "shares": 159579444,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARTV": {
+  "shares_tried": "2026-11-30",
+  "shares": 49432351,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BAK": {
+  "shares_tried": "2026-11-30",
+  "shares": 392032092,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "COUR": {
+  "shares_tried": "2026-11-30",
+  "shares": 253300000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TWI": {
+  "shares_tried": "2026-11-30",
+  "shares": 64606569,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CLW": {
+  "shares_tried": "2026-11-30",
+  "shares": 16141717,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BRAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 206088228,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AFYA": {
+  "shares_tried": "2026-11-30",
+  "shares": 88407919,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PAGS": {
+  "shares_tried": "2026-11-30",
+  "shares": 274737385,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "PagSeguro Digital Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NYSE"
+ },
+ "ORIC": {
+  "shares_tried": "2026-11-30",
+  "shares": 103931597,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CMPR": {
+  "shares_tried": "2026-11-30",
+  "shares": 24620977,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CETX": {
+  "shares_tried": "2026-11-30",
+  "shares": 3907401,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MASK": {
+  "shares_tried": "2026-11-30",
+  "shares": 2705842,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRMD": {
+  "shares_tried": "2026-11-30",
+  "shares": 79537626,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TOP": {
+  "shares_tried": "2026-11-30",
+  "shares": 123706506,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "TOP Financial Group Limited",
+  "sector": "Financial Services",
+  "industry": "Capital Markets",
+  "exchange": "NasdaqCM"
+ },
+ "CPS.WA": {
+  "shares_tried": "2026-11-30",
+  "shares": 550703531,
+  "currency": "PLN",
+  "fetched": "2026-11-30"
+ },
+ "EIKN": {
+  "shares_tried": "2026-11-30",
+  "shares": 54186095,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALNY": {
+  "shares_tried": "2026-11-30",
+  "shares": 133937576,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Alnylam Pharmaceuticals, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "ULBI": {
+  "shares_tried": "2026-11-30",
+  "shares": 16668049,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ONEG": {
+  "shares_tried": "2026-11-30",
+  "shares": 16000000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BOOM": {
+  "shares_tried": "2026-11-30",
+  "shares": 20540949,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LUNG": {
+  "shares_tried": "2026-11-30",
+  "shares": 43550665,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AEYE": {
+  "shares_tried": "2026-11-30",
+  "shares": 12684577,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GDYN": {
+  "shares_tried": "2026-11-30",
+  "shares": 80370851,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "REPL": {
+  "shares_tried": "2026-11-30",
+  "shares": 94800404,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GMAB.CO": {
+  "shares_tried": "2026-11-30",
+  "shares": 61659365,
+  "currency": "DKK",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Genmab A/S",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "Copenhagen"
+ },
+ "SGRY": {
+  "shares_tried": "2026-11-30",
+  "shares": 130881223,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Surgery Partners, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Care Facilities",
+  "exchange": "NasdaqGS"
+ },
+ "AIRS": {
+  "shares_tried": "2026-11-30",
+  "shares": 73925997,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ADT": {
+  "shares_tried": "2026-11-30",
+  "shares": 730531112,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "ADT Inc.",
+  "sector": "Industrials",
+  "industry": "Security & Protection Services",
+  "exchange": "NYSE"
+ },
+ "BEAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 63312796,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EAF": {
+  "shares_tried": "2026-11-30",
+  "shares": 26897473,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PCLA": {
+  "shares_tried": "2026-11-30",
+  "shares": 9613805,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLGB": {
+  "shares_tried": "2026-11-30",
+  "shares": 45000000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ULH": {
+  "shares_tried": "2026-11-30",
+  "shares": 26364882,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TDOC": {
+  "shares_tried": "2026-11-30",
+  "shares": 182293675,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ONCO": {
+  "shares_tried": "2026-11-30",
+  "shares": 820611,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SGLY": {
+  "shares_tried": "2026-11-30",
+  "shares": 559987,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GKOS": {
+  "shares_tried": "2026-11-30",
+  "shares": 59196870,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Glaukos Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "exchange": "NYSE"
+ },
+ "EVMN": {
+  "shares_tried": "2026-11-30",
+  "shares": 41349860,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ULCC": {
+  "shares_tried": "2026-11-30",
+  "shares": 230417551,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GMAB": {
+  "shares_tried": "2026-11-30",
+  "shares": 616593650,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Genmab A/S",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "AXGN": {
+  "shares_tried": "2026-11-30",
+  "shares": 59730715,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Axogen, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "exchange": "NasdaqCM"
+ },
+ "HRI": {
+  "shares_tried": "2026-11-30",
+  "shares": 33463396,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Herc Holdings Inc.",
+  "sector": "Industrials",
+  "industry": "Rental & Leasing Services",
+  "exchange": "NYSE"
+ },
+ "CVEO": {
+  "shares_tried": "2026-11-30",
+  "shares": 10336859,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IPST": {
+  "shares_tried": "2026-11-30",
+  "shares": 995933,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ASUR": {
+  "shares_tried": "2026-11-30",
+  "shares": 30169748,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BHC": {
+  "shares_tried": "2026-11-30",
+  "shares": 374266716,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Bausch Health Companies Inc.",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "exchange": "NYSE"
+ },
+ "PARA": {
+  "shares_tried": "2026-11-30",
+  "shares": 680187,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CENN": {
+  "shares_tried": "2026-11-30",
+  "shares": 67585452,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SITC": {
+  "shares_tried": "2026-11-30",
+  "shares": 52492781,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CDLR": {
+  "shares_tried": "2026-11-30",
+  "shares": 355404839,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Cadeler plc",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "NYSE"
+ },
+ "BDSX": {
+  "shares_tried": "2026-11-30",
+  "shares": 11088511,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ELPW": {
+  "shares_tried": "2026-11-30",
+  "shares": 2740753,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CNSY": {
+  "shares_tried": "2026-11-30",
+  "shares": 9776935,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DRUG": {
+  "shares_tried": "2026-11-30",
+  "shares": 9864061,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VCYT": {
+  "shares_tried": "2026-11-30",
+  "shares": 80695480,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SVRN": {
+  "shares_tried": "2026-11-30",
+  "shares": 1875816,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 201002081,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GP": {
+  "shares_tried": "2026-11-30",
+  "shares": 2439723,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BDMD": {
+  "shares_tried": "2026-11-30",
+  "shares": 56518768,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STLN": {
+  "shares_tried": "2026-11-30",
+  "shares": 101991024,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AKBA": {
+  "shares_tried": "2026-11-30",
+  "shares": 277663875,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MNTN": {
+  "shares_tried": "2026-11-30",
+  "shares": 75789711,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NRIX": {
+  "shares_tried": "2026-11-30",
+  "shares": 109249814,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TBLA": {
+  "shares_tried": "2026-11-30",
+  "shares": 266273301,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HMH": {
+  "shares_tried": "2026-11-30",
+  "shares": 12201501,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NUR": {
+  "shares_tried": "2026-11-30",
+  "shares": 17277629,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AESI": {
+  "shares_tried": "2026-11-30",
+  "shares": 125257801,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CCOI": {
+  "shares_tried": "2026-11-30",
+  "shares": 51203883,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AMTD": {
+  "shares_tried": "2026-11-30",
+  "shares": 1337142,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FRMI": {
+  "shares_tried": "2026-11-30",
+  "shares": 646953440,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ACDC": {
+  "shares_tried": "2026-11-30",
+  "shares": 182122762,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OFRM": {
+  "shares_tried": "2026-11-30",
+  "shares": 42252755,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TDUP": {
+  "shares_tried": "2026-11-30",
+  "shares": 133107214,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ADTN": {
+  "shares_tried": "2026-11-30",
+  "shares": 81495825,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ELAB": {
+  "shares_tried": "2026-11-30",
+  "shares": 1168935,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KRT": {
+  "shares_tried": "2026-11-30",
+  "shares": 20004228,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DDD": {
+  "shares_tried": "2026-11-30",
+  "shares": 181286861,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LITE": {
+  "shares_tried": "2026-11-30",
+  "shares": 90684914,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Lumentum Holdings Inc.",
+  "sector": "Technology",
+  "industry": "Communication Equipment",
+  "exchange": "NasdaqGS"
+ },
+ "PGEN": {
+  "shares_tried": "2026-11-30",
+  "shares": 358549980,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CVI": {
+  "shares_tried": "2026-11-30",
+  "shares": 111045847,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "CVR Energy, Inc.",
+  "sector": "Energy",
+  "industry": "Oil & Gas Refining & Marketing",
+  "exchange": "NYSE"
+ },
+ "HOST": {
+  "shares_tried": "2026-11-30",
+  "shares": 28200377,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PRAA": {
+  "shares_tried": "2026-11-30",
+  "shares": 37662408,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GSM": {
+  "shares_tried": "2026-11-30",
+  "shares": 186860517,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DOX": {
+  "shares_tried": "2026-11-30",
+  "shares": 106164000,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Amdocs Limited",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NasdaqGS"
+ },
+ "XGN": {
+  "shares_tried": "2026-11-30",
+  "shares": 25513497,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALO.PA": {
+  "shares_tried": "2026-11-30",
+  "shares": 462619478,
+  "currency": "EUR",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Alstom SA",
+  "sector": "Industrials",
+  "industry": "Railroads",
+  "exchange": "Paris"
+ },
+ "FSLY": {
+  "shares_tried": "2026-11-30",
+  "shares": 161200000,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Fastly, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "TMV.DE": {
+  "shares_tried": "2026-11-30",
+  "shares": 156966162,
+  "currency": "EUR",
+  "fetched": "2026-11-30"
+ },
+ "ANIK": {
+  "shares_tried": "2026-11-30",
+  "shares": 13395313,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TROX": {
+  "shares_tried": "2026-11-30",
+  "shares": 159704662,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SNDX": {
+  "shares_tried": "2026-11-30",
+  "shares": 90028256,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NNBR": {
+  "shares_tried": "2026-11-30",
+  "shares": 93744244,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STVN": {
+  "shares_tried": "2026-11-30",
+  "shares": 273128667,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Stevanato Group S.p.A.",
+  "sector": "Healthcare",
+  "industry": "Medical Instruments & Supplies",
+  "exchange": "NYSE"
+ },
+ "HPK": {
+  "shares_tried": "2026-11-30",
+  "shares": 126539533,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SOC": {
+  "shares_tried": "2026-11-30",
+  "shares": 207980283,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AUDC": {
+  "shares_tried": "2026-11-30",
+  "shares": 23296828,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NRDS": {
+  "shares_tried": "2026-11-30",
+  "shares": 63396771,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OMH": {
+  "shares_tried": "2026-11-30",
+  "shares": 35328724,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CHSN": {
+  "shares_tried": "2026-11-30",
+  "shares": 2322391,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SDA": {
+  "shares_tried": "2026-11-30",
+  "shares": 102009359,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARRY": {
+  "shares_tried": "2026-11-30",
+  "shares": 154269366,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "APP": {
+  "shares_tried": "2026-11-30",
+  "shares": 331322068,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "AppLovin Corporation",
+  "sector": "Communication Services",
+  "industry": "Advertising Agencies",
+  "exchange": "NasdaqGS"
+ },
+ "AEHL": {
+  "shares_tried": "2026-11-30",
+  "shares": 19014856,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GOGO": {
+  "shares_tried": "2026-11-30",
+  "shares": 135637641,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HPAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 39896155,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRIS": {
+  "shares_tried": "2026-11-30",
+  "shares": 9512232,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DTIL": {
+  "shares_tried": "2026-11-30",
+  "shares": 38170796,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EVC": {
+  "shares_tried": "2026-11-30",
+  "shares": 92288305,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CLRO": {
+  "shares_tried": "2026-11-30",
+  "shares": 3675411,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ONT": {
+  "shares_tried": "2026-11-30",
+  "shares": 35149787,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EVGO": {
+  "shares_tried": "2026-11-30",
+  "shares": 142131320,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 208296263,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALIT": {
+  "shares_tried": "2026-11-30",
+  "shares": 26441722,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARDT": {
+  "shares_tried": "2026-11-30",
+  "shares": 139436393,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Ardent Health, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Care Facilities",
+  "exchange": "NYSE"
+ },
+ "ARQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 44189360,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CMTG": {
+  "shares_tried": "2026-11-30",
+  "shares": 141085961,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "XERS": {
+  "shares_tried": "2026-11-30",
+  "shares": 182700038,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Xeris Biopharma Holdings, Inc.",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "exchange": "NasdaqGS"
+ },
+ "CLVT": {
+  "shares_tried": "2026-11-30",
+  "shares": 639900000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CIIT": {
+  "shares_tried": "2026-11-30",
+  "shares": 1184039,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VSA": {
+  "shares_tried": "2026-11-30",
+  "shares": 2792936,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CAPR": {
+  "shares_tried": "2026-11-30",
+  "shares": 58142114,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SHLS": {
+  "shares_tried": "2026-11-30",
+  "shares": 168471900,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LODE": {
+  "shares_tried": "2026-11-30",
+  "shares": 76056705,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "U": {
+  "shares_tried": "2026-11-30",
+  "shares": 443828709,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Unity Software Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NYSE"
+ },
+ "WETO": {
+  "shares_tried": "2026-11-30",
+  "shares": 14897999,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ENOV": {
+  "shares_tried": "2026-11-30",
+  "shares": 57694806,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VCEL": {
+  "shares_tried": "2026-11-30",
+  "shares": 51029770,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Vericel Corporation",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
+ },
+ "BETA": {
+  "shares_tried": "2026-11-30",
+  "shares": 234963092,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "BETA Technologies, Inc.",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "exchange": "NYSE"
+ },
+ "LYEL": {
+  "shares_tried": "2026-11-30",
+  "shares": 32015715,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TMDX": {
+  "shares_tried": "2026-11-30",
+  "shares": 34733883,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "TransMedics Group, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "exchange": "NasdaqGM"
+ },
+ "AGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 16795774,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RUN": {
+  "shares_tried": "2026-11-30",
+  "shares": 241960661,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Sunrun Inc.",
+  "sector": "Technology",
+  "industry": "Solar",
+  "exchange": "NasdaqGS"
+ },
+ "ENGS": {
+  "shares_tried": "2026-11-30",
+  "shares": 54176538,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BMGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 13582111,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZURA": {
+  "shares_tried": "2026-11-30",
+  "shares": 96325411,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IHRT": {
+  "shares_tried": "2026-11-30",
+  "shares": 154817909,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MVST": {
+  "shares_tried": "2026-11-30",
+  "shares": 385112845,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MNTK": {
+  "shares_tried": "2026-11-30",
+  "shares": 142341139,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FF": {
+  "shares_tried": "2026-11-30",
+  "shares": 43863318,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ADIG": {
+  "shares_tried": "2026-11-30",
+  "shares": 76002155,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RAYA": {
+  "shares_tried": "2026-11-30",
+  "shares": 1075192,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRMN": {
+  "shares_tried": "2026-11-30",
+  "shares": 17942094,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RMIX": {
+  "shares_tried": "2026-11-30",
+  "shares": 75379654,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ENVX": {
+  "shares_tried": "2026-11-30",
+  "shares": 212479038,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ABEO": {
+  "shares_tried": "2026-11-30",
+  "shares": 68307890,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SKYQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 9244484,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HUHU": {
+  "shares_tried": "2026-11-30",
+  "shares": 26785848,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PSFE": {
+  "shares_tried": "2026-11-30",
+  "shares": 52295564,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NPCE": {
+  "shares_tried": "2026-11-30",
+  "shares": 34451570,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SES": {
+  "shares_tried": "2026-11-30",
+  "shares": 356831142,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JANX": {
+  "shares_tried": "2026-11-30",
+  "shares": 61183417,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STIM": {
+  "shares_tried": "2026-11-30",
+  "shares": 96478311,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PAYS": {
+  "shares_tried": "2026-11-30",
+  "shares": 56854334,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CYPH": {
+  "shares_tried": "2026-11-30",
+  "shares": 149041593,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KLC": {
+  "shares_tried": "2026-11-30",
+  "shares": 118560651,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SPCE": {
+  "shares_tried": "2026-11-30",
+  "shares": 151681991,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FTCI": {
+  "shares_tried": "2026-11-30",
+  "shares": 17217526,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CHRS": {
+  "shares_tried": "2026-11-30",
+  "shares": 154538277,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NKTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 71704404,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FATE": {
+  "shares_tried": "2026-11-30",
+  "shares": 121674910,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IBRX": {
+  "shares_tried": "2026-11-30",
+  "shares": 1063826073,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "ImmunityBio, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "GPRO": {
+  "shares_tried": "2026-11-30",
+  "shares": 216340340,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LDI": {
+  "shares_tried": "2026-11-30",
+  "shares": 543183505,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CADL": {
+  "shares_tried": "2026-11-30",
+  "shares": 78445937,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VUZI": {
+  "shares_tried": "2026-11-30",
+  "shares": 85156876,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SUJA": {
+  "shares_tried": "2026-11-30",
+  "shares": 23788700,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MPAA": {
+  "shares_tried": "2026-11-30",
+  "shares": 18967617,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "APPS": {
+  "shares_tried": "2026-11-30",
+  "shares": 121895264,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 437505710,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Kanzhun Limited",
+  "sector": "Communication Services",
+  "industry": "Internet Content & Information",
+  "exchange": "NasdaqGS"
+ },
+ "LWLG": {
+  "shares_tried": "2026-11-30",
+  "shares": 154542640,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IONS": {
+  "shares_tried": "2026-11-30",
+  "shares": 166545100,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Ionis Pharmaceuticals, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "NAVI": {
+  "shares_tried": "2026-11-30",
+  "shares": 92674143,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AMTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 73097585,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AGLT": {
+  "shares_tried": "2026-11-30",
+  "shares": 242089880,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LEGN": {
+  "shares_tried": "2026-11-30",
+  "shares": 193969017,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Legend Biotech Corporation",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "NCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 2264815,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AUUD": {
+  "shares_tried": "2026-11-30",
+  "shares": 501051,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HIMS": {
+  "shares_tried": "2026-11-30",
+  "shares": 234412422,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Hims & Hers Health, Inc.",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "exchange": "NYSE"
+ },
+ "PSNY": {
+  "shares_tried": "2026-11-30",
+  "shares": 164280129,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CTGO": {
+  "shares_tried": "2026-11-30",
+  "shares": 33790119,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JBI": {
+  "shares_tried": "2026-11-30",
+  "shares": 131517297,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PLUG": {
+  "shares_tried": "2026-11-30",
+  "shares": 1398871823,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BTQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 149996222,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MUX": {
+  "shares_tried": "2026-11-30",
+  "shares": 61601097,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VISN": {
+  "shares_tried": "2026-11-30",
+  "shares": 203584542,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LU": {
+  "shares_tried": "2026-11-30",
+  "shares": 86668889,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LAC": {
+  "shares_tried": "2026-11-30",
+  "shares": 377334749,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NTWK": {
+  "shares_tried": "2026-11-30",
+  "shares": 12016297,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GILT": {
+  "shares_tried": "2026-11-30",
+  "shares": 77029657,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZVRA": {
+  "shares_tried": "2026-11-30",
+  "shares": 59504621,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BKKT": {
+  "shares_tried": "2026-11-30",
+  "shares": 45126712,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TROO": {
+  "shares_tried": "2026-11-30",
+  "shares": 122160166,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ITRG": {
+  "shares_tried": "2026-11-30",
+  "shares": 203129414,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SRFM": {
+  "shares_tried": "2026-11-30",
+  "shares": 135205998,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALT": {
+  "shares_tried": "2026-11-30",
+  "shares": 194589451,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PMN": {
+  "shares_tried": "2026-11-30",
+  "shares": 8996862,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NVAX": {
+  "shares_tried": "2026-11-30",
+  "shares": 165009009,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CTVA": {
+  "shares_tried": "2026-11-30",
+  "shares": 667323000,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Corteva, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Agricultural Inputs",
+  "exchange": "NYSE"
+ },
+ "GRPN": {
+  "shares_tried": "2026-11-30",
+  "shares": 40006208,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JRVR": {
+  "shares_tried": "2026-11-30",
+  "shares": 46249038,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALLO": {
+  "shares_tried": "2026-11-30",
+  "shares": 346467307,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 28822514,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "USAS": {
+  "shares_tried": "2026-11-30",
+  "shares": 341869163,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TE": {
+  "shares_tried": "2026-11-30",
+  "shares": 307601542,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ELDN": {
+  "shares_tried": "2026-11-30",
+  "shares": 84459713,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SRTS": {
+  "shares_tried": "2026-11-30",
+  "shares": 16462059,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SERV": {
+  "shares_tried": "2026-11-30",
+  "shares": 87884752,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VIR": {
+  "shares_tried": "2026-11-30",
+  "shares": 186270773,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RGTI": {
+  "shares_tried": "2026-11-30",
+  "shares": 342783018,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Rigetti Computing, Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "exchange": "NasdaqCM"
+ },
+ "NFGC": {
+  "shares_tried": "2026-11-30",
+  "shares": 385930765,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ARWR": {
+  "shares_tried": "2026-11-30",
+  "shares": 141368004,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Arrowhead Pharmaceuticals, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "POAS": {
+  "shares_tried": "2026-11-30",
+  "shares": 1096458,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FCUV": {
+  "shares_tried": "2026-11-30",
+  "shares": 982012,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ONFO": {
+  "shares_tried": "2026-11-30",
+  "shares": 2499248,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TTEC": {
+  "shares_tried": "2026-11-30",
+  "shares": 49383048,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MF": {
+  "shares_tried": "2026-11-30",
+  "shares": 6368064,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLSN": {
+  "shares_tried": "2026-11-30",
+  "shares": 70647045,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PEPG": {
+  "shares_tried": "2026-11-30",
+  "shares": 94261282,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AIMD": {
+  "shares_tried": "2026-11-30",
+  "shares": 7565590,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ICMB": {
+  "shares_tried": "2026-11-30",
+  "shares": 14432472,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VTSI": {
+  "shares_tried": "2026-11-30",
+  "shares": 11364785,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TLS": {
+  "shares_tried": "2026-11-30",
+  "shares": 73532971,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RAIN": {
+  "shares_tried": "2026-11-30",
+  "shares": 11791887,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CKX": {
+  "shares_tried": "2026-11-30",
+  "shares": 2053129,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZIP": {
+  "shares_tried": "2026-11-30",
+  "shares": 81669380,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SBC": {
+  "shares_tried": "2026-11-30",
+  "shares": 102576943,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OPTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 40279878,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MOD": {
+  "shares_tried": "2026-11-30",
+  "shares": 53196918,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Modexus Solutions, Inc.",
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "exchange": "NYSE"
+ },
+ "AAON": {
+  "shares_tried": "2026-11-30",
+  "shares": 82462535,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "AAON, Inc.",
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "exchange": "NasdaqGS"
+ },
+ "BW": {
+  "shares_tried": "2026-11-30",
+  "shares": 145446002,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BGS": {
+  "shares_tried": "2026-11-30",
+  "shares": 81140774,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ADXN": {
+  "shares_tried": "2026-11-30",
+  "shares": 1752435,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SPRY": {
+  "shares_tried": "2026-11-30",
+  "shares": 100528400,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GFR": {
+  "shares_tried": "2026-11-30",
+  "shares": 240416199,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ENGN": {
+  "shares_tried": "2026-11-30",
+  "shares": 67016316,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DCTH": {
+  "shares_tried": "2026-11-30",
+  "shares": 34788068,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ANGX": {
+  "shares_tried": "2026-11-30",
+  "shares": 196506402,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PLBL": {
+  "shares_tried": "2026-11-30",
+  "shares": 366387470,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Polibeli Group Ltd",
+  "sector": "Consumer Cyclical",
+  "industry": "Department Stores",
+  "exchange": "NasdaqGM"
+ },
+ "LFTO": {
+  "shares_tried": "2026-11-30",
+  "shares": 169444265,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Liftoff Mobile, Inc.",
+  "sector": "Communication Services",
+  "industry": "Advertising Agencies",
+  "exchange": "NasdaqGS"
+ },
+ "NNOX": {
+  "shares_tried": "2026-11-30",
+  "shares": 78747008,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SND": {
+  "shares_tried": "2026-11-30",
+  "shares": 43510220,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GEVO": {
+  "shares_tried": "2026-11-30",
+  "shares": 247376240,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TMCI": {
+  "shares_tried": "2026-11-30",
+  "shares": 65559597,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NMAX": {
+  "shares_tried": "2026-11-30",
+  "shares": 129200519,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VESI": {
+  "shares_tried": "2026-11-30",
+  "shares": 11338046,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LINC": {
+  "shares_tried": "2026-11-30",
+  "shares": 30781545,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IRLA": {
+  "shares_tried": "2026-11-30",
+  "shares": 10841470,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "OBIO": {
+  "shares_tried": "2026-11-30",
+  "shares": 78704957,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LRMR": {
+  "shares_tried": "2026-11-30",
+  "shares": 104634619,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ZDGE": {
+  "shares_tried": "2026-11-30",
+  "shares": 15522789,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LGN": {
+  "shares_tried": "2026-11-30",
+  "shares": 77292198,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Legence Corp.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "NasdaqGS"
+ },
+ "GDHG": {
+  "shares_tried": "2026-11-30",
+  "shares": 743636,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EMBJ": {
+  "shares_tried": "2026-11-30",
+  "shares": 711833141,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Embraer S.A.",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "exchange": "NYSE"
+ },
+ "CSAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 1209730,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SNTI": {
+  "shares_tried": "2026-11-30",
+  "shares": 2597159,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RCT": {
+  "shares_tried": "2026-11-30",
+  "shares": 1400000,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LICN": {
+  "shares_tried": "2026-11-30",
+  "shares": 338268,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RCAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 152956952,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FGL": {
+  "shares_tried": "2026-11-30",
+  "shares": 75558,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "JMIA": {
+  "shares_tried": "2026-11-30",
+  "shares": 133625841,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TDTH": {
+  "shares_tried": "2026-11-30",
+  "shares": 113546545,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CODX": {
+  "shares_tried": "2026-11-30",
+  "shares": 521779,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ABTS": {
+  "shares_tried": "2026-11-30",
+  "shares": 3554439,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BTDR": {
+  "shares_tried": "2026-11-30",
+  "shares": 276194816,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PRE": {
+  "shares_tried": "2026-11-30",
+  "shares": 19514244,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GNLN": {
+  "shares_tried": "2026-11-30",
+  "shares": 1073464,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HY": {
+  "shares_tried": "2026-11-30",
+  "shares": 17945324,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 965024735,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "WKHS": {
+  "shares_tried": "2026-11-30",
+  "shares": 10928585,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRBP": {
+  "shares_tried": "2026-11-30",
+  "shares": 20606760,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CSIQ": {
+  "shares_tried": "2026-11-30",
+  "shares": 67896749,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRML": {
+  "shares_tried": "2026-11-30",
+  "shares": 194219631,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RLMD": {
+  "shares_tried": "2026-11-30",
+  "shares": 106694846,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ASPI": {
+  "shares_tried": "2026-11-30",
+  "shares": 155834430,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SNEX": {
+  "shares_tried": "2026-11-30",
+  "shares": 121565067,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "StoneX Group Inc.",
+  "sector": "Financial Services",
+  "industry": "Capital Markets",
+  "exchange": "NasdaqGS"
+ },
+ "AMIX": {
+  "shares_tried": "2026-11-30",
+  "shares": 2045193,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VRA": {
+  "shares_tried": "2026-11-30",
+  "shares": 28688664,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GEMI": {
+  "shares_tried": "2026-11-30",
+  "shares": 131025652,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TMC": {
+  "shares_tried": "2026-11-30",
+  "shares": 441291524,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LFMD": {
+  "shares_tried": "2026-11-30",
+  "shares": 48333837,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "USDE": {
+  "shares_tried": "2026-11-30",
+  "shares": 24139576,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALOY": {
+  "shares_tried": "2026-11-30",
+  "shares": 69666671,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FWDI": {
+  "shares_tried": "2026-11-30",
+  "shares": 81439393,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CYAB": {
+  "shares_tried": "2026-11-30",
+  "shares": 1279979,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "POET": {
+  "shares_tried": "2026-11-30",
+  "shares": 174215937,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QTRX": {
+  "shares_tried": "2026-11-30",
+  "shares": 47478422,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EH": {
+  "shares_tried": "2026-11-30",
+  "shares": 75845362,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SA": {
+  "shares_tried": "2026-11-30",
+  "shares": 108079853,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "WW": {
+  "shares_tried": "2026-11-30",
+  "shares": 9998760,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GDS": {
+  "shares_tried": "2026-11-30",
+  "shares": 200377613,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "GDS Holdings Limited",
+  "sector": "Technology",
+  "industry": "Information Technology Services",
+  "exchange": "NasdaqGM"
+ },
+ "WYFI": {
+  "shares_tried": "2026-11-30",
+  "shares": 45287751,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LUNR": {
+  "shares_tried": "2026-11-30",
+  "shares": 177394607,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RRGB": {
+  "shares_tried": "2026-11-30",
+  "shares": 18990848,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ASST": {
+  "shares_tried": "2026-11-30",
+  "shares": 127331109,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NVTS": {
+  "shares_tried": "2026-11-30",
+  "shares": 269507528,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CTEV": {
+  "shares_tried": "2026-11-30",
+  "shares": 17074785,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "QBTS": {
+  "shares_tried": "2026-11-30",
+  "shares": 380062993,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "D-Wave Quantum Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "exchange": "NasdaqGS"
+ },
+ "OCC": {
+  "shares_tried": "2026-11-30",
+  "shares": 8842024,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GUNN": {
+  "shares_tried": "2026-11-30",
+  "shares": 515053821,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Gunnison Copper Corp.",
+  "sector": "Basic Materials",
+  "industry": "Copper",
+  "exchange": "NYSE American"
+ },
+ "BKSY": {
+  "shares_tried": "2026-11-30",
+  "shares": 41101708,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HELP": {
+  "shares_tried": "2026-11-30",
+  "shares": 79817163,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ABTC": {
+  "shares_tried": "2026-11-30",
+  "shares": 72822306,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PSIG": {
+  "shares_tried": "2026-11-30",
+  "shares": 15380822,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VOYG": {
+  "shares_tried": "2026-11-30",
+  "shares": 62098385,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ENTA": {
+  "shares_tried": "2026-11-30",
+  "shares": 29158815,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MBOT": {
+  "shares_tried": "2026-11-30",
+  "shares": 67164801,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MDRN": {
+  "shares_tried": "2026-11-30",
+  "shares": 35203414,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NUWE": {
+  "shares_tried": "2026-11-30",
+  "shares": 540912,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MSTR": {
+  "shares_tried": "2026-11-30",
+  "shares": 425458835,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Strategy Inc",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "MPU": {
+  "shares_tried": "2026-11-30",
+  "shares": 3421292,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LVWR": {
+  "shares_tried": "2026-11-30",
+  "shares": 205413649,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SVRE": {
+  "shares_tried": "2026-11-30",
+  "shares": 2499835,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VIVS": {
+  "shares_tried": "2026-11-30",
+  "shares": 20281495,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "HIHO": {
+  "shares_tried": "2026-11-30",
+  "shares": 4626676,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLS": {
+  "shares_tried": "2026-11-30",
+  "shares": 217128382,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "SELLAS Life Sciences Group, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqCM"
+ },
+ "NOMA": {
+  "shares_tried": "2026-11-30",
+  "shares": 18254868,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BRBR": {
+  "shares_tried": "2026-11-30",
+  "shares": 116387850,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "GMM": {
+  "shares_tried": "2026-11-30",
+  "shares": 57751007,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TU": {
+  "shares_tried": "2026-11-30",
+  "shares": 1590000000,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "TELUS Corporation",
+  "sector": "Communication Services",
+  "industry": "Telecom Services",
+  "exchange": "NYSE"
+ },
+ "GLSI": {
+  "shares_tried": "2026-11-30",
+  "shares": 14678208,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MRKR": {
+  "shares_tried": "2026-11-30",
+  "shares": 16673127,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PXLW": {
+  "shares_tried": "2026-11-30",
+  "shares": 5972087,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MSS": {
+  "shares_tried": "2026-11-30",
+  "shares": 870539,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KRSA": {
+  "shares_tried": "2026-11-30",
+  "shares": 45541358,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SMTK": {
+  "shares_tried": "2026-11-30",
+  "shares": 1007894,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ENR": {
+  "shares_tried": "2026-11-30",
+  "shares": 68817515,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FIRY": {
+  "shares_tried": "2026-11-30",
+  "shares": 16836808,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ELA": {
+  "shares_tried": "2026-11-30",
+  "shares": 25896041,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INSM": {
+  "shares_tried": "2026-11-30",
+  "shares": 219750747,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Insmed Incorporated",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "CRDF": {
+  "shares_tried": "2026-11-30",
+  "shares": 77795249,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LUCK": {
+  "shares_tried": "2026-11-30",
+  "shares": 136327195,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PYXS": {
+  "shares_tried": "2026-11-30",
+  "shares": 119607855,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BILL": {
+  "shares_tried": "2026-11-30",
+  "shares": 86047711,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "BILL Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NYSE"
+ },
+ "POWW": {
+  "shares_tried": "2026-11-30",
+  "shares": 112562213,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FENC": {
+  "shares_tried": "2026-11-30",
+  "shares": 35305117,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SEAT": {
+  "shares_tried": "2026-11-30",
+  "shares": 11458476,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STXS": {
+  "shares_tried": "2026-11-30",
+  "shares": 100855732,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ACM": {
+  "shares_tried": "2026-11-30",
+  "shares": 128810057,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "AECOM",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "NYSE"
+ },
+ "ZYN": {
+  "shares_tried": "2026-11-30",
+  "shares": 6281122,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SRRK": {
+  "shares_tried": "2026-11-30",
+  "shares": 122004478,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Scholar Rock Holding Corporation",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "TSN": {
+  "shares_tried": "2026-11-30",
+  "shares": 344530166,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Tyson Foods, Inc.",
+  "sector": "Consumer Defensive",
+  "industry": "Farm Products",
+  "exchange": "NYSE"
+ },
+ "EUDA": {
+  "shares_tried": "2026-11-30",
+  "shares": 2994325,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "FCHL": {
+  "shares_tried": "2026-11-30",
+  "shares": 15604457,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PDC": {
+  "shares_tried": "2026-11-30",
+  "shares": 8114138,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AMBA": {
+  "shares_tried": "2026-11-30",
+  "shares": 44140971,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PYPD": {
+  "shares_tried": "2026-11-30",
+  "shares": 21125704,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SPWR": {
+  "shares_tried": "2026-11-30",
+  "shares": 9353225,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AZI": {
+  "shares_tried": "2026-11-30",
+  "shares": 66350064,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SUPX": {
+  "shares_tried": "2026-11-30",
+  "shares": 44186112,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "INHD": {
+  "shares_tried": "2026-11-30",
+  "shares": 3104581,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SHOE": {
+  "shares_tried": "2026-11-30",
+  "shares": 27183815,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CENTA": {
+  "shares_tried": "2026-11-30",
+  "shares": 62718524,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Central Garden & Pet Company",
+  "sector": "Consumer Defensive",
+  "industry": "Packaged Foods",
+  "exchange": "NasdaqGS"
+ },
+ "CENT": {
+  "shares_tried": "2026-11-30",
+  "shares": 62718524,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Central Garden & Pet Company",
+  "sector": "Consumer Defensive",
+  "industry": "Packaged Foods",
+  "exchange": "NasdaqGS"
+ },
+ "CHA": {
+  "shares_tried": "2026-11-30",
+  "shares": 190763326,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Chagee Holdings Limited",
+  "sector": "Consumer Cyclical",
+  "industry": "Restaurants",
+  "exchange": "NasdaqGS"
+ },
+ "GDRX": {
+  "shares_tried": "2026-11-30",
+  "shares": 344341678,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SEGG": {
+  "shares_tried": "2026-11-30",
+  "shares": 4205728,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MNRO": {
+  "shares_tried": "2026-11-30",
+  "shares": 31326927,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DWTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 38227913,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ROCK-B.CO": {
+  "shares_tried": "2026-11-30",
+  "shares": 207000000,
+  "currency": "DKK",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Rockwool A/S",
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment",
+  "exchange": "Copenhagen"
+ },
+ "NTNX": {
+  "shares_tried": "2026-11-30",
+  "shares": 272732283,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Nutanix, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NasdaqGS"
+ },
+ "IMKTA": {
+  "shares_tried": "2026-11-30",
+  "shares": 18994376,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NOAH": {
+  "shares_tried": "2026-11-30",
+  "shares": 68645763,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "TTGT": {
+  "shares_tried": "2026-11-30",
+  "shares": 72792606,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SLND": {
+  "shares_tried": "2026-11-30",
+  "shares": 54515146,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EROC": {
+  "shares_tried": "2026-11-30",
+  "shares": 48174023,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DY": {
+  "shares_tried": "2026-11-30",
+  "shares": 29821320,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Dycom Industries, Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "exchange": "NYSE"
+ },
+ "ADAG": {
+  "shares_tried": "2026-11-30",
+  "shares": 67143344,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DK": {
+  "shares_tried": "2026-11-30",
+  "shares": 60614153,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Delek US Holdings, Inc.",
+  "sector": "Energy",
+  "industry": "Oil & Gas Refining & Marketing",
+  "exchange": "NYSE"
+ },
+ "BNAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 7654882,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALGS": {
+  "shares_tried": "2026-11-30",
+  "shares": 6248478,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "BGLC": {
+  "shares_tried": "2026-11-30",
+  "shares": 3493442,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SCAG": {
+  "shares_tried": "2026-11-30",
+  "shares": 4840644,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PAAI": {
+  "shares_tried": "2026-11-30",
+  "shares": 47610653,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DOGZ": {
+  "shares_tried": "2026-11-30",
+  "shares": 14510658,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "MRM": {
+  "shares_tried": "2026-11-30",
+  "shares": 7901951,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RMSG": {
+  "shares_tried": "2026-11-30",
+  "shares": 16168670,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ECX": {
+  "shares_tried": "2026-11-30",
+  "shares": 392990869,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "KYMR": {
+  "shares_tried": "2026-11-30",
+  "shares": 98755097,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Kymera Therapeutics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
+ },
+ "FLNC": {
+  "shares_tried": "2026-11-30",
+  "shares": 143295698,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CRVO": {
+  "shares_tried": "2026-11-30",
+  "shares": 15128540,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "DCGO": {
+  "shares_tried": "2026-11-30",
+  "shares": 98992347,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LOT": {
+  "shares_tried": "2026-11-30",
+  "shares": 646893910,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "YARW": {
+  "shares_tried": "2026-11-30",
+  "shares": 15234944,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ALTG": {
+  "shares_tried": "2026-11-30",
+  "shares": 32833236,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RSSS": {
+  "shares_tried": "2026-11-30",
+  "shares": 34935659,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SIDU": {
+  "shares_tried": "2026-11-30",
+  "shares": 101225326,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CCCC": {
+  "shares_tried": "2026-11-30",
+  "shares": 131317488,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CPIX": {
+  "shares_tried": "2026-11-30",
+  "shares": 14995547,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LAES": {
+  "shares_tried": "2026-11-30",
+  "shares": 224930564,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IVVD": {
+  "shares_tried": "2026-11-30",
+  "shares": 295632147,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "IPSC": {
+  "shares_tried": "2026-11-30",
+  "shares": 181597002,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "PRLD": {
+  "shares_tried": "2026-11-30",
+  "shares": 80070666,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "NRSN": {
+  "shares_tried": "2026-11-30",
+  "shares": 2493195,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "STOK": {
+  "shares_tried": "2026-11-30",
+  "shares": 65406268,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Stoke Therapeutics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "FHTX": {
+  "shares_tried": "2026-11-30",
+  "shares": 59962650,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "SCZM": {
+  "shares_tried": "2026-11-30",
+  "shares": 92994586,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "LXEO": {
+  "shares_tried": "2026-11-30",
+  "shares": 82788599,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "EMBC": {
+  "shares_tried": "2026-11-30",
+  "shares": 54755710,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "VERA": {
+  "shares_tried": "2026-11-30",
+  "shares": 72298770,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Vera Therapeutics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
+ },
+ "ALXO": {
+  "shares_tried": "2026-11-30",
+  "shares": 129274568,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "ANF": {
+  "shares_tried": "2026-11-30",
+  "shares": 42434377,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Abercrombie & Fitch Co.",
+  "sector": "Consumer Cyclical",
+  "industry": "Apparel Retail",
+  "exchange": "NYSE"
+ },
+ "COGT": {
+  "shares_tried": "2026-11-30",
+  "shares": 173994452,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Cogent Biosciences, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
+ },
+ "TRDA": {
+  "shares_tried": "2026-11-30",
+  "shares": 39150334,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CELC": {
+  "shares_tried": "2026-11-30",
+  "shares": 49126314,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Celcuity Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqCM"
+ },
+ "PMVP": {
+  "shares_tried": "2026-11-30",
+  "shares": 75534742,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "AYA": {
+  "shares_tried": "2026-11-30",
+  "shares": 144195352,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Aya Gold & Silver Inc.",
+  "sector": "Basic Materials",
+  "industry": "Silver",
+  "exchange": "NasdaqGS"
+ },
+ "NAMS": {
+  "shares_tried": "2026-11-30",
+  "shares": 119929998,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "NewAmsterdam Pharma Company N.V.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
+ },
+ "HAYW": {
+  "shares_tried": "2026-11-30",
+  "shares": 208390131,
+  "currency": "USD",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Hayward Holdings, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "exchange": "NYSE"
+ },
+ "ALVO": {
+  "shares_tried": "2026-11-30",
+  "shares": 356817038,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "RUM": {
+  "shares_tried": "2026-11-30",
+  "shares": 400181038,
+  "currency": "USD",
+  "fetched": "2026-11-30"
+ },
+ "CBK.DE": {
+  "shares_tried": "2026-11-30",
+  "shares": 1080847095,
+  "currency": "EUR",
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-11-30",
+  "name": "Commerzbank AG",
+  "sector": "Financial Services",
+  "industry": "Banks - Regional",
+  "exchange": "XETRA"
+ }
+}
