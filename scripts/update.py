@@ -32,6 +32,7 @@ DATA.mkdir(exist_ok=True)
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
 log = logging.getLogger("update")
 logging.getLogger("yfinance").setLevel(logging.CRITICAL)
+logging.getLogger("httpx").setLevel(logging.WARNING)
 try:
     yf.set_tz_cache_location(str(CACHE / "yf_tz"))
 except Exception:

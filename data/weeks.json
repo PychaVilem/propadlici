@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:27+00:00",
+ "updated": "2026-11-30T13:43+00:00",
  "last_friday": "2026-11-27",
  "weeks": [
   {
@@ -15,9 +15,15 @@
      "price_at_pick": 32.1,
      "currency": "USD",
      "market_cap_usd": 2013264525,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Propad je spojen hlavně s čtvrtletními výsledky: tržby za Q4 (537 mil. USD) byly pod odhady a výhled na fiskální 2027 je opatrný, management avizoval ztrátu v prvním čtvrtletí kvůli sezónním ztrátám Burpee a vysokým zásobám u prodejců. Několik dalších dnů akcie klesala bez zpráv o firmě, zatímco trh v některých dnech rostl a v jiný den klesl S&P 500 o 2,7 %, takže příčina je smíšená.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/central-garden-pet-cent-stock-203025180.html",
+      "https://www.fool.com/earnings/takeaways/2026/11/25/central-garden-pet-3-key-takeaways-for-long-term-investors/",
+      "https://finance.yahoo.com/markets/stocks/articles/cent-q4-loss-narrower-expected-152100118.html",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/24/central-garden-cent-q4-2026-earnings-call-transcript/",
+      "https://finance.yahoo.com/markets/stocks/articles/central-garden-pet-cent-stock-160017420.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -27,7 +33,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -40,9 +46,9 @@
      "price_at_pick": 10.72,
      "currency": "USD",
      "market_cap_usd": 2044982906,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá, protože žádné zprávy nebyly nalezeny.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -52,7 +58,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -65,9 +71,11 @@
      "price_at_pick": 8.23,
      "currency": "USD",
      "market_cap_usd": 3015368710,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie klesla o 18 % bez firemních zpráv, zatímco trh (S&P 500) rostl o 4,4 %. Ze stažených zpráv tedy nevyplývá žádný konkrétní problém firmy, příčina propadu je nejasná.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/polibeli-stock-sinks-18-without-170342437.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -77,7 +85,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -90,9 +98,11 @@
      "price_at_pick": 174.1,
      "currency": "DKK",
      "market_cap_usd": 5266203894,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Rockwool snížil výhled na celoroční EBIT marži na zhruba 12 % kvůli inflaci energií, logistiky a surovin, které tlačily na výsledky za třetí čtvrtletí. Tržby za devět měsíců sice rostly o 5 %, ale snížený výhled je skutečný negativní signál pro firmu.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/rockwool-rkwbf-q3-2026-earnings-122045017.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -102,7 +112,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "cervena",
      "bench": "^STOXX"
     },
     {
@@ -115,9 +125,16 @@
      "price_at_pick": 46.5,
      "currency": "USD",
      "market_cap_usd": 12682051160,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie Nutanix klesla hlavně kvůli oznámení odchodu dlouholetého CEO Rajiva Ramaswamiho (do dubna 2027) a nejistotě kolem nástupce, k čemuž se přidal downgrade od Bank of America na neutral a snížení cílové ceny; zprávy zmiňují také zklamavý výhled tržeb (roční prognóza zůstala stejná) a dočasný pokles bookings, přestože první kvartál překonal očekávání tržeb.",
+     "zdroje": [
+      "https://www.proactiveinvestors.com/companies/news/1102540/nutanix-downgrade-puts-ceo-succession-in-focus-1102540.html",
+      "https://finance.yahoo.com/markets/stocks/articles/nutanix-ntnx-says-rajiv-ramaswami-131447838.html",
+      "https://www.fool.com/investing/2026/11/25/why-nutanix-plunged-today/",
+      "https://www.barrons.com/articles/nutanix-earnings-stock-price-013d3b2d?siteid=yhoof2&yptr=yahoo",
+      "https://finance.yahoo.com/markets/stocks/article/nutanix-stock-plunges-as-ceo-announces-plans-to-step-down-151611485.html",
+      "https://www.proactiveinvestors.com/companies/news/1102448/nutanix-stock-drops-after-earnings-beat-and-ceo-succession-news-1102448.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -127,7 +144,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "cervena",
      "bench": "SPY"
     },
     {
@@ -140,9 +157,13 @@
      "price_at_pick": 180.42,
      "currency": "USD",
      "market_cap_usd": 5380362500,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Zprávy jsou smíšené: Dycom vykázal rekordní tržby a zvýšil výhled na celý rok a schválil nový program zpětného odkupu za 200 mil. USD, ale vedení varovalo, že několik velkých zákazníků v dalším roce zpomalí výstavbu optických sítí FTTH. Ze stažených zpráv konkrétní důvod týdenního propadu o 12.2 % jednoznačně nevyplývá.",
+     "zdroje": [
+      "https://www.marketbeat.com/instant-alerts/transcript-dycom-industries-q3-earnings-call-highlights-2026-11-24/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "https://finance.yahoo.com/markets/stocks/articles/record-backlog-raised-outlook-could-141143532.html",
+      "https://www.fool.com/earnings/takeaways/2026/11/25/dycom-3-key-takeaways-for-long-term-investors/"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -152,7 +173,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -165,9 +186,12 @@
      "price_at_pick": 53.44,
      "currency": "USD",
      "market_cap_usd": 3239220253,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá. Článek Simply Wall St. zmiňuje pokles akcie o 12,7 % za týden a 23,55 % za 30 dní, ale bez konkrétní firemní příčiny; ostatní zprávy o DK (rozšíření cíle cash flow na 250 mil. USD) jsou pozitivní.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/delek-targets-250m-cash-flow-124700943.html",
+      "https://finance.yahoo.com/markets/stocks/articles/delek-us-holdings-dk-undervalued-001202605.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -177,7 +201,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -190,9 +214,14 @@
      "price_at_pick": 32.67,
      "currency": "EUR",
      "market_cap_usd": 38562052565,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá. Titulky naopak obsahují pozitivní zprávy, jako zvýšený výhled zisku na rok 2026 a dokončení schvalování převzetí UniCredit, a článek Simply Wall St. pouze zmiňuje nedávný pokles bez vysvětlení příčiny.",
+     "zdroje": [
+      "https://www.marketbeat.com/instant-alerts/event-commerzbank-raises-2026-profit-outlook-as-ai-savings-emerge-and-unicredit-integration-nears-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "https://finance.yahoo.com/markets/stocks/articles/does-commerzbank-xtra-cbk-still-051520197.html",
+      "https://finance.yahoo.com/markets/stocks/articles/unicredit-clears-final-hurdles-commerzbank-080332730.html",
+      "https://www.euronews.com/2026/11/26/unicredit-secures-final-polish-approval-for-commerzbank-takeover-bid"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -202,7 +231,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "^STOXX"
     }
    ],
@@ -217,9 +246,14 @@
      "price_at_pick": 175.53,
      "currency": "USD",
      "market_cap_usd": 17334482056,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Kymera vzrostla hlavně po oznámení, že její perorální lék KT-621 splnil primární cílový ukazatel ve fázi 2b studie u středně těžké až těžké atopické dermatitidy, se statisticky významným zlepšením oproti placebu u všech tří dávek. Analytici po výsledcích zvýšili cenové cíle, což podpořilo další růst.",
+     "zdroje": [
+      "https://www.marketbeat.com/instant-alerts/event-kymera-therapeutics-oral-eczema-drug-meets-phase-2b-goal-setting-up-phase-3-push-2026-11-27/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "https://finance.yahoo.com/healthcare/articles/kymera-therapeutics-kymr-gets-massive-020804682.html",
+      "https://stocktwits.com/news-articles/markets/equity/gild-kymr-stocks-hit-record-highs-wall-street-backs-gilead-s-resilience-kymera-s-eczema-data/cNbs0gtR9kx",
+      "https://finance.yahoo.com/healthcare/articles/kymera-shares-soar-30-positive-164000708.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -229,7 +263,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "vysledky",
      "bench": "SPY"
     },
     {
@@ -242,9 +276,14 @@
      "price_at_pick": 36.87,
      "currency": "USD",
      "market_cap_usd": 2411529031,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Růst na konci listopadu 2026 souvisí hlavně s rallye biotechnologického sektoru po oznámení Sanofiho převzetí Insmed za 41 mld. USD, které oživilo naděje na fúze a akvizice v oboru; STOK byl zmiňován jako možný cíl převzetí, ale žádná konkrétní nabídka ani zpráva o převzetí ve zprávách nefiguruje. Firma sama podle zpráv 25. 11. neoznámila žádnou novinku, takže typ je nejblíže odvětvovému pohybu, i když spekulace o převzetí hrála roli.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/stoke-stok-stock-8-3-204525381.html",
+      "https://finance.yahoo.com/healthcare/articles/why-stoke-stok-stock-today-204535299.html",
+      "https://finance.yahoo.com/healthcare/articles/5-biotech-stocks-watch-41b-153100426.html",
+      "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-vera-064400990.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -254,7 +293,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "odvetvi_trh",
      "bench": "SPY"
     },
     {
@@ -267,9 +306,14 @@
      "price_at_pick": 34.26,
      "currency": "USD",
      "market_cap_usd": 2476955739,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie VERA vzrostla po zprávě, že FDA odložila o tři měsíce rozhodnutí o konkurenčním léku Vertexu povetacicept na IgA nefropatii, což dává Vera Therapeutics delší prostor pro prodej jejího již schváleného léku Trutakna. Firma sama nic zásadního neoznámila a některé zdroje uvádějí růst i bez firemní zprávy, takže jde o reakci na zprávy o konkurentovi.",
+     "zdroje": [
+      "https://www.tikr.com/blog/vera-therapeutics-is-the-real-winner-in-vertexs-fda-delay-its-rival-drug-already-sells?ref=yahoofinance&tlnk=yf-261128-2cjv2p78",
+      "https://finance.yahoo.com/healthcare/articles/review-delay-may-vera-therapeutics-191018983.html",
+      "https://finance.yahoo.com/markets/stocks/articles/vera-therapeutics-vera-stock-jumps-133018816.html",
+      "https://247wallst.com/investing/2026/11/26/vera-therapeutics-stock-soars-after-hours-as-the-fda-delays-vertexs-rival-kidney-drug/"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -279,7 +323,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "odvetvi_trh",
      "bench": "SPY"
     },
     {
@@ -292,9 +336,13 @@
      "price_at_pick": 184.43,
      "currency": "USD",
      "market_cap_usd": 7826171839,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie ANF vzrostla za týden o 33,7 % a podle titulků dosáhla 52týdenního maxima; zprávy zmiňují silnou dynamiku prodejů a silný 3. čtvrtletí fiskálního roku 2026 (Q3), na který reagovali analytici zvýšením férové hodnoty z 169 na cca 188,73 USD. Hlavním zdrojem růstu tedy jsou hospodářské výsledky a zvýšené odhady analytiků, ne nová zpráva firmy.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-anf-stock-fair-090901953.html",
+      "https://www.fool.com/coverage/market-movers/2026/11/28/why-abercrombie-fitch-stock-surged-this-week/",
+      "https://www.investors.com/news/stock-market-surges-as-jensen-huang-returns-as-nvidia-ceo-abercrombie-leads-retail-winners-weekly-review/?src=A00220&yptr=yahoo"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -304,7 +352,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "vysledky",
      "bench": "SPY"
     },
     {
@@ -317,9 +365,15 @@
      "price_at_pick": 35.64,
      "currency": "USD",
      "market_cap_usd": 6201162163,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie vzrostla hlavně po schválení FDA pro přípravek EKITNA (bezuclastinib) v kombinaci se sunitinibem pro pokročilé GIST, první komerční produkt firmy, který je nyní dostupný na předpis v USA. Zprávy uvádějí, že růst pokračoval i následující dny při očekávání zahájení prodeje.",
+     "zdroje": [
+      "https://www.marketbeat.com/instant-alerts/event-cogent-biosciences-wins-fda-approval-for-first-drug-plans-49000-a-month-launch-2026-11-26/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-stock-focus-advanced-042614212.html",
+      "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-cogt-making-monster-021057759.html",
+      "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-stock-surges-fda-152543515.html",
+      "https://finance.yahoo.com/healthcare/articles/why-cogent-biosciences-cogt-stock-150047862.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -329,7 +383,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "zpravy_firmy",
      "bench": "SPY"
     },
     {
@@ -342,9 +396,12 @@
      "price_at_pick": 70.93,
      "currency": "USD",
      "market_cap_usd": 3484529467,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Ze zpráv důvod růstu jednoznačně nevyplývá. Jediná firemní zpráva v seznamu je přijetí sNDA pro REVTORPYK k přezkumu FDA (20. 11.), ale článek z 24. 11. uvádí, že akcie den vzrostla o 11 % bez firemních zpráv, a ostatní titulky růst nevysvětlují.",
+     "zdroje": [
+      "https://finance.yahoo.com/healthcare/articles/fda-review-acceptance-celcuity-celc-011252183.html",
+      "https://finance.yahoo.com/markets/stocks/articles/celcuity-celc-stock-11-0-170031597.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -354,7 +411,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     },
     {
@@ -367,9 +424,12 @@
      "price_at_pick": 22.84,
      "currency": "USD",
      "market_cap_usd": 3293421862,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Ze zpráv nelze spolehlivě určit konkrétní důvod růstu. Titulky zmiňují rekordní produkci za třetí čtvrtletí a zvýšený výhled na rok 2026, ale ty byly v souhrnech spojeny s poklesem ceny v krátkodobém horizontu, a článek o týdenním růstu neobsahuje. Růst o 31,4 % za týden tak nelze z dodaných zpráv jednoznačně přiřadit k jedné příčině.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-011117615.html",
+      "https://finance.yahoo.com/markets/commodities/articles/aya-gold-2-other-silver-051523584.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -379,7 +439,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     },
     {
@@ -392,9 +452,12 @@
      "price_at_pick": 24.14,
      "currency": "USD",
      "market_cap_usd": 2895110079,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie vzrostly bez firemních zpráv: 23. a 24. listopadu o 12,4 %, resp. 17,9 %, podle zdrojů kvůli širšímu rally v biotech a zdravotnictví a obecnému růstu trhu. Firma sama nic zásadního neoznámila.",
+     "zdroje": [
+      "https://finance.yahoo.com/healthcare/articles/newamsterdam-pharma-nams-stock-soaring-203123924.html",
+      "https://finance.yahoo.com/markets/stocks/articles/newamsterdam-pharma-nams-stock-12-180058480.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-27",
@@ -404,7 +467,7 @@
      "returns": {},
      "bench_returns": {},
      "verdict": "ceka",
-     "typ": null,
+     "typ": "odvetvi_trh",
      "bench": "SPY"
     }
    ]
@@ -422,9 +485,9 @@
      "price_at_pick": 17.59,
      "currency": "USD",
      "market_cap_usd": 12521145059,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá, protože k akcii nebyly nalezeny žádné zprávy. Pokles o 77,7 % za týden je mimořádný, a proto je nutné jeho příčinu ověřit z dalších zdrojů.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -442,7 +505,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -455,9 +518,13 @@
      "price_at_pick": 36.63,
      "currency": "USD",
      "market_cap_usd": 4452928534,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie klesla o 36 % po čtvrtletních výsledcích, které byly podle zpráv sice rekordní za celý fiskální rok (čistý zisk vzrostl o 72 %), ale čtvrté čtvrtletí bylo slabší kvůli výraznému zpomalení retailového obchodování a investičním ztrátám; Zacks uvádí, že výsledky za Q4 mírně nesplnily odhady kvůli rostoucím nákladům a slabším segmentům. Ze stažených zpráv však nevyplývá, zda šlo o trvalý problém firmy, takže příčina propadu je nejednoznačná.",
+     "zdroje": [
+      "https://www.fool.com/earnings/call-transcripts/2026/11/19/stonex-snex-q4-2026-earnings-call-transcript/",
+      "https://www.marketbeat.com/instant-alerts/transcript-stonex-group-q4-earnings-call-highlights-2026-11-19/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "https://finance.yahoo.com/markets/stocks/articles/snex-q4-earnings-miss-estimates-140800573.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -475,7 +542,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -488,9 +555,9 @@
      "price_at_pick": 11.82,
      "currency": "USD",
      "market_cap_usd": 5015904114,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá, protože k akcii IREN nebyly nalezeny žádné zprávy.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -508,7 +575,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -521,9 +588,9 @@
      "price_at_pick": 32.93,
      "currency": "USD",
      "market_cap_usd": 2989105720,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá, protože pro akcii AAOI nebyly nalezeny žádné zprávy. Akcie za týden klesla o 34,0 %, ale příčinu nelze z dostupných dat určit.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -541,7 +608,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -554,9 +621,11 @@
      "price_at_pick": 13.33,
      "currency": "USD",
      "market_cap_usd": 2671033566,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Ze stažených zpráv důvod propadu GDS Holdings nevyplývá; jediný dostupný titulek se týká Alibaba (růst AI cloudu, ale zmeškané odhady zisku a problém s volným cash flow) a nemluví přímo o GDS. Příčina poklesu tak zůstává nejasná.",
+     "zdroje": [
+      "https://www.tikr.com/blog/alibabas-ai-cloud-revenue-jumped-53-the-problem-free-cash-flow?ref=yahoofinance&tlnk=yf-261121-v738h922"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -574,7 +643,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -587,9 +656,9 @@
      "price_at_pick": 6.52,
      "currency": "USD",
      "market_cap_usd": 2478010707,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá, protože k akcii nebyly nalezeny žádné titulky. Pokles o 31,8 % za týden tak nelze spolehlivě přičíst konkrétní události u firmy.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -607,7 +676,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -620,9 +689,12 @@
      "price_at_pick": 5.27,
      "currency": "USD",
      "market_cap_usd": 2714333627,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Firma v třetím čtvrtletí vykázala čistý zisk 12,7 mil. USD a vyšší tržby díky vyšší produkci mědi v dole Johnson Camp, tedy zprávy spíše pozitivní. Ze stažených zpráv není zřejmé, proč akcie za týden klesla o 31,6 %; zároveň se v širším trhu objevil prodejní tlak v technologickém sektoru, který s těžbou mědi nesouvisí.",
+     "zdroje": [
+      "https://www.proactiveinvestors.com/companies/news/1101766/gunnison-copper-swings-to-us-12-7m-quarterly-profit-as-johnson-camp-output-climbs-1101766.html",
+      "https://www.proactiveinvestors.com/companies/news/1101729/markets-live-ftse-100-holds-gains-as-wall-street-futures-edge-higher-amid-mixed-ai-stock-trading-1101729.html"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -640,7 +712,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     },
     {
@@ -653,9 +725,9 @@
      "price_at_pick": 77.8,
      "currency": "USD",
      "market_cap_usd": 33100698661,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv důvod propadu nevyplývá, protože k akcii nebyly nalezeny žádné zprávy. Akcie klesla o 30,3 % za týden, příčina tedy zůstává neověřená.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -673,7 +745,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "kategorie": null,
+     "kategorie": "zluta",
      "bench": "SPY"
     }
    ],
@@ -688,9 +760,12 @@
      "price_at_pick": 13.66,
      "currency": "USD",
      "market_cap_usd": 2965973665,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Akcie vzrostla po pozitivních výsledcích klinické studie leukemické vakcíny, které podle zprávy vyvolaly prudký růst ceny (na úterý uváděno až 156 %). Následně firma oznámila akciovou emisi za 150 mil. USD, což cenu krátkodobě srazilo.",
+     "zdroje": [
+      "https://www.biopharmadive.com/news/summit-crl-sellas-data-nelkarmi-lilly-astrazeneca-biogen/874825/",
+      "https://stocktwits.com/news-articles/markets/equity/sls-stock-sellas-discounted-share-offering-retail-bulls-crying-foul-low-price/cNbLDqPR9ii"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -708,7 +783,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "vysledky",
      "bench": "SPY"
     },
     {
@@ -721,9 +796,9 @@
      "price_at_pick": 9.74,
      "currency": "USD",
      "market_cap_usd": 3568613874,
-     "duvod": null,
+     "duvod": "K akcii Polibeli Group Ltd (PLBL) nebyly nalezeny žádné zprávy, takže z dostupných podkladů nelze určit důvod růstu o 34,5 % za týden. Příčina tak zůstává nejasná.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -741,7 +816,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     },
     {
@@ -754,9 +829,9 @@
      "price_at_pick": 11.07,
      "currency": "USD",
      "market_cap_usd": 17601299515,
-     "duvod": null,
+     "duvod": "Ke stažení nebyly nalezeny žádné zprávy, takže z dostupných podkladů důvod růstu o 29,8 % za týden nevyplývá. Nelze spolehlivě určit, zda šlo o výsledky, zprávy firmy, pohyb odvětví nebo spekulaci.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -774,7 +849,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     },
     {
@@ -787,9 +862,9 @@
      "price_at_pick": 141.33,
      "currency": "USD",
      "market_cap_usd": 31057373476,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv nelze důvod růstu akcie Insmed (INSM) za poslední týden určit, protože k akcii nebyly nalezeny žádné zprávy. Pohyb o 16,6 % tedy není podložen dostupnými titulky.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -807,7 +882,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     },
     {
@@ -820,9 +895,15 @@
      "price_at_pick": 61.44,
      "currency": "USD",
      "market_cap_usd": 5286771246,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "BILL Holdings souhlasila s výkupem za hotovost od TPG a Corpay v hodnotě zhruba 6 mld. USD, tedy s odchodem z burzy (go private), s prémií 31 % a cenou 63,25 USD za akcii. Zprávy o převzetí tak vysvětlují růst akcie za poslední týden.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/bill-holdings-bill-fully-valued-110952400.html",
+      "https://finance.yahoo.com/markets/stocks/articles/bill-private-6-billion-acquisition-171000924.html",
+      "https://www.paymentsdive.com/news/bill-sells-for-6b-to-tpg-corpay/875331/",
+      "https://www.proactiveinvestors.com/companies/news/1102198/bill-to-be-acquired-by-tpg-and-corpay-in-6-billion-all-cash-deal-1102198.html",
+      "https://www.wsj.com/business/deals/tpg-corpay-to-buy-finance-platform-bill-for-about-6-billion-9f8be10c?siteid=yhoof2&yptr=yahoo"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -840,7 +921,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "prevzeti",
      "bench": "SPY"
     },
     {
@@ -853,9 +934,14 @@
      "price_at_pick": 78.65,
      "currency": "USD",
      "market_cap_usd": 10130911180,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "AECOM vzrostla po zveřejnění čtvrtletních výsledků za fiskální rok 2026, které zahrnovaly rekordní zakázkový portfolio (backlog cca 28 mld. USD), rekordní marže a výhled na fiskální rok 2027 s upraveným EPS 6,15–6,35 USD. Zprávy zmiňují také zvýšení dividendy o 10 %, ale neuvádějí žádnou fúzi ani spekulaci o převzetí.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/aecom-stocks-surge-11-08-180200435.html",
+      "https://www.fool.com/earnings/takeaways/2026/11/18/aecom-3-key-takeaways-for-long-term-investors/",
+      "https://finance.yahoo.com/markets/stocks/articles/aecom-acm-fully-valued-strong-002355944.html",
+      "https://www.fool.com/earnings/call-transcripts/2026/11/17/aecom-acm-q4-2026-earnings-call-transcript/"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -873,7 +959,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "vysledky",
      "bench": "SPY"
     },
     {
@@ -886,9 +972,11 @@
      "price_at_pick": 48.13,
      "currency": "USD",
      "market_cap_usd": 5872075656,
-     "duvod": null,
-     "zdroje": [],
-     "ai": "neprobehlo",
+     "duvod": "Ze zadaných zpráv nevyplývá žádná konkrétní zpráva o firmě Scholar Rock. Jediný titulek je obecný přehled trhu s biotech dealy, podle něhož velké farmafirmy preferují cílené akvizice a spolufinancování před převzetím pozdně fázových biotech.",
+     "zdroje": [
+      "https://stocktwits.com/news-articles/markets/equity/biotech-dealmaker-early-stage-platforms-and-tools-draw-capital-as-full-buyouts-remain-on-the-sidelines-this-week/cNb2Ax7R9Q5"
+     ],
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -906,7 +994,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     },
     {
@@ -919,9 +1007,9 @@
      "price_at_pick": 65.12,
      "currency": "USD",
      "market_cap_usd": 22435805356,
-     "duvod": null,
+     "duvod": "Ze stažených zpráv nelze důvod růstu akcie Tyson Foods (TSN) určit, protože pro tento týden nebyly nalezeny žádné zprávy. Pohyb o 10,7 % tak zůstává nevysvětlený.",
      "zdroje": [],
-     "ai": "neprobehlo",
+     "ai": "ok",
      "history": [
       {
        "date": "2026-11-20",
@@ -939,7 +1027,7 @@
       "1w": 5.58
      },
      "verdict": "ceka",
-     "typ": null,
+     "typ": "nejasne",
      "bench": "SPY"
     }
    ]
