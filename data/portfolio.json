@@ -1,1 +1,53 @@
-{"app": "propadlici", "version": 2, "positions": []}
+{
+ "app": "propadlici",
+ "version": 2,
+ "updated": "2026-12-01T06:09Z",
+ "positions": [
+  {
+   "id": "mx4aqoar",
+   "ticker": "TSLA",
+   "date": "2024-10-03",
+   "price": 247.87,
+   "currency": "USD",
+   "qty": 0.12979699427119054,
+   "fee": 0.044,
+   "note": "i just bought it",
+   "reason": "✅",
+   "upd": "2026-12-01T06:08Z"
+  },
+  {
+   "id": "mx4aol0b",
+   "ticker": "NVDA",
+   "date": "2026-05-13",
+   "price": 224.94,
+   "currency": "USD",
+   "qty": 0.053303064906197205,
+   "fee": 0.016,
+   "note": "i just bought it",
+   "reason": "✅",
+   "upd": "2026-12-01T06:07Z"
+  },
+  {
+   "id": "mx3erafo",
+   "ticker": "NVDA",
+   "date": "2026-11-23",
+   "price": 169.77,
+   "currency": "USD",
+   "qty": 0.06623056488189905,
+   "fee": 0.016,
+   "upd": "2026-12-01T05:47Z"
+  },
+  {
+   "id": "mx4alboo",
+   "ticker": "ANT",
+   "date": "2026-11-30",
+   "price": 98.64,
+   "currency": "USD",
+   "qty": 0.1140149356244931,
+   "fee": 0.015,
+   "note": "i just bought it",
+   "reason": "✅",
+   "upd": "2026-12-01T06:04Z"
+  }
+ ]
+}
