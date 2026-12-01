@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:43+00:00",
+ "updated": "2026-11-30T16:16+00:00",
  "dates": [
   "2026-08-28",
   "2026-09-04",
@@ -36,8 +36,8 @@
     32.93,
     40.9
    ],
-   "last_price": 40.9,
-   "last_date": "2026-11-27"
+   "last_price": 42.535,
+   "last_date": "2026-11-30"
   },
   "AAON": {
    "name": "AAON, Inc.",
@@ -58,8 +58,8 @@
     75.21,
     75.9
    ],
-   "last_price": 75.9,
-   "last_date": "2026-11-27"
+   "last_price": 79.185,
+   "last_date": "2026-11-30"
   },
   "ACM": {
    "name": "AECOM",
@@ -80,8 +80,8 @@
     78.65,
     84.19
    ],
-   "last_price": 84.19,
-   "last_date": "2026-11-27"
+   "last_price": 82.92,
+   "last_date": "2026-11-30"
   },
   "ACWI": {
    "name": "ACWI",
@@ -102,8 +102,8 @@
     142.59,
     150.58
    ],
-   "last_price": 150.58,
-   "last_date": "2026-11-27"
+   "last_price": 151.52,
+   "last_date": "2026-11-30"
   },
   "ADT": {
    "name": "ADT Inc.",
@@ -124,8 +124,8 @@
     9.87,
     9.95
    ],
-   "last_price": 9.95,
-   "last_date": "2026-11-27"
+   "last_price": 9.92,
+   "last_date": "2026-11-30"
   },
   "AEHR": {
    "name": "Aehr Test Systems, Inc.",
@@ -146,8 +146,8 @@
     39.84,
     43.6
    ],
-   "last_price": 43.6,
-   "last_date": "2026-11-27"
+   "last_price": 46.41,
+   "last_date": "2026-11-30"
   },
   "ALNY": {
    "name": "Alnylam Pharmaceuticals, Inc.",
@@ -168,8 +168,8 @@
     143.82,
     162.7
    ],
-   "last_price": 162.7,
-   "last_date": "2026-11-27"
+   "last_price": 159.63,
+   "last_date": "2026-11-30"
   },
   "ALO.PA": {
    "name": "Alstom SA",
@@ -190,8 +190,8 @@
     8.38,
     8.864
    ],
-   "last_price": 8.864,
-   "last_date": "2026-11-27"
+   "last_price": 8.798,
+   "last_date": "2026-11-30"
   },
   "ANF": {
    "name": "Abercrombie & Fitch Co.",
@@ -212,8 +212,8 @@
     137.92,
     184.43
    ],
-   "last_price": 184.43,
-   "last_date": "2026-11-27"
+   "last_price": 188.51,
+   "last_date": "2026-11-30"
   },
   "APP": {
    "name": "AppLovin Corporation",
@@ -234,8 +234,8 @@
     348.29,
     399.21
    ],
-   "last_price": 399.21,
-   "last_date": "2026-11-27"
+   "last_price": 416.54,
+   "last_date": "2026-11-30"
   },
   "APPN": {
    "name": "Appian Corporation",
@@ -256,8 +256,8 @@
     51.79,
     56.13
    ],
-   "last_price": 56.13,
-   "last_date": "2026-11-27"
+   "last_price": 55.675,
+   "last_date": "2026-11-30"
   },
   "ARDT": {
    "name": "Ardent Health, Inc.",
@@ -278,8 +278,8 @@
     15.08,
     16.45
    ],
-   "last_price": 16.45,
-   "last_date": "2026-11-27"
+   "last_price": 16.37,
+   "last_date": "2026-11-30"
   },
   "ARWR": {
    "name": "Arrowhead Pharmaceuticals, Inc.",
@@ -300,8 +300,8 @@
     41.37,
     49.95
    ],
-   "last_price": 49.95,
-   "last_date": "2026-11-27"
+   "last_price": 49.71,
+   "last_date": "2026-11-30"
   },
   "ATS.VI": {
    "name": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
@@ -322,8 +322,8 @@
     97.5,
     105.0
    ],
-   "last_price": 105.0,
-   "last_date": "2026-11-27"
+   "last_price": 109.2,
+   "last_date": "2026-11-30"
   },
   "AXGN": {
    "name": "Axogen, Inc.",
@@ -344,8 +344,8 @@
     55.75,
     60.62
    ],
-   "last_price": 60.62,
-   "last_date": "2026-11-27"
+   "last_price": 60.2,
+   "last_date": "2026-11-30"
   },
   "AXTI": {
    "name": "AXT, Inc.",
@@ -366,8 +366,8 @@
     30.57,
     36.37
    ],
-   "last_price": 36.37,
-   "last_date": "2026-11-27"
+   "last_price": 39.2002,
+   "last_date": "2026-11-30"
   },
   "AYA": {
    "name": "Aya Gold & Silver Inc.",
@@ -388,8 +388,8 @@
     17.38,
     22.84
    ],
-   "last_price": 22.84,
-   "last_date": "2026-11-27"
+   "last_price": 22.22,
+   "last_date": "2026-11-30"
   },
   "BBD": {
    "name": "Banco Bradesco S.A.",
@@ -410,8 +410,8 @@
     2.23,
     2.8
    ],
-   "last_price": 2.8,
-   "last_date": "2026-11-27"
+   "last_price": 2.83,
+   "last_date": "2026-11-30"
   },
   "BBWI": {
    "name": "Bath & Body Works, Inc.",
@@ -432,8 +432,8 @@
     18.66,
     20.47
    ],
-   "last_price": 20.47,
-   "last_date": "2026-11-27"
+   "last_price": 18.935,
+   "last_date": "2026-11-30"
   },
   "BETA": {
    "name": "BETA Technologies, Inc.",
@@ -454,8 +454,8 @@
     17.13,
     17.16
    ],
-   "last_price": 17.16,
-   "last_date": "2026-11-27"
+   "last_price": 17.65,
+   "last_date": "2026-11-30"
   },
   "BHC": {
    "name": "Bausch Health Companies Inc.",
@@ -476,8 +476,8 @@
     8.22,
     8.67
    ],
-   "last_price": 8.67,
-   "last_date": "2026-11-27"
+   "last_price": 8.455,
+   "last_date": "2026-11-30"
   },
   "BHVN": {
    "name": "Biohaven Ltd.",
@@ -498,8 +498,8 @@
     12.39,
     14.96
    ],
-   "last_price": 14.96,
-   "last_date": "2026-11-27"
+   "last_price": 14.965,
+   "last_date": "2026-11-30"
   },
   "BILL": {
    "name": "BILL Holdings, Inc.",
@@ -520,8 +520,8 @@
     61.44,
     61.73
    ],
-   "last_price": 61.73,
-   "last_date": "2026-11-27"
+   "last_price": 61.82,
+   "last_date": "2026-11-30"
   },
   "BRZE": {
    "name": "Braze, Inc.",
@@ -542,8 +542,8 @@
     46.28,
     46.51
    ],
-   "last_price": 46.51,
-   "last_date": "2026-11-27"
+   "last_price": 46.515,
+   "last_date": "2026-11-30"
   },
   "BSP": {
    "name": "Bending Spoons S.p.A.",
@@ -564,8 +564,8 @@
     41.05,
     45.03
    ],
-   "last_price": 45.03,
-   "last_date": "2026-11-27"
+   "last_price": 44.58,
+   "last_date": "2026-11-30"
   },
   "BZ": {
    "name": "Kanzhun Limited",
@@ -586,8 +586,8 @@
     12.87,
     15.24
    ],
-   "last_price": 15.24,
-   "last_date": "2026-11-27"
+   "last_price": 14.43,
+   "last_date": "2026-11-30"
   },
   "CBK.DE": {
    "name": "Commerzbank AG",
@@ -608,8 +608,8 @@
     36.35,
     32.67
    ],
-   "last_price": 32.67,
-   "last_date": "2026-11-27"
+   "last_price": 32.04,
+   "last_date": "2026-11-30"
   },
   "CDLR": {
    "name": "Cadeler plc",
@@ -630,8 +630,8 @@
     6.37,
     5.59
    ],
-   "last_price": 5.59,
-   "last_date": "2026-11-27"
+   "last_price": 5.47,
+   "last_date": "2026-11-30"
   },
   "CELC": {
    "name": "Celcuity Inc.",
@@ -652,8 +652,8 @@
     53.35,
     70.93
    ],
-   "last_price": 70.93,
-   "last_date": "2026-11-27"
+   "last_price": 70.29,
+   "last_date": "2026-11-30"
   },
   "CENTA": {
    "name": "Central Garden & Pet Company",
@@ -674,8 +674,8 @@
     39.6,
     32.1
    ],
-   "last_price": 32.1,
-   "last_date": "2026-11-27"
+   "last_price": 32.09,
+   "last_date": "2026-11-30"
   },
   "CHA": {
    "name": "Chagee Holdings Limited",
@@ -696,8 +696,8 @@
     13.13,
     10.72
    ],
-   "last_price": 10.72,
-   "last_date": "2026-11-27"
+   "last_price": 10.5,
+   "last_date": "2026-11-30"
   },
   "CIFR": {
    "name": "Cipher Digital Inc.",
@@ -718,8 +718,8 @@
     5.435,
     5.68
    ],
-   "last_price": 5.68,
-   "last_date": "2026-11-27"
+   "last_price": 6.1977,
+   "last_date": "2026-11-30"
   },
   "CLSK": {
    "name": "CleanSpark, Inc.",
@@ -740,8 +740,8 @@
     4.89,
     5.15
    ],
-   "last_price": 5.15,
-   "last_date": "2026-11-27"
+   "last_price": 5.275,
+   "last_date": "2026-11-30"
   },
   "COGT": {
    "name": "Cogent Biosciences, Inc.",
@@ -762,8 +762,8 @@
     26.715,
     35.64
    ],
-   "last_price": 35.64,
-   "last_date": "2026-11-27"
+   "last_price": 37.02,
+   "last_date": "2026-11-30"
   },
   "CORT": {
    "name": "Corcept Therapeutics Incorporated",
@@ -784,8 +784,8 @@
     63.62,
     66.38
    ],
-   "last_price": 66.38,
-   "last_date": "2026-11-27"
+   "last_price": 67.19,
+   "last_date": "2026-11-30"
   },
   "CRS": {
    "name": "Carpenter Technology Corporation",
@@ -806,8 +806,8 @@
     254.0,
     264.14
    ],
-   "last_price": 264.14,
-   "last_date": "2026-11-27"
+   "last_price": 270.03,
+   "last_date": "2026-11-30"
   },
   "CTVA": {
    "name": "Corteva, Inc.",
@@ -828,8 +828,8 @@
     7.89,
     8.26
    ],
-   "last_price": 8.26,
-   "last_date": "2026-11-27"
+   "last_price": 8.165,
+   "last_date": "2026-11-30"
   },
   "CVI": {
    "name": "CVR Energy, Inc.",
@@ -850,8 +850,8 @@
     32.85,
     30.45
    ],
-   "last_price": 30.45,
-   "last_date": "2026-11-27"
+   "last_price": 30.83,
+   "last_date": "2026-11-30"
   },
   "DK": {
    "name": "Delek US Holdings, Inc.",
@@ -872,8 +872,8 @@
     59.8,
     53.44
    ],
-   "last_price": 53.44,
-   "last_date": "2026-11-27"
+   "last_price": 54.21,
+   "last_date": "2026-11-30"
   },
   "DOCN": {
    "name": "DigitalOcean Holdings, Inc.",
@@ -894,8 +894,8 @@
     66.76,
     73.48
    ],
-   "last_price": 73.48,
-   "last_date": "2026-11-27"
+   "last_price": 75.36,
+   "last_date": "2026-11-30"
   },
   "DOX": {
    "name": "Amdocs Limited",
@@ -916,8 +916,8 @@
     41.18,
     43.62
    ],
-   "last_price": 43.62,
-   "last_date": "2026-11-27"
+   "last_price": 43.49,
+   "last_date": "2026-11-30"
   },
   "DY": {
    "name": "Dycom Industries, Inc.",
@@ -938,8 +938,8 @@
     205.55,
     180.42
    ],
-   "last_price": 180.42,
-   "last_date": "2026-11-27"
+   "last_price": 179.13,
+   "last_date": "2026-11-30"
   },
   "EMBJ": {
    "name": "Embraer S.A.",
@@ -960,8 +960,8 @@
     17.59,
     18.88
    ],
-   "last_price": 18.88,
-   "last_date": "2026-11-27"
+   "last_price": 19.2775,
+   "last_date": "2026-11-30"
   },
   "EQPT": {
    "name": "EquipmentShare.com Inc.",
@@ -982,8 +982,8 @@
     13.5,
     16.29
    ],
-   "last_price": 16.29,
-   "last_date": "2026-11-27"
+   "last_price": 16.7,
+   "last_date": "2026-11-30"
   },
   "FCFS": {
    "name": "FirstCash Holdings, Inc.",
@@ -1004,8 +1004,8 @@
     165.7,
     179.47
    ],
-   "last_price": 179.47,
-   "last_date": "2026-11-27"
+   "last_price": 177.41,
+   "last_date": "2026-11-30"
   },
   "FICO": {
    "name": "Fair Isaac Corporation",
@@ -1026,8 +1026,8 @@
     694.31,
     708.57
    ],
-   "last_price": 708.57,
-   "last_date": "2026-11-27"
+   "last_price": 705.105,
+   "last_date": "2026-11-30"
   },
   "FIGS": {
    "name": "FIGS, Inc.",
@@ -1048,8 +1048,8 @@
     20.07,
     22.59
    ],
-   "last_price": 22.59,
-   "last_date": "2026-11-27"
+   "last_price": 23.075,
+   "last_date": "2026-11-30"
   },
   "FPS": {
    "name": "Forgent Power Solutions, Inc.",
@@ -1070,8 +1070,8 @@
     18.0,
     19.66
    ],
-   "last_price": 19.66,
-   "last_date": "2026-11-27"
+   "last_price": 20.905,
+   "last_date": "2026-11-30"
   },
   "FRVO": {
    "name": "Fervo Energy Company",
@@ -1092,8 +1092,8 @@
     9.99,
     10.24
    ],
-   "last_price": 10.24,
-   "last_date": "2026-11-27"
+   "last_price": 10.48,
+   "last_date": "2026-11-30"
   },
   "FSLY": {
    "name": "Fastly, Inc.",
@@ -1114,8 +1114,8 @@
     14.91,
     16.53
    ],
-   "last_price": 16.53,
-   "last_date": "2026-11-27"
+   "last_price": 17.73,
+   "last_date": "2026-11-30"
   },
   "GDS": {
    "name": "GDS Holdings Limited",
@@ -1136,8 +1136,8 @@
     13.33,
     13.49
    ],
-   "last_price": 13.49,
-   "last_date": "2026-11-27"
+   "last_price": 14.32,
+   "last_date": "2026-11-30"
   },
   "GKOS": {
    "name": "Glaukos Corporation",
@@ -1158,8 +1158,8 @@
     237.31,
     264.06
    ],
-   "last_price": 264.06,
-   "last_date": "2026-11-27"
+   "last_price": 259.615,
+   "last_date": "2026-11-30"
   },
   "GMAB.CO": {
    "name": "Genmab A/S",
@@ -1180,8 +1180,8 @@
     3469.0,
     3910.0
    ],
-   "last_price": 3910.0,
-   "last_date": "2026-11-27"
+   "last_price": 3900.0,
+   "last_date": "2026-11-30"
   },
   "GUNN": {
    "name": "Gunnison Copper Corp.",
@@ -1202,8 +1202,8 @@
     5.27,
     6.38
    ],
-   "last_price": 6.38,
-   "last_date": "2026-11-27"
+   "last_price": 6.565,
+   "last_date": "2026-11-30"
   },
   "HAYW": {
    "name": "Hayward Holdings, Inc.",
@@ -1224,8 +1224,8 @@
     15.84,
     16.69
    ],
-   "last_price": 16.69,
-   "last_date": "2026-11-27"
+   "last_price": 16.665,
+   "last_date": "2026-11-30"
   },
   "HIMS": {
    "name": "Hims & Hers Health, Inc.",
@@ -1246,8 +1246,8 @@
     14.6,
     15.0
    ],
-   "last_price": 15.0,
-   "last_date": "2026-11-27"
+   "last_price": 15.15,
+   "last_date": "2026-11-30"
   },
   "HRI": {
    "name": "Herc Holdings Inc.",
@@ -1268,8 +1268,8 @@
     133.55,
     144.96
    ],
-   "last_price": 144.96,
-   "last_date": "2026-11-27"
+   "last_price": 148.0205,
+   "last_date": "2026-11-30"
   },
   "IBRX": {
    "name": "ImmunityBio, Inc.",
@@ -1290,8 +1290,8 @@
     6.02,
     5.6
    ],
-   "last_price": 5.6,
-   "last_date": "2026-11-27"
+   "last_price": 5.585,
+   "last_date": "2026-11-30"
   },
   "INFQ": {
    "name": "Infleqtion, Inc.",
@@ -1312,8 +1312,8 @@
     6.32,
     7.05
    ],
-   "last_price": 7.05,
-   "last_date": "2026-11-27"
+   "last_price": 7.345,
+   "last_date": "2026-11-30"
   },
   "INSM": {
    "name": "Insmed Incorporated",
@@ -1334,8 +1334,8 @@
     141.33,
     170.44
    ],
-   "last_price": 170.44,
-   "last_date": "2026-11-27"
+   "last_price": 170.545,
+   "last_date": "2026-11-30"
   },
   "INTR": {
    "name": "Inter & Co, Inc.",
@@ -1356,8 +1356,8 @@
     3.6,
     4.66
    ],
-   "last_price": 4.66,
-   "last_date": "2026-11-27"
+   "last_price": 4.82,
+   "last_date": "2026-11-30"
   },
   "IONS": {
    "name": "Ionis Pharmaceuticals, Inc.",
@@ -1378,8 +1378,8 @@
     26.58,
     29.16
    ],
-   "last_price": 29.16,
-   "last_date": "2026-11-27"
+   "last_price": 28.6,
+   "last_date": "2026-11-30"
   },
   "IOVA": {
    "name": "Iovance Biotherapeutics, Inc.",
@@ -1400,8 +1400,8 @@
     6.9,
     7.12
    ],
-   "last_price": 7.12,
-   "last_date": "2026-11-27"
+   "last_price": 7.175,
+   "last_date": "2026-11-30"
   },
   "IREN": {
    "name": "IREN Limited",
@@ -1422,8 +1422,8 @@
     11.82,
     13.61
    ],
-   "last_price": 13.61,
-   "last_date": "2026-11-27"
+   "last_price": 14.885,
+   "last_date": "2026-11-30"
   },
   "IRON": {
    "name": "Disc Medicine, Inc.",
@@ -1444,8 +1444,8 @@
     75.14,
     89.95
    ],
-   "last_price": 89.95,
-   "last_date": "2026-11-27"
+   "last_price": 89.19,
+   "last_date": "2026-11-30"
   },
   "KYMR": {
    "name": "Kymera Therapeutics, Inc.",
@@ -1466,8 +1466,8 @@
     115.31,
     175.53
    ],
-   "last_price": 175.53,
-   "last_date": "2026-11-27"
+   "last_price": 169.86,
+   "last_date": "2026-11-30"
   },
   "LEGN": {
    "name": "Legend Biotech Corporation",
@@ -1488,8 +1488,8 @@
     15.25,
     18.11
    ],
-   "last_price": 18.11,
-   "last_date": "2026-11-27"
+   "last_price": 17.205,
+   "last_date": "2026-11-30"
   },
   "LFTO": {
    "name": "Liftoff Mobile, Inc.",
@@ -1510,8 +1510,8 @@
     22.86,
     26.14
    ],
-   "last_price": 26.14,
-   "last_date": "2026-11-27"
+   "last_price": 25.76,
+   "last_date": "2026-11-30"
   },
   "LGN": {
    "name": "Legence Corp.",
@@ -1532,8 +1532,8 @@
     32.31,
     34.81
    ],
-   "last_price": 34.81,
-   "last_date": "2026-11-27"
+   "last_price": 36.27,
+   "last_date": "2026-11-30"
   },
   "LITE": {
    "name": "Lumentum Holdings Inc.",
@@ -1554,8 +1554,8 @@
     460.54,
     514.63
    ],
-   "last_price": 514.63,
-   "last_date": "2026-11-27"
+   "last_price": 541.49,
+   "last_date": "2026-11-30"
   },
   "LKQ": {
    "name": "LKQ Corporation",
@@ -1576,8 +1576,8 @@
     18.51,
     19.86
    ],
-   "last_price": 19.86,
-   "last_date": "2026-11-27"
+   "last_price": 19.66,
+   "last_date": "2026-11-30"
   },
   "LQDA": {
    "name": "Liquidia Corporation",
@@ -1598,8 +1598,8 @@
     54.43,
     57.61
    ],
-   "last_price": 57.61,
-   "last_date": "2026-11-27"
+   "last_price": 57.89,
+   "last_date": "2026-11-30"
   },
   "MAAS": {
    "name": "Maase Inc.",
@@ -1620,8 +1620,8 @@
     9.18,
     11.13
    ],
-   "last_price": 11.13,
-   "last_date": "2026-11-27"
+   "last_price": 9.95,
+   "last_date": "2026-11-30"
   },
   "MANE": {
    "name": "Veradermics, Incorporated",
@@ -1642,8 +1642,8 @@
     119.52,
     130.38
    ],
-   "last_price": 130.38,
-   "last_date": "2026-11-27"
+   "last_price": 129.66,
+   "last_date": "2026-11-30"
   },
   "MOD": {
    "name": "Modexus Solutions, Inc.",
@@ -1664,8 +1664,8 @@
     124.67,
     140.85
    ],
-   "last_price": 140.85,
-   "last_date": "2026-11-27"
+   "last_price": 142.22,
+   "last_date": "2026-11-30"
   },
   "MSTR": {
    "name": "Strategy Inc",
@@ -1686,8 +1686,8 @@
     77.8,
     81.62
    ],
-   "last_price": 81.62,
-   "last_date": "2026-11-27"
+   "last_price": 81.255,
+   "last_date": "2026-11-30"
   },
   "NAMS": {
    "name": "NewAmsterdam Pharma Company N.V.",
@@ -1708,8 +1708,8 @@
     18.41,
     24.14
    ],
-   "last_price": 24.14,
-   "last_date": "2026-11-27"
+   "last_price": 24.98,
+   "last_date": "2026-11-30"
   },
   "NOW": {
    "name": "ServiceNow, Inc.",
@@ -1730,8 +1730,8 @@
     87.61,
     92.8
    ],
-   "last_price": 92.8,
-   "last_date": "2026-11-27"
+   "last_price": 91.56,
+   "last_date": "2026-11-30"
   },
   "NTNX": {
    "name": "Nutanix, Inc.",
@@ -1752,8 +1752,8 @@
     54.22,
     46.5
    ],
-   "last_price": 46.5,
-   "last_date": "2026-11-27"
+   "last_price": 48.2,
+   "last_date": "2026-11-30"
   },
   "NTSK": {
    "name": "Netskope, Inc.",
@@ -1774,8 +1774,8 @@
     23.93,
     28.5
    ],
-   "last_price": 28.5,
-   "last_date": "2026-11-27"
+   "last_price": 28.99,
+   "last_date": "2026-11-30"
   },
   "OPCH": {
    "name": "Option Care Health, Inc.",
@@ -1796,8 +1796,8 @@
     31.59,
     31.68
    ],
-   "last_price": 31.68,
-   "last_date": "2026-11-27"
+   "last_price": 31.635,
+   "last_date": "2026-11-30"
   },
   "OUST": {
    "name": "Ouster, Inc.",
@@ -1818,8 +1818,8 @@
     23.8,
     28.23
    ],
-   "last_price": 28.23,
-   "last_date": "2026-11-27"
+   "last_price": 29.82,
+   "last_date": "2026-11-30"
   },
   "PAGS": {
    "name": "PagSeguro Digital Ltd.",
@@ -1840,8 +1840,8 @@
     7.31,
     8.27
    ],
-   "last_price": 8.27,
-   "last_date": "2026-11-27"
+   "last_price": 8.655,
+   "last_date": "2026-11-30"
   },
   "PCVX": {
    "name": "Vaxcyte, Inc.",
@@ -1862,8 +1862,8 @@
     55.39,
     63.42
    ],
-   "last_price": 63.42,
-   "last_date": "2026-11-27"
+   "last_price": 64.025,
+   "last_date": "2026-11-30"
   },
   "PLBL": {
    "name": "Polibeli Group Ltd",
@@ -1884,8 +1884,8 @@
     9.74,
     8.23
    ],
-   "last_price": 8.23,
-   "last_date": "2026-11-27"
+   "last_price": 7.81,
+   "last_date": "2026-11-30"
   },
   "PTC": {
    "name": "PTC Inc.",
@@ -1906,8 +1906,8 @@
     195.1,
     196.85
    ],
-   "last_price": 196.85,
-   "last_date": "2026-11-27"
+   "last_price": 196.825,
+   "last_date": "2026-11-30"
   },
   "QBTS": {
    "name": "D-Wave Quantum Inc.",
@@ -1928,8 +1928,8 @@
     6.52,
     7.58
    ],
-   "last_price": 7.58,
-   "last_date": "2026-11-27"
+   "last_price": 8.07,
+   "last_date": "2026-11-30"
   },
   "RCO.PA": {
    "name": "Rémy Cointreau SA",
@@ -1950,8 +1950,8 @@
     50.45,
     55.8
    ],
-   "last_price": 55.8,
-   "last_date": "2026-11-27"
+   "last_price": 56.55,
+   "last_date": "2026-11-30"
   },
   "RDDT": {
    "name": "Reddit, Inc.",
@@ -1972,8 +1972,8 @@
     85.33,
     93.83
    ],
-   "last_price": 93.83,
-   "last_date": "2026-11-27"
+   "last_price": 94.545,
+   "last_date": "2026-11-30"
   },
   "RGC": {
    "name": "Regencell Bioscience Holdings Limited",
@@ -1994,8 +1994,8 @@
     4.18,
     4.98
    ],
-   "last_price": 4.98,
-   "last_date": "2026-11-27"
+   "last_price": 4.7001,
+   "last_date": "2026-11-30"
   },
   "RGTI": {
    "name": "Rigetti Computing, Inc.",
@@ -2016,8 +2016,8 @@
     7.16,
     8.53
    ],
-   "last_price": 8.53,
-   "last_date": "2026-11-27"
+   "last_price": 8.865,
+   "last_date": "2026-11-30"
   },
   "RHI": {
    "name": "Robert Half Inc.",
@@ -2038,8 +2038,8 @@
     37.44,
     37.83
    ],
-   "last_price": 37.83,
-   "last_date": "2026-11-27"
+   "last_price": 37.57,
+   "last_date": "2026-11-30"
   },
   "RHM.DE": {
    "name": "Rheinmetall AG",
@@ -2060,8 +2060,8 @@
     693.4,
     791.1
    ],
-   "last_price": 791.1,
-   "last_date": "2026-11-27"
+   "last_price": 772.5,
+   "last_date": "2026-11-30"
   },
   "ROCK-B.CO": {
    "name": "Rockwool A/S",
@@ -2082,8 +2082,8 @@
     203.2,
     174.1
    ],
-   "last_price": 174.1,
-   "last_date": "2026-11-27"
+   "last_price": 170.4,
+   "last_date": "2026-11-30"
   },
   "RUN": {
    "name": "Sunrun Inc.",
@@ -2104,8 +2104,8 @@
     6.6,
     6.97
    ],
-   "last_price": 6.97,
-   "last_date": "2026-11-27"
+   "last_price": 6.955,
+   "last_date": "2026-11-30"
   },
   "RXO": {
    "name": "RXO, Inc.",
@@ -2126,8 +2126,8 @@
     28.26,
     29.47
    ],
-   "last_price": 29.47,
-   "last_date": "2026-11-27"
+   "last_price": 29.25,
+   "last_date": "2026-11-30"
   },
   "SBS": {
    "name": "Companhia de Saneamento Básico do Estado de São Paulo - SABESP",
@@ -2148,8 +2148,8 @@
     4.49,
     5.41
    ],
-   "last_price": 5.41,
-   "last_date": "2026-11-27"
+   "last_price": 5.369,
+   "last_date": "2026-11-30"
   },
   "SE": {
    "name": "Sea Limited",
@@ -2170,8 +2170,8 @@
     62.63,
     69.11
    ],
-   "last_price": 69.11,
-   "last_date": "2026-11-27"
+   "last_price": 70.22,
+   "last_date": "2026-11-30"
   },
   "SGRY": {
    "name": "Surgery Partners, Inc.",
@@ -2192,8 +2192,8 @@
     26.78,
     26.75
    ],
-   "last_price": 26.75,
-   "last_date": "2026-11-27"
+   "last_price": 26.39,
+   "last_date": "2026-11-30"
   },
   "SLS": {
    "name": "SELLAS Life Sciences Group, Inc.",
@@ -2214,8 +2214,8 @@
     13.66,
     13.66
    ],
-   "last_price": 13.66,
-   "last_date": "2026-11-27"
+   "last_price": 14.24,
+   "last_date": "2026-11-30"
   },
   "SMTC": {
    "name": "Semtech Corporation",
@@ -2236,8 +2236,8 @@
     87.63,
     97.36
    ],
-   "last_price": 97.36,
-   "last_date": "2026-11-27"
+   "last_price": 103.895,
+   "last_date": "2026-11-30"
   },
   "SNEX": {
    "name": "StoneX Group Inc.",
@@ -2258,8 +2258,8 @@
     36.63,
     38.05
    ],
-   "last_price": 38.05,
-   "last_date": "2026-11-27"
+   "last_price": 37.2899,
+   "last_date": "2026-11-30"
   },
   "SPHR": {
    "name": "Sphere Entertainment Co.",
@@ -2280,8 +2280,8 @@
     119.27,
     132.28
    ],
-   "last_price": 132.28,
-   "last_date": "2026-11-27"
+   "last_price": 136.17,
+   "last_date": "2026-11-30"
   },
   "SPY": {
    "name": "SPY",
@@ -2302,8 +2302,8 @@
     689.81,
     728.32
    ],
-   "last_price": 728.32,
-   "last_date": "2026-11-27"
+   "last_price": 732.5,
+   "last_date": "2026-11-30"
   },
   "SRRK": {
    "name": "Scholar Rock Holding Corporation",
@@ -2324,8 +2324,8 @@
     48.13,
     53.63
    ],
-   "last_price": 53.63,
-   "last_date": "2026-11-27"
+   "last_price": 52.5064,
+   "last_date": "2026-11-30"
   },
   "STNE": {
    "name": "StoneCo Ltd.",
@@ -2346,8 +2346,8 @@
     7.15,
     8.1
    ],
-   "last_price": 8.1,
-   "last_date": "2026-11-27"
+   "last_price": 8.465,
+   "last_date": "2026-11-30"
   },
   "STOK": {
    "name": "Stoke Therapeutics, Inc.",
@@ -2368,8 +2368,8 @@
     26.81,
     36.87
    ],
-   "last_price": 36.87,
-   "last_date": "2026-11-27"
+   "last_price": 36.925,
+   "last_date": "2026-11-30"
   },
   "STVN": {
    "name": "Stevanato Group S.p.A.",
@@ -2390,8 +2390,8 @@
     15.65,
     14.92
    ],
-   "last_price": 14.92,
-   "last_date": "2026-11-27"
+   "last_price": 14.895,
+   "last_date": "2026-11-30"
   },
   "TMDX": {
    "name": "TransMedics Group, Inc.",
@@ -2412,8 +2412,8 @@
     85.25,
     96.18
    ],
-   "last_price": 96.18,
-   "last_date": "2026-11-27"
+   "last_price": 94.93,
+   "last_date": "2026-11-30"
   },
   "TOP": {
    "name": "TOP Financial Group Limited",
@@ -2434,8 +2434,8 @@
     15.71,
     17.3
    ],
-   "last_price": 17.3,
-   "last_date": "2026-11-27"
+   "last_price": 17.08,
+   "last_date": "2026-11-30"
   },
   "TSN": {
    "name": "Tyson Foods, Inc.",
@@ -2456,8 +2456,8 @@
     65.12,
     63.2
    ],
-   "last_price": 63.2,
-   "last_date": "2026-11-27"
+   "last_price": 63.08,
+   "last_date": "2026-11-30"
   },
   "TU": {
    "name": "TELUS Corporation",
@@ -2478,8 +2478,8 @@
     11.07,
     10.79
    ],
-   "last_price": 10.79,
-   "last_date": "2026-11-27"
+   "last_price": 10.62,
+   "last_date": "2026-11-30"
   },
   "U": {
    "name": "Unity Software Inc.",
@@ -2500,8 +2500,8 @@
     44.75,
     50.3
    ],
-   "last_price": 50.3,
-   "last_date": "2026-11-27"
+   "last_price": 50.8254,
+   "last_date": "2026-11-30"
   },
   "UCB.BR": {
    "name": "UCB SA",
@@ -2522,8 +2522,8 @@
     279.6,
     289.5
    ],
-   "last_price": 289.5,
-   "last_date": "2026-11-27"
+   "last_price": 296.7,
+   "last_date": "2026-11-30"
   },
   "VCEL": {
    "name": "Vericel Corporation",
@@ -2544,8 +2544,8 @@
     57.52,
     61.37
    ],
-   "last_price": 61.37,
-   "last_date": "2026-11-27"
+   "last_price": 61.16,
+   "last_date": "2026-11-30"
   },
   "VERA": {
    "name": "Vera Therapeutics, Inc.",
@@ -2566,8 +2566,8 @@
     25.45,
     34.26
    ],
-   "last_price": 34.26,
-   "last_date": "2026-11-27"
+   "last_price": 33.72,
+   "last_date": "2026-11-30"
   },
   "VIAV": {
    "name": "Viavi Solutions Inc.",
@@ -2588,8 +2588,8 @@
     26.71,
     28.15
    ],
-   "last_price": 28.15,
-   "last_date": "2026-11-27"
+   "last_price": 30.015,
+   "last_date": "2026-11-30"
   },
   "VICR": {
    "name": "Vicor Corporation",
@@ -2610,8 +2610,8 @@
     125.09,
     131.17
    ],
-   "last_price": 131.17,
-   "last_date": "2026-11-27"
+   "last_price": 137.81,
+   "last_date": "2026-11-30"
   },
   "VWCE.DE": {
    "name": "VWCE.DE",
@@ -2632,8 +2632,8 @@
     159.34,
     165.46
    ],
-   "last_price": 165.46,
-   "last_date": "2026-11-27"
+   "last_price": 167.74,
+   "last_date": "2026-11-30"
   },
   "XERS": {
    "name": "Xeris Biopharma Holdings, Inc.",
@@ -2654,8 +2654,8 @@
     16.97,
     17.93
    ],
-   "last_price": 17.93,
-   "last_date": "2026-11-27"
+   "last_price": 17.72,
+   "last_date": "2026-11-30"
   },
   "XP": {
    "name": "XP Inc.",
@@ -2676,8 +2676,8 @@
     13.13,
     16.99
    ],
-   "last_price": 16.99,
-   "last_date": "2026-11-27"
+   "last_price": 17.525,
+   "last_date": "2026-11-30"
   },
   "^STOXX": {
    "name": "^STOXX",
@@ -2698,8 +2698,10 @@
     625.65,
     643.85
    ],
-   "last_price": 643.85,
-   "last_date": "2026-11-27"
+   "last_price": 644.65,
+   "last_date": "2026-11-30"
   }
- }
+ },
+ "daily": {},
+ "missing": []
 }

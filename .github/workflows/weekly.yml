@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: weekly-update
+  group: data-update
   cancel-in-progress: false
 
 jobs:
@@ -53,5 +53,6 @@ jobs:
             echo "Žádné změny."
           else
             git commit -m "Data: týden $(date -u +%Y-%m-%d)"
+            git pull --rebase
             git push
           fi

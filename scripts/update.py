@@ -5,116 +5,26 @@ Použití:
   python scripts/update.py               # zpracuje poslední uzavřený týden
   python scripts/update.py --backfill 8  # doplní posledních 8 týdnů
   python scripts/update.py --no-ai       # bez volání Claude API
+  python scripts/update.py --prices-only # jen ceny portfolia, kurzy a výnosy (bez výběru a bez AI)
 """
 from __future__ import annotations
 
 import argparse
-import hashlib
 import io
-import json
-import logging
-import os
 import sys
-import time
 from datetime import date, datetime, timedelta, timezone
-from pathlib import Path
 
 import pandas as pd
-import requests
 import yfinance as yf
 
-ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
-CACHE = ROOT / ".cache"
-CACHE.mkdir(exist_ok=True)
-DATA.mkdir(exist_ok=True)
-
-logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", datefmt="%H:%M:%S")
-log = logging.getLogger("update")
-logging.getLogger("yfinance").setLevel(logging.CRITICAL)
-logging.getLogger("httpx").setLevel(logging.WARNING)
-try:
-    yf.set_tz_cache_location(str(CACHE / "yf_tz"))
-except Exception:
-    pass
-
-SUFFIX_CCY = {
-    "": "USD", ".L": "GBp", ".DE": "EUR", ".PA": "EUR", ".AS": "EUR", ".MI": "EUR",
-    ".MC": "EUR", ".BR": "EUR", ".LS": "EUR", ".IR": "EUR", ".VI": "EUR", ".HE": "EUR",
-    ".SW": "CHF", ".ST": "SEK", ".CO": "DKK", ".OL": "NOK", ".WA": "PLN", ".PR": "CZK",
-}
-FX_CCYS = ["USD", "GBP", "CHF", "SEK", "DKK", "NOK", "PLN", "CZK"]
-
-
-# ---------------------------------------------------------------- utilities
-def load_json(path: Path, default):
-    try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        return default
-
-
-def save_json(path: Path, obj):
-    tmp = path.with_suffix(".tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1, default=str)
-    tmp.replace(path)
-
-
-def suffix(ticker: str) -> str:
-    if "." in ticker and not ticker.startswith("^"):
-        return "." + ticker.rsplit(".", 1)[1]
-    return ""
-
-
-def ccy_of(ticker: str) -> str:
-    """Měna kotace podle přípony. GBp (pence) převádíme na GBP."""
-    c = SUFFIX_CCY.get(suffix(ticker), "USD")
-    return "GBP" if c == "GBp" else c
-
-
-def market_of(ticker: str) -> str:
-    return "USA" if suffix(ticker) == "" else "Evropa"
-
-
-def last_completed_friday(now: datetime | None = None) -> date:
-    now = now or datetime.now(timezone.utc)
-    d = now.date()
-    offset = (d.weekday() - 4) % 7
-    f = d - timedelta(days=offset)
-    if offset == 0 and now.hour < 21:
-        f -= timedelta(days=7)
-    return f
-
-
-def r2(x, n=4):
-    return None if x is None or pd.isna(x) else round(float(x), n)
-
-
-def price_on(series: pd.Series | None, d: date, max_age_days: int = 6):
-    """Poslední zavírací cena v den d nebo před ním (max. max_age_days staré)."""
-    if series is None:
-        return None
-    s = series.loc[: pd.Timestamp(d)].dropna()
-    if s.empty or (pd.Timestamp(d) - s.index[-1]).days > max_age_days:
-        return None
-    return float(s.iloc[-1])
+from common import (AI, DATA, CACHE, S_STR, S_URLS, ccy_of, download_prices, fetch_news, fill_sector, fx_history, get_meta, nasdaq_sectors,
+                    get_profile, http_get, keep_urls, last_completed_friday, load_config, load_json,
+                    load_portfolio, log, market_cap_usd, market_of, news_lines, now_iso, price_on, r2,
+                    save_json, save_portfolio, str_schema, suffix, to_usd)
+import features
 
 
 # ---------------------------------------------------------------- universe
-def http_get(url: str, **kw) -> requests.Response:
-    for attempt in range(3):
-        try:
-            r = requests.get(url, timeout=60, headers={"User-Agent": "Mozilla/5.0 propadlici"}, **kw)
-            r.raise_for_status()
-            return r
-        except requests.RequestException as e:
-            log.warning("GET %s selhal (%s), zkouším znovu", url, e)
-            time.sleep(3 * (attempt + 1))
-    raise RuntimeError(f"Nelze stáhnout {url}")
-
-
 BAD_NAME = ("warrant", "preferred", " unit", "units", " right", "rights", " notes", "debenture",
             " etf", " etn", " fund", "depositary share", "%", "subordinated", "trust preferred",
             "acquisition corp", "beneficial interest")
@@ -167,132 +77,9 @@ def write_ticker_list(universe: dict, meta: dict):
     rows = []
     for t, u in sorted(universe.items()):
         name = meta.get(t, {}).get("name") or u.get("name") or t
-        rows.append([t, name, ccy_of(t)])
-    save_json(DATA / "tickers.json", {"updated": str(date.today()), "fields": ["ticker", "name", "currency"], "rows": rows})
-
-
-# ---------------------------------------------------------------- prices
-def _extract(df: pd.DataFrame, field: str, tickers: list[str]) -> pd.DataFrame:
-    if df is None or df.empty:
-        return pd.DataFrame()
-    if isinstance(df.columns, pd.MultiIndex):
-        lv0 = df.columns.get_level_values(0)
-        if field in lv0:
-            out = df[field]
-        else:  # group_by="ticker"
-            out = df.xs(field, axis=1, level=1)
-    else:
-        out = df[[field]].rename(columns={field: tickers[0]})
-    return out
-
-
-def download_prices(tickers: list[str], start: date, end: date, cfg: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Hromadné stažení denních cen po dávkách, s kešováním mezivýsledků."""
-    tickers = sorted(set(tickers))
-    key = hashlib.md5(("|".join(tickers) + f"{start}{end}").encode()).hexdigest()[:10]
-    folder = CACHE / "prices" / f"{start}_{end}_{key}"
-    folder.mkdir(parents=True, exist_ok=True)
-    size = int(cfg.get("davka_tickeru", 200))
-    closes, vols = [], []
-    batches = [tickers[i:i + size] for i in range(0, len(tickers), size)]
-    for i, batch in enumerate(batches):
-        f = folder / f"{i}.pkl"
-        if f.exists():
-            c, v = pd.read_pickle(f)
-        else:
-            c = v = pd.DataFrame()
-            for attempt in range(3):
-                try:
-                    df = yf.download(batch, start=str(start), end=str(end + timedelta(days=1)),
-                                     interval="1d", auto_adjust=False, progress=False,
-                                     threads=True, group_by="column")
-                    c = _extract(df, "Close", batch)
-                    v = _extract(df, "Volume", batch)
-                    missing = [t for t in batch if t not in c.columns or c[t].dropna().empty]
-                    if len(missing) > len(batch) * 0.5 and attempt < 2:
-                        raise RuntimeError(f"{len(missing)} chybí")
-                    break
-                except Exception as e:  # síť, rate-limit…
-                    log.warning("Dávka %d/%d: %s – opakuji", i + 1, len(batches), e)
-                    time.sleep(10 * (attempt + 1))
-            pd.to_pickle((c, v), f)
-            time.sleep(float(cfg.get("pauza_mezi_davkami_s", 2)))
-        log.info("Ceny: dávka %d/%d (%d tickerů)", i + 1, len(batches), len(batch))
-        closes.append(c)
-        vols.append(v)
-    close = pd.concat([c for c in closes if not c.empty], axis=1) if any(not c.empty for c in closes) else pd.DataFrame()
-    vol = pd.concat([v for v in vols if not v.empty], axis=1) if any(not v.empty for v in vols) else pd.DataFrame()
-    close = close.loc[:, ~close.columns.duplicated()]
-    vol = vol.loc[:, ~vol.columns.duplicated()]
-    close.index = pd.to_datetime(close.index).tz_localize(None).normalize()
-    if not vol.empty:
-        vol.index = pd.to_datetime(vol.index).tz_localize(None).normalize()
-    # Londýn kotuje v pencích -> libry
-    gbp = [c for c in close.columns if suffix(c) == ".L"]
-    close[gbp] = close[gbp] / 100.0
-    return close.sort_index(), vol.sort_index()
-
-
-# ---------------------------------------------------------------- FX
-def fx_history(start: date, end: date, cfg: dict) -> pd.DataFrame:
-    """Kolik jednotek měny za 1 EUR (denně)."""
-    pairs = {f"EUR{c}=X": c for c in FX_CCYS}
-    close, _ = download_prices(list(pairs), start, end, cfg)
-    close = close.rename(columns=pairs).ffill()
-    close["EUR"] = 1.0
-    return close
-
-
-def to_usd(amount_local: float, ccy: str, fx_now: dict) -> float:
-    return amount_local / fx_now.get(ccy, 1.0) * fx_now["USD"]
-
-
-# ---------------------------------------------------------------- metadata
-def _age(iso: str | None) -> int:
-    return (date.today() - date.fromisoformat(iso)).days if iso else 10**6
-
-
-def get_meta(ticker: str, meta: dict) -> dict:
-    """Počet akcií přes fast_info (rychlé, nepotřebuje autorizaci Yahoo). Kešuje se 45 dní."""
-    m = meta.setdefault(ticker, {})
-    if m.get("shares") and _age(m.get("fetched")) < 45:
-        return m
-    if _age(m.get("shares_tried")) < 1:  # dnes už neúspěšně zkoušeno
-        return m
-    m["shares_tried"] = str(date.today())
-    try:
-        fi = yf.Ticker(ticker).fast_info
-        shares = fi["shares"]
-        if shares:
-            m.update({"shares": int(shares), "currency": fi["currency"], "fetched": str(date.today())})
-    except Exception:
-        pass
-    return m
-
-
-def get_profile(ticker: str, meta: dict) -> dict:
-    """Název a sektor přes Ticker.info – jen pro finální výběr (Yahoo toto omezuje)."""
-    m = meta.setdefault(ticker, {})
-    if m.get("sector") or _age(m.get("profile_tried")) < 7:
-        return m
-    m["profile_tried"] = str(date.today())
-    try:
-        info = yf.Ticker(ticker).info or {}
-        if info.get("longName") or info.get("shortName"):
-            m["name"] = info.get("longName") or info.get("shortName")
-        for k_out, k_in in (("sector", "sector"), ("industry", "industry"), ("exchange", "fullExchangeName")):
-            if info.get(k_in):
-                m[k_out] = info[k_in]
-    except Exception:
-        pass
-    return m
-
-
-def market_cap_usd(ticker: str, m: dict, price_local: float, fx_now: dict):
-    ccy = ccy_of(ticker)
-    if m.get("shares") and price_local:
-        return to_usd(m["shares"] * price_local, ccy, fx_now)
-    return None
+        rows.append([t, name, ccy_of(t), u.get("exchange") or ""])
+    save_json(DATA / "tickers.json", {"updated": str(date.today()),
+                                      "fields": ["ticker", "name", "currency", "exchange"], "rows": rows})
 
 
 # ---------------------------------------------------------------- selection
@@ -334,6 +121,8 @@ def select_week(F: date, close: pd.DataFrame, vol: pd.DataFrame, universe: dict,
             if mc is None or mc < cfg["min_trzni_kapitalizace_usd"]:
                 continue
             m = get_profile(t, meta)
+            if suffix(t) == "":
+                fill_sector(t, meta, nasdaq_sectors())
             u = universe.get(t, {})
             nm = (m.get("name") or u.get("name") or t).lower()
             if any((r["name"] or "").lower() == nm for r in res):
@@ -362,59 +151,7 @@ def select_week(F: date, close: pd.DataFrame, vol: pd.DataFrame, universe: dict,
     return losers, gainers
 
 
-# ---------------------------------------------------------------- news
-def _ts(v):
-    if v is None:
-        return None
-    try:
-        if isinstance(v, (int, float)):
-            return datetime.fromtimestamp(v, tz=timezone.utc)
-        return datetime.fromisoformat(str(v).replace("Z", "+00:00"))
-    except Exception:
-        return None
-
-
-def fetch_news(ticker: str, start: date, end: date) -> list[dict]:
-    items = []
-    try:
-        raw = yf.Ticker(ticker).news or []
-    except Exception:
-        raw = []
-    for it in raw:
-        c = it.get("content", it) if isinstance(it, dict) else {}
-        title = c.get("title")
-        url = ((c.get("canonicalUrl") or {}).get("url") or (c.get("clickThroughUrl") or {}).get("url")
-               or c.get("link") or it.get("link"))
-        when = _ts(c.get("pubDate") or c.get("displayTime") or it.get("providerPublishTime"))
-        prov = (c.get("provider") or {}).get("displayName") or c.get("publisher")
-        if title and url:
-            items.append({"title": title, "url": url, "date": when, "source": prov,
-                          "summary": (c.get("summary") or "")[:400]})
-    key = os.environ.get("FINNHUB_API_KEY")
-    if key and suffix(ticker) == "":
-        try:
-            r = requests.get("https://finnhub.io/api/v1/company-news", timeout=30, params={
-                "symbol": ticker, "from": str(start), "to": str(end), "token": key})
-            for n in (r.json() or [])[:20]:
-                items.append({"title": n.get("headline"), "url": n.get("url"), "date": _ts(n.get("datetime")),
-                              "source": n.get("source"), "summary": (n.get("summary") or "")[:400]})
-        except Exception as e:
-            log.warning("Finnhub %s: %s", ticker, e)
-    lo = datetime.combine(start, datetime.min.time(), tzinfo=timezone.utc)
-    hi = datetime.combine(end + timedelta(days=2), datetime.min.time(), tzinfo=timezone.utc)
-    seen, out = set(), []
-    for n in items:
-        if not n["title"] or n["title"] in seen:
-            continue
-        if n["date"] and not (lo <= n["date"] <= hi):
-            continue
-        seen.add(n["title"])
-        n["date"] = n["date"].date().isoformat() if n["date"] else None
-        out.append(n)
-    return out[:15]
-
-
-# ---------------------------------------------------------------- AI
+# ---------------------------------------------------------------- AI: důvod pohybu
 SYSTEM_LOSER = """Jsi pečlivý finanční analytik. Dostaneš akcii, která za poslední týden výrazně klesla, \
 a seznam titulků zpráv, které k ní skript stáhl. Úkolem je česky a stručně vysvětlit, PROČ klesla, \
 a zařadit propad do kategorie:
@@ -426,10 +163,9 @@ očekávání a akcie přesto spadla (např. vybírání zisků, příliš vysok
 ztráta velkého zákazníka, nedostatek peněz, vydání nových akcií (ředění) apod.
 
 Pravidla:
-- Vycházej VÝHRADNĚ z dodaných titulků a souhrnů. Nic si nevymýšlej a nedoplňuj z vlastní paměti.
 - Pokud ze zpráv důvod nevyplývá (nebo zprávy chybí), dej "zluta" a napiš to výslovně \
 (např. "Ze stažených zpráv důvod propadu nevyplývá.").
-- "duvod" má 1–2 věty česky.
+- "duvod" má 1–2 věty česky, první věta sama o sobě shrnuje hlavní příčinu.
 - "zdroje" obsahuje jen URL článků ze seznamu, ze kterých jsi skutečně vycházel (může být prázdné)."""
 
 SYSTEM_GAINER = """Jsi pečlivý finanční analytik. Dostaneš akcii, která za poslední týden výrazně vzrostla, \
@@ -444,106 +180,46 @@ a určit typ růstu:
 - "nejasne": ze zpráv důvod nevyplývá
 
 Pravidla:
-- Vycházej VÝHRADNĚ z dodaných titulků a souhrnů. Nic si nevymýšlej a nedoplňuj z vlastní paměti.
 - Pokud ze zpráv důvod nevyplývá (nebo zprávy chybí), dej "nejasne" a napiš to výslovně.
-- "duvod" má 1–2 věty česky.
+- "duvod" má 1–2 věty česky, první věta sama o sobě shrnuje hlavní příčinu.
 - "zdroje" obsahuje jen URL článků ze seznamu, ze kterých jsi skutečně vycházel (může být prázdné)."""
 
 KATEGORIE = ["zelena", "zluta", "cervena"]
 TYPY = ["vysledky", "zpravy_firmy", "odvetvi_trh", "prevzeti", "spekulace", "nejasne"]
 
 
-def schema_for(kind: str) -> dict:
+def analyze_move(ai: AI, stock: dict, kind: str, news: list[dict]) -> dict | None:
     field, enum = ("kategorie", KATEGORIE) if kind == "loser" else ("typ", TYPY)
-    return {
-        "type": "object",
-        "properties": {
-            "duvod": {"type": "string"},
-            "zdroje": {"type": "array", "items": {"type": "string"}},
-            field: {"type": "string", "enum": enum},
-        },
-        "required": ["duvod", "zdroje", field],
-        "additionalProperties": False,
-    }
+    smer = "klesla" if kind == "loser" else "vzrostla"
+    lines = [f"Akcie: {stock['name']} ({stock['ticker']}), burza {stock.get('exchange')}, sektor {stock.get('sector')}.",
+             f"Za týden {smer} o {abs(stock['change_pct']):.1f} %.", "", "Zprávy:", *news_lines(news)]
+    urls = {n["url"] for n in news}
+    schema = str_schema(duvod=S_STR, zdroje=S_URLS, **{field: {"type": "string", "enum": enum}})
+
+    def check(d):
+        if not isinstance(d.get("duvod"), str) or not d["duvod"].strip():
+            raise ValueError("chybí duvod")
+        if d.get(field) not in enum:
+            raise ValueError(f"neplatné {field}")
+        d["zdroje"] = keep_urls(d.get("zdroje"), urls)
+
+    return ai.json("klasifikace", SYSTEM_LOSER if kind == "loser" else SYSTEM_GAINER, "\n".join(lines), schema,
+                   check, label=stock["ticker"])
 
 
-class AI:
-    def __init__(self, cfg: dict, enabled: bool):
-        self.model = cfg.get("model", "claude-haiku-5-5")
-        self.client = None
-        if enabled and os.environ.get("ANTHROPIC_API_KEY"):
-            import anthropic
-            self.anthropic = anthropic
-            self.client = anthropic.Anthropic()
-        elif enabled:
-            log.warning("ANTHROPIC_API_KEY není nastaven – AI analýza se přeskočí")
-
-    def _call(self, system: str, user: str, schema: dict | None, max_tokens: int = 4000):
-        kw = {"model": self.model, "max_tokens": max_tokens, "system": system,
-              "messages": [{"role": "user", "content": user}],
-              "output_config": {"effort": "low"}}
-        if schema:
-            kw["output_config"]["format"] = {"type": "json_schema", "schema": schema}
-        r = self.client.messages.create(**kw)
-        if r.stop_reason == "refusal":
-            raise ValueError("model odmítl odpovědět")
-        if r.stop_reason == "max_tokens":
-            raise ValueError("odpověď useknuta")
-        return next(b.text for b in r.content if b.type == "text")
-
-    def analyze(self, stock: dict, kind: str, news: list[dict]) -> dict | None:
-        field, enum = ("kategorie", KATEGORIE) if kind == "loser" else ("typ", TYPY)
-        smer = "klesla" if kind == "loser" else "vzrostla"
-        lines = [f"Akcie: {stock['name']} ({stock['ticker']}), burza {stock.get('exchange')}, "
-                 f"sektor {stock.get('sector')}.",
-                 f"Za týden {smer} o {abs(stock['change_pct']):.1f} %.", "", "Zprávy:"]
-        if not news:
-            lines.append("(žádné zprávy nebyly nalezeny)")
-        for i, n in enumerate(news, 1):
-            lines.append(f"{i}. [{n.get('date') or '?'}] {n['title']} ({n.get('source') or ''}) – {n['url']}")
-            if n.get("summary"):
-                lines.append(f"   Souhrn: {n['summary']}")
-        user = "\n".join(lines)
-        urls = {n["url"] for n in news}
-        system = SYSTEM_LOSER if kind == "loser" else SYSTEM_GAINER
-        for attempt in range(2):
-            try:
-                data = json.loads(self._call(system, user, schema_for(kind)))
-                if not isinstance(data.get("duvod"), str) or not data["duvod"].strip():
-                    raise ValueError("chybí duvod")
-                if data.get(field) not in enum:
-                    raise ValueError(f"neplatné {field}")
-                if not isinstance(data.get("zdroje"), list):
-                    raise ValueError("zdroje nejsou seznam")
-                data["zdroje"] = [u for u in data["zdroje"] if u in urls]  # žádné vymyšlené odkazy
-                return data
-            except (json.JSONDecodeError, ValueError, StopIteration, KeyError, TypeError) as e:
-                log.warning("AI %s pokus %d: %s", stock["ticker"], attempt + 1, e)
-            except self.anthropic.APIError as e:
-                log.warning("AI %s pokus %d: API chyba %s", stock["ticker"], attempt + 1, e)
-                time.sleep(5)
-        return None
-
-    def week_summary(self, market: dict, week: dict) -> str | None:
-        lines = ["Týdenní změny indexů:"]
-        lines += [f"- {i['name']}: {i['change_pct']:+.2f} %" for i in market.get("indices", []) if i.get("change_pct") is not None]
-        lines.append("Sektory USA:")
-        lines += [f"- {s['name']}: {s['change_pct']:+.2f} %" for s in market.get("sectors", []) if s.get("change_pct") is not None]
-        for label, key in (("Největší propady", "losers"), ("Největší růsty", "gainers")):
-            lines.append(f"{label}:")
-            for s in week.get(key, []):
-                lines.append(f"- {s['name']} ({s['ticker']}) {s['change_pct']:+.1f} %: {s.get('duvod') or 'důvod nezjištěn'}")
-        system = ("Jsi finanční novinář. Napiš česky 3–4 věty, co tento týden hýbalo trhy. "
-                  "Vycházej VÝHRADNĚ z dodaných dat a důvodů, nic si nevymýšlej. Bez nadpisu, bez odrážek, "
-                  "bez investičních doporučení.")
-        for attempt in range(2):
-            try:
-                txt = self._call(system, "\n".join(lines), None, max_tokens=3000).strip()
-                if txt:
-                    return txt
-            except Exception as e:
-                log.warning("AI shrnutí pokus %d: %s", attempt + 1, e)
-        return None
+def week_summary(ai: AI, market: dict, week: dict) -> str | None:
+    lines = ["Týdenní změny indexů:"]
+    lines += [f"- {i['name']}: {i['change_pct']:+.2f} %" for i in market.get("indices", []) if i.get("change_pct") is not None]
+    lines.append("Sektory USA:")
+    lines += [f"- {s['name']}: {s['change_pct']:+.2f} %" for s in market.get("sectors", []) if s.get("change_pct") is not None]
+    for label, key in (("Největší propady", "losers"), ("Největší růsty", "gainers")):
+        lines.append(f"{label}:")
+        for s in week.get(key, []):
+            lines.append(f"- {s['name']} ({s['ticker']}) {s['change_pct']:+.1f} %: {s.get('duvod') or 'důvod nezjištěn'}")
+    system = "Jsi finanční novinář. Napiš 3–4 věty, co tento týden hýbalo trhy. Bez nadpisu, bez odrážek."
+    d = ai.json("klasifikace", system, "\n".join(lines), str_schema(text=S_STR), features.need_text("text"),
+                label="shrnutí týdne")
+    return d["text"].strip() if d else None
 
 
 # ---------------------------------------------------------------- history & verdicts
@@ -551,7 +227,6 @@ HORIZONS = {"1w": 1, "2w": 2, "4w": 4, "8w": 8, "12w": 12}
 
 
 def update_stock_history(s: dict, F: date, last: date, series: pd.Series | None, bench: pd.Series | None):
-    s["bench"] = s.get("bench") or None
     if series is None:
         return
     hist = {h["date"]: h["price"] for h in s.get("history", [])}
@@ -585,46 +260,80 @@ def weekly_change(series: pd.Series | None, F: date):
     return round((a / b - 1) * 100, 2) if a and b else None
 
 
+# ---------------------------------------------------------------- portfolio
+def fill_purchase_prices(portfolio: list[dict], col, fx) -> bool:
+    """Nákupy bez ceny: doplní zavírací cenu v den nákupu (a počet kusů, pokud byla zadána částka v EUR)."""
+    changed = False
+    for p in portfolio:
+        if p.get("price"):
+            continue
+        ser = col(p["ticker"])
+        price = price_on(ser, date.fromisoformat(p["date"]), 6) if ser is not None else None
+        if not price:
+            continue
+        p["price"] = round(price, 4)
+        p["price_auto"] = True
+        if not p.get("qty") and p.get("amount_eur"):
+            ccy = p.get("currency") or ccy_of(p["ticker"])
+            rate = price_on(fx[ccy], date.fromisoformat(p["date"]), 10) if ccy in fx.columns else None
+            if rate:
+                p["qty"] = round(p["amount_eur"] * rate / price, 6)
+        p["upd"] = now_iso()
+        changed = True
+        log.info("Portfolio: %s %s doplněna cena %.4f", p["ticker"], p["date"], price)
+    return changed
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill", type=int, default=0, help="doplnit posledních N týdnů")
     ap.add_argument("--no-ai", action="store_true")
     ap.add_argument("--force", action="store_true", help="přepočítat výběr i u existujících týdnů")
+    ap.add_argument("--prices-only", action="store_true", help="jen ceny, kurzy a výnosy – bez výběru a bez AI")
     args = ap.parse_args()
 
-    cfg = load_json(ROOT / "config.json", {})
+    cfg = load_config()
     weeks_doc = load_json(DATA / "weeks.json", {"weeks": []})
     weeks = {w["date"]: w for w in weeks_doc.get("weeks", [])}
     meta = load_json(DATA / "meta_cache.json", {})
-    watch = load_json(DATA / "watchlist.json", {"tickers": []})
-    ai = AI(cfg, not args.no_ai)
+    portfolio = load_portfolio()
+    watch = load_json(DATA / "watchlist.json", {"tickers": []})  # starší formát, stále podporovaný
+    ai = AI(cfg, not args.no_ai and not args.prices_only)
 
     last = last_completed_friday()
     n = max(args.backfill, 1)
     targets = [last - timedelta(days=7 * i) for i in range(n)]
-    todo = sorted(F for F in targets if args.force or str(F) not in weeks)
+    todo = [] if args.prices_only else sorted(F for F in targets if args.force or str(F) not in weeks)
     log.info("Poslední uzavřený pátek: %s, ke zpracování: %s", last, [str(t) for t in todo])
+
+    port_tickers = {p["ticker"] for p in portfolio} | set(watch.get("tickers", []))
+    port_dates = [date.fromisoformat(p["date"]) for p in portfolio if p.get("date")]
+    if watch.get("since"):
+        port_dates.append(date.fromisoformat(watch["since"]))
+    port_since = min(port_dates) if port_dates else None
 
     # FX – potřeba pro filtry i frontend
     earliest_needed = min([last - timedelta(days=7 * 14)] + [date.fromisoformat(d) for d in weeks]
-                          + ([date.fromisoformat(watch["since"])] if watch.get("since") else []) + todo)
+                          + ([port_since] if port_since else []) + todo)
     fx = fx_history(earliest_needed - timedelta(days=10), date.today(), cfg)
     fx_now = {c: float(fx[c].dropna().iloc[-1]) for c in fx.columns}
 
     # 1–2) výběr propadů a růstů
-    universe = {**us_universe(), **eu_universe()}
-    write_ticker_list(universe, meta)
-    if todo:
-        start = min(todo) - timedelta(days=7 + 40)
-        close, vol = download_prices(list(universe), start, last, cfg)
-        log.info("Staženo cen: %d tickerů", close.shape[1])
-        for F in todo:
-            losers, gainers = select_week(F, close, vol, universe, meta, fx_now, cfg)
-            if not losers and not gainers:
-                continue
-            weeks[str(F)] = {"date": str(F), "losers": losers, "gainers": gainers}
-            save_json(DATA / "meta_cache.json", meta)
+    full_close = None
+    if not args.prices_only:
+        universe = {**us_universe(), **eu_universe()}
+        write_ticker_list(universe, meta)
+        if todo:
+            start = min(todo) - timedelta(days=7 + 40)
+            full_close, vol = download_prices(list(universe), start, last, cfg)
+            log.info("Staženo cen: %d tickerů", full_close.shape[1])
+            for F in todo:
+                losers, gainers = select_week(F, full_close, vol, universe, meta, fx_now, cfg)
+                if not losers and not gainers:
+                    continue
+                weeks[str(F)] = {"date": str(F), "losers": losers, "gainers": gainers}
+                save_json(DATA / "meta_cache.json", meta)
 
     # 3–4) zprávy + AI pro poslední týdny
     ai_from = last - timedelta(days=7 * (int(cfg.get("ai_tydny_zpet", 2)) - 1))
@@ -635,10 +344,10 @@ def main():
                 continue
             for kind, key, field in (("loser", "losers", "kategorie"), ("gainer", "gainers", "typ")):
                 for s in w[key]:
-                    if s.get("ai") == "ok" or s.get("ai") == "selhalo":
+                    if s.get("ai") in ("ok", "selhalo"):
                         continue
                     news = fetch_news(s["ticker"], F - timedelta(days=7), F)
-                    res = ai.analyze(s, kind, news)
+                    res = analyze_move(ai, s, kind, news)
                     if res:
                         s.update({"duvod": res["duvod"], "zdroje": res["zdroje"], field: res[field], "ai": "ok"})
                     else:
@@ -646,13 +355,13 @@ def main():
                                   field: "zluta" if kind == "loser" else "nejasne", "ai": "selhalo"})
                     log.info("AI %s %s: %s", s["ticker"], s.get(field), (s["duvod"] or "")[:80])
 
-    # 5–6) historie a verdikty – stáhnout ceny sledovaných tickerů
+    # 5–6) historie a verdikty – stáhnout ceny sledovaných tickerů (výběry + portfolio)
     picks = [(date.fromisoformat(w["date"]), s) for w in weeks.values() for s in w["losers"] + w["gainers"]]
-    tracked = {s["ticker"] for _, s in picks} | set(watch.get("tickers", []))
+    tracked = {s["ticker"] for _, s in picks} | port_tickers
     benches = {cfg.get("benchmark_usa", "SPY"), cfg.get("benchmark_evropa", "^STOXX")}
-    extra = set(cfg.get("indexy", {})) | set(cfg.get("sektory_usa", {})) | set(cfg.get("svetovy_etf", [])) | benches
-    first = min([F for F, _ in picks] + [last - timedelta(days=7 * 13)]
-                + ([date.fromisoformat(watch["since"])] if watch.get("since") else []))
+    heat = set(cfg.get("heatmapa", []))
+    extra = set(cfg.get("indexy", {})) | set(cfg.get("sektory_usa", {})) | set(cfg.get("svetovy_etf", [])) | benches | heat
+    first = min([F for F, _ in picks] + [last - timedelta(days=7 * 13)] + ([port_since] if port_since else []))
     tclose, _ = download_prices(sorted(tracked | extra), first - timedelta(days=14), date.today(), cfg)
 
     def col(t):
@@ -663,11 +372,15 @@ def main():
         s["bench"] = b
         update_stock_history(s, F, last, col(s["ticker"]), col(b))
 
-    weeks_doc = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                 "last_friday": str(last),
+    # portfolio: doplnit chybějící nákupní ceny z historie
+    if fill_purchase_prices(portfolio, col, fx):
+        save_portfolio(portfolio)
+
+    updated = now_iso()
+    weeks_doc = {"updated": updated, "last_friday": str(last),
                  "weeks": sorted(weeks.values(), key=lambda w: w["date"], reverse=True)}
 
-    # týdenní ceny pro frontend (portfolio, simulace)
+    # týdenní ceny pro frontend (portfolio, simulace) + denní ceny pozic od data nákupu
     fridays = []
     d = first
     while d.weekday() != 4:
@@ -675,11 +388,14 @@ def main():
     while d <= last:
         fridays.append(d)
         d += timedelta(days=7)
-    names = {s["ticker"]: s["name"] for _, s in picks}
-    prices = {"updated": weeks_doc["updated"], "dates": [str(f) for f in fridays], "tickers": {}}
+    names = {r[0]: r[1] for r in load_json(DATA / "tickers.json", {}).get("rows", [])}
+    names.update({s["ticker"]: s["name"] for _, s in picks})
+    prices = {"updated": updated, "dates": [str(f) for f in fridays], "tickers": {}, "daily": {}, "missing": []}
     for t in sorted(tracked | set(cfg.get("svetovy_etf", [])) | benches):
         ser = col(t)
         if ser is None:
+            if t in port_tickers:
+                prices["missing"].append(t)
             continue
         last_valid = ser.dropna()
         prices["tickers"][t] = {
@@ -689,11 +405,18 @@ def main():
             "last_price": r2(last_valid.iloc[-1]),
             "last_date": str(last_valid.index[-1].date()),
         }
+    for t in sorted(port_tickers):
+        ser = col(t)
+        if ser is None:
+            continue
+        starts = [date.fromisoformat(p["date"]) for p in portfolio if p["ticker"] == t and p.get("date")]
+        since = (min(starts) if starts else port_since or last) - timedelta(days=10)
+        s = ser.loc[pd.Timestamp(since):].dropna()
+        prices["daily"][t] = {"dates": [str(x.date()) for x in s.index], "closes": [r2(v) for v in s.values]}
     save_json(DATA / "prices.json", prices)
 
     # 10) kurzy
-    fxw = {"updated": weeks_doc["updated"], "base": "EUR",
-           "note": "Kolik jednotek měny dostanu za 1 EUR",
+    fxw = {"updated": updated, "base": "EUR", "note": "Kolik jednotek měny dostanu za 1 EUR",
            "rates": {c: round(v, 6) for c, v in fx_now.items()},
            "history": {"dates": [str(f) for f in fridays],
                        **{c: [r2(price_on(fx[c], f, 10), 6) for f in fridays] for c in fx.columns}}}
@@ -702,8 +425,10 @@ def main():
     # 7–8) přehled trhu
     market = load_json(DATA / "market.json", {})
     prev_idx = {i["ticker"]: i for i in market.get("indices", [])} if market.get("week") == str(last - timedelta(days=7)) else {}
+    if market.get("week") != str(last):
+        market["prev_indices"] = market.get("indices", [])
     market.update({
-        "updated": weeks_doc["updated"],
+        "updated": updated,
         "week": str(last),
         "indices": [{"ticker": t, "name": nm, "change_pct": weekly_change(col(t), last),
                      "close": r2(price_on(col(t), last), 2)} for t, nm in cfg["indexy"].items()],
@@ -711,24 +436,30 @@ def main():
                     for t, nm in cfg["sektory_usa"].items()],
     })
     # Yahoo u některých indexů (PX) nemá historii – dopočti z hodnoty uložené minulý týden
+    prev_idx = prev_idx or {i["ticker"]: i for i in market.get("prev_indices", [])}
     for i in market["indices"]:
         p = prev_idx.get(i["ticker"], {}).get("close")
         if i["change_pct"] is None and p and i["close"]:
             i["change_pct"] = round((i["close"] / p - 1) * 100, 2)
+    market["heatmap"] = features.heatmap(cfg, col, last, meta, fx_now)
     cur = weeks.get(str(last))
     if ai.client and cur and (market.get("summary_week") != str(last) or not market.get("summary")):
-        txt = ai.week_summary(market, cur)
+        txt = week_summary(ai, market, cur)
         market["summary"] = txt or "AI shrnutí týdne selhalo."
         market["summary_week"] = str(last)
-    elif market.get("summary_week") != str(last):
+    elif market.get("summary_week") != str(last) and not args.prices_only:
         market["summary"] = None
     save_json(DATA / "market.json", market)
 
-    # 9) kalendář výsledků
+    # 9) kalendář výsledků (+ katalyzátory ze zpráv)
     recent = {s["ticker"] for F, s in picks if F > last - timedelta(days=28)}
-    cal_tickers = recent | set(watch.get("tickers", []))
+    open_tickers = {p["ticker"] for p in portfolio if not p.get("sold")} | set(watch.get("tickers", []))
+    calendar = load_json(DATA / "calendar.json", {})
+    # když Yahoo termín nevrátí (rate-limit), použij poslední známý budoucí termín
+    prev_earn = {e["ticker"]: e for e in calendar.get("events", [])
+                 if e.get("type", "vysledky") == "vysledky" and e.get("date", "") >= str(date.today())}
     events = []
-    for t in sorted(cal_tickers):
+    for t in sorted(recent | open_tickers):
         try:
             c = yf.Ticker(t).calendar or {}
             dates = c.get("Earnings Date") or []
@@ -736,16 +467,22 @@ def main():
         except Exception:
             dates = []
         future = sorted(d for d in dates if isinstance(d, date) and d >= date.today())
-        if future:
+        if future or t in prev_earn:
             events.append({"ticker": t, "name": names.get(t) or meta.get(t, {}).get("name") or t,
-                           "date": str(future[0]),
-                           "source": "pozice" if t in watch.get("tickers", []) else "výběr"})
-    save_json(DATA / "calendar.json", {"updated": weeks_doc["updated"],
-                                       "events": sorted(events, key=lambda e: e["date"])})
+                           "date": str(future[0]) if future else prev_earn[t]["date"], "type": "vysledky",
+                           "title": "Hospodářské výsledky", "source": "pozice" if t in open_tickers else "výběr", "url": None})
+    # katalyzátory ze zpráv z minulého běhu zůstávají (týdenní běh je přepočítá)
+    events += [e for e in calendar.get("events", []) if e.get("type") == "udalost" and e.get("date", "") >= str(date.today())]
+    calendar.update({"updated": updated, "events": sorted(events, key=lambda e: e["date"])})
 
+    if not args.prices_only:
+        features.run_weekly(ai, cfg, weeks, portfolio, calendar, market, prices, fx, col, last, open_tickers,
+                            recent, names, meta)
+    save_json(DATA / "calendar.json", calendar)
     save_json(DATA / "weeks.json", weeks_doc)
     save_json(DATA / "meta_cache.json", meta)
-    log.info("Hotovo. Týdnů: %d", len(weeks))
+    ai.save_usage("update.py --prices-only" if args.prices_only else "update.py")
+    log.info("Hotovo. Týdnů: %d, pozic v portfoliu: %d", len(weeks), len(portfolio))
 
 
 if __name__ == "__main__":
