@@ -1,7 +1,1795 @@
 {
- "updated": "2026-12-01T06:11+00:00",
- "last_friday": "2026-11-27",
+ "updated": "2026-12-05T03:06+00:00",
+ "last_friday": "2026-12-04",
  "weeks": [
+  {
+   "date": "2026-12-04",
+   "losers": [
+    {
+     "ticker": "FRHC",
+     "name": "Freedom Holdings Corp.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Financial Services",
+     "change_pct": -22.48,
+     "price_at_pick": 131.01,
+     "currency": "USD",
+     "market_cap_usd": 8359065580,
+     "duvod": "Akcie klesla kvůli žalobě americké SEC, která firmě Freedom Holding a jejímu CEO Timuru Turlovovi vytýká podvod: podle zpráv měla zkreslovat své zahraniční brokerské podnikání a finanční situaci a mít nevykázané závazky vůči zákazníkům ve výši téměř 4 miliard USD v amerických akciích, které údajně nikdy nekoupila. Zprávy uvádějí pokles o 32 % až 40 % v obchodování 4. prosince, což odpovídá výraznému propadu za celý týden.",
+     "zdroje": [
+      "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?siteid=yhoof2&yptr=yahoo",
+      "http://www.intellinews.com/us-sec-charges-kazakhstan-s-freedom-holding-ceo-turlov-with-fraud-491185/",
+      "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?siteid=yhoof2&yptr=yahoo",
+      "https://www.wealthmanagement.com/regulation-compliance/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
+      "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-shares-plunge-sec-142235895.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 131.01
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "cervena",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 3,
+      "avg4": -4.88,
+      "avg1": -7.8,
+      "avg12": -8.4,
+      "beat4": 2,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2026-07-03",
+        "ticker": "RIOT",
+        "name": "Riot Platforms, Inc.",
+        "sector": "Financial Services",
+        "chg": -22.61,
+        "mc_bn": 8.3,
+        "kategorie": null,
+        "r1": -5.18,
+        "r4": -8.77,
+        "r12": 4.03,
+        "b4": 0.3,
+        "dist": 0.03
+       },
+       {
+        "src": "backtest",
+        "date": "2020-05-01",
+        "ticker": "CINF",
+        "name": "Cincinnati Financial Corporation",
+        "sector": "Financial Services",
+        "chg": -22.39,
+        "mc_bn": 9.4,
+        "kategorie": null,
+        "r1": -8.56,
+        "r4": -3.28,
+        "r12": 36.55,
+        "b4": 7.61,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2017-12-22",
+        "ticker": "MARA",
+        "name": "MARA Holdings, Inc.",
+        "sector": "Financial Services",
+        "chg": -22.65,
+        "mc_bn": 6.9,
+        "kategorie": null,
+        "r1": -7.66,
+        "r4": -21.17,
+        "r12": -62.84,
+        "b4": 4.82,
+        "dist": 0.12
+       },
+       {
+        "src": "backtest",
+        "date": "2021-11-26",
+        "ticker": "IREN",
+        "name": "IREN Limited",
+        "sector": "Financial Services",
+        "chg": -23.43,
+        "mc_bn": 8.1,
+        "kategorie": null,
+        "r1": -18.75,
+        "r4": -9.64,
+        "r12": -28.7,
+        "b4": 2.53,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2026-05-22",
+        "ticker": "FIGR",
+        "name": "Figure Technology Solutions, Inc.",
+        "sector": "Financial Services",
+        "chg": -21.56,
+        "mc_bn": 7.7,
+        "kategorie": null,
+        "r1": 4.12,
+        "r4": -15.91,
+        "r12": -7.42,
+        "b4": 0.15,
+        "dist": 0.22
+       },
+       {
+        "src": "backtest",
+        "date": "2022-02-25",
+        "ticker": "OPEN",
+        "name": "Opendoor Technologies Inc",
+        "sector": "Financial Services",
+        "chg": -21.2,
+        "mc_bn": 7.9,
+        "kategorie": null,
+        "r1": -19.91,
+        "r4": 2.49,
+        "r12": -18.84,
+        "b4": 3.41,
+        "dist": 0.28
+       },
+       {
+        "src": "backtest",
+        "date": "2024-01-12",
+        "ticker": "MARA",
+        "name": "MARA Holdings, Inc.",
+        "sector": "Financial Services",
+        "chg": -21.31,
+        "mc_bn": 7.4,
+        "kategorie": null,
+        "r1": -15.02,
+        "r4": 25.87,
+        "r12": -2.9,
+        "b4": 5.14,
+        "dist": 0.29
+       },
+       {
+        "src": "backtest",
+        "date": "2026-07-03",
+        "ticker": "CORZ",
+        "name": "Core Scientific, Inc.",
+        "sector": "Financial Services",
+        "chg": -21.21,
+        "mc_bn": 6.9,
+        "kategorie": null,
+        "r1": 9.61,
+        "r4": -3.31,
+        "r12": -19.09,
+        "b4": 0.3,
+        "dist": 0.34
+       },
+       {
+        "src": "backtest",
+        "date": "2022-12-09",
+        "ticker": "AFRM",
+        "name": "Affirm Holdings, Inc.",
+        "sector": "Financial Services",
+        "chg": -22.44,
+        "mc_bn": 3.8,
+        "kategorie": null,
+        "r1": -10.76,
+        "r4": -20.11,
+        "r12": 20.19,
+        "b4": -1.32,
+        "dist": 0.35
+       },
+       {
+        "src": "backtest",
+        "date": "2025-07-25",
+        "ticker": "PNFP",
+        "name": "Pinnacle Financial Partners, Inc. Common stock",
+        "sector": "Financial Services",
+        "chg": -21.77,
+        "mc_bn": 13.8,
+        "kategorie": null,
+        "r1": -5.93,
+        "r4": 5.06,
+        "r12": -4.96,
+        "b4": 1.29,
+        "dist": 0.36
+       }
+      ],
+      "text": "Z 10 podobných případů (sektor Financial Services, propad kolem 21–23 %) se po 4 týdnech cena vrátila nahoru jen ve 3 případech, průměr činil -4.9 %, přičemž rozptyl je velký (od přibližně -21 % po +26 %). Vzorek je malý, výběr podobnosti je jen částečný a většina výnosů za 12 týdnů se rovněž pohybovala v záporu, takže z těchto čísel nelze vyvodit žádný spolehlivý závěr pro FRHC.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "MSTR",
+     "name": "Strategy Inc",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -21.1,
+     "price_at_pick": 64.4,
+     "currency": "USD",
+     "market_cap_usd": 27399549623,
+     "duvod": "Strategy (MSTR) klesla hlavně kvůli prudkému propadu bitcoinu, jehož cena pod tlakem obav z kvantových počítačů a umělé inteligence klesla k nejnižším úrovním od srpna 2024. Firma drží velký objem bitcoinu, takže pokles ceny kryptoměny se přímo promítá do jejích nerealizovaných ztrát.",
+     "zdroje": [
+      "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+      "https://www.investors.com/news/mstr-stock-bitcoin-crash-jolts-strategy-digital-credit-fantasy/?src=A00220&yptr=yahoo",
+      "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html",
+      "https://www.tikr.com/blog/strategy-sinks-9-as-bitcoin-hits-28-month-low-on-quantum-fears-saylor-says-theres-no-credible-quantum-computer?ref=yahoofinance&tlnk=yf-261204-9gp2mqp9",
+      "https://www.investors.com/news/bitcoin-on-pace-for-historically-bad-month-amid-quantum-threats-ai-softness/?src=A00220&yptr=yahoo",
+      "https://www.barrons.com/articles/bitcoin-price-crypto-selloff-death-cross-4a717aec?siteid=yhoof2&yptr=yahoo"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 64.4
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zelena",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 4,
+      "avg4": 5.1,
+      "avg1": 3.86,
+      "avg12": 4.71,
+      "beat4": 5,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2022-03-25",
+        "ticker": "OKTA",
+        "name": "Okta, Inc.",
+        "sector": "Technology",
+        "chg": -20.85,
+        "mc_bn": 24.1,
+        "kategorie": null,
+        "r1": 7.73,
+        "r4": -1.29,
+        "r12": -40.14,
+        "b4": -5.89,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2025-12-05",
+        "ticker": "P",
+        "name": "Everpure, Inc. common stock",
+        "sector": "Technology",
+        "chg": -20.83,
+        "mc_bn": 23.5,
+        "kategorie": null,
+        "r1": 1.26,
+        "r4": -2.02,
+        "r12": -8.82,
+        "b4": -0.37,
+        "dist": 0.12
+       },
+       {
+        "src": "backtest",
+        "date": "2024-09-06",
+        "ticker": "ZS",
+        "name": "Zscaler, Inc.",
+        "sector": "Technology",
+        "chg": -21.6,
+        "mc_bn": 25.7,
+        "kategorie": null,
+        "r1": 8.47,
+        "r4": 10.94,
+        "r12": 31.77,
+        "b4": 6.04,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2025-09-05",
+        "ticker": "FIG",
+        "name": "Figma, Inc.",
+        "sector": "Technology",
+        "chg": -21.94,
+        "mc_bn": 29.4,
+        "kategorie": null,
+        "r1": -3.26,
+        "r4": -3.32,
+        "r12": -34.43,
+        "b4": 3.39,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2026-07-17",
+        "ticker": "CRDO",
+        "name": "Credo Technology Group Holding Ltd",
+        "sector": "Technology",
+        "chg": -21.38,
+        "mc_bn": 38.1,
+        "kategorie": null,
+        "r1": 5.17,
+        "r4": 28.23,
+        "r12": 6.84,
+        "b4": 4.45,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2017-12-01",
+        "ticker": "XYZ",
+        "name": "Block, Inc.,",
+        "sector": "Technology",
+        "chg": -21.78,
+        "mc_bn": 23.1,
+        "kategorie": null,
+        "r1": -0.34,
+        "r4": -9.29,
+        "r12": 17.37,
+        "b4": 0.91,
+        "dist": 0.21
+       },
+       {
+        "src": "backtest",
+        "date": "2025-05-02",
+        "ticker": "XYZ",
+        "name": "Block, Inc.,",
+        "sector": "Technology",
+        "chg": -19.9,
+        "mc_bn": 28.1,
+        "kategorie": null,
+        "r1": 8.23,
+        "r4": 32.71,
+        "r12": 73.52,
+        "b4": 3.99,
+        "dist": 0.25
+       },
+       {
+        "src": "backtest",
+        "date": "2020-08-07",
+        "ticker": "DDOG",
+        "name": "Datadog, Inc.",
+        "sector": "Technology",
+        "chg": -19.8,
+        "mc_bn": 27.2,
+        "kategorie": null,
+        "r1": 7.92,
+        "r4": 5.7,
+        "r12": 20.55,
+        "b4": 2.39,
+        "dist": 0.26
+       },
+       {
+        "src": "backtest",
+        "date": "2018-10-12",
+        "ticker": "XYZ",
+        "name": "Block, Inc.,",
+        "sector": "Technology",
+        "chg": -21.4,
+        "mc_bn": 44.7,
+        "kategorie": null,
+        "r1": 0.14,
+        "r4": -0.95,
+        "r12": -21.35,
+        "b4": 0.66,
+        "dist": 0.27
+       },
+       {
+        "src": "backtest",
+        "date": "2025-10-17",
+        "ticker": "ALAB",
+        "name": "Astera Labs, Inc.",
+        "sector": "Technology",
+        "chg": -22.51,
+        "mc_bn": 27.9,
+        "kategorie": null,
+        "r1": 3.24,
+        "r4": -9.67,
+        "r12": 1.76,
+        "b4": 1.13,
+        "dist": 0.29
+       }
+      ],
+      "text": "Z 10 podobných případů (sektor Technology, propad zhruba 20–22 %, podobná velikost firmy) skončily po 4 týdnech nahoře 4 a 6 pod sebou, průměrný výnos byl +5.1 %, ale rozptyl je velký (od přibližně -9.7 % do +32.7 %) a medián z podkladů nevyplývá. Případů je málo, pouze 5 z 10 překonalo index a u několika výnosů po 12 týdnech jsou výrazné záporné hodnoty, takže z tohoto vzorku nelze spolehlivě usuzovat na vývoj akcie MSTR, jejíž propad je navíc spojen s bitcoinem, který v podobných případech nebyl zohledněn.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "VSXY",
+     "name": "Victorias Secret & Co.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": -19.43,
+     "price_at_pick": 75.92,
+     "currency": "USD",
+     "market_cap_usd": 6055685695,
+     "duvod": "Akcie klesla hlavně kvůli výsledkům za třetí čtvrtletí, které sice přinesly silnější tržby a zvýšený výhled na rok 2026, ale zisk podle titulků zklamal odhady kvůli nákladovému tlaku, zejména v dopravě. Investory dále znepokojilo oznámení o ukončení značky Adore Me, kterou firma koupila za 400 milionů dolarů.",
+     "zdroje": [
+      "https://www.thestreet.com/retail/victorias-secret-adore-me-brand-closure",
+      "https://finance.yahoo.com/markets/stocks/articles/victoria-apos-secret-apos-strong-200331423.html",
+      "https://247wallst.com/investing/2026/12/04/victorias-secret-stock-crashes-28-as-it-shuts-down-adore-me/",
+      "https://247wallst.com/investing/2026/12/04/victorias-secret-uncovers-poor-results/",
+      "https://finance.yahoo.com/markets/stocks/articles/vsxy-q3-earnings-miss-estimates-152300514.html",
+      "https://www.just-style.com/news/victorias-secret-q3-fy26/"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 75.92
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 3,
+      "avg4": -6.31,
+      "avg1": -6.37,
+      "avg12": -5.33,
+      "beat4": 3,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2023-09-22",
+        "ticker": "CVNA",
+        "name": "Carvana Co.",
+        "sector": "Consumer Cyclical",
+        "chg": -19.56,
+        "mc_bn": 6.1,
+        "kategorie": null,
+        "r1": -0.02,
+        "r4": -26.01,
+        "r12": 22.41,
+        "b4": -2.14,
+        "dist": 0.03
+       },
+       {
+        "src": "backtest",
+        "date": "2023-12-08",
+        "ticker": "MNSO",
+        "name": "MINISO Group Holding Limited American Depositary Shares, each representing four Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -19.35,
+        "mc_bn": 5.7,
+        "kategorie": null,
+        "r1": -2.1,
+        "r4": 9.36,
+        "r12": -3.12,
+        "b4": 1.68,
+        "dist": 0.04
+       },
+       {
+        "src": "backtest",
+        "date": "2019-05-24",
+        "ticker": "KSS",
+        "name": "Kohl's Corporation",
+        "sector": "Consumer Cyclical",
+        "chg": -19.62,
+        "mc_bn": 5.8,
+        "kategorie": null,
+        "r1": -3.52,
+        "r4": -7.06,
+        "r12": -10.97,
+        "b4": 3.97,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2025-01-17",
+        "ticker": "ANF",
+        "name": "Abercrombie & Fitch Co.",
+        "sector": "Consumer Cyclical",
+        "chg": -19.0,
+        "mc_bn": 5.5,
+        "kategorie": null,
+        "r1": -5.32,
+        "r4": -14.02,
+        "r12": -43.53,
+        "b4": 2.03,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2023-10-06",
+        "ticker": "PAC",
+        "name": "Grupo Aeroportuario Del Pacifico, S.A. B. de C.V. Grupo Aeroportuario Del Pacifico, S.A. de C.V. (each representing 10 Series B shares)",
+        "sector": "Consumer Cyclical",
+        "chg": -19.57,
+        "mc_bn": 7.9,
+        "kategorie": null,
+        "r1": 1.59,
+        "r4": -3.02,
+        "r12": 32.53,
+        "b4": 1.2,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2018-12-14",
+        "ticker": "UA",
+        "name": "Under Armour, Inc. Class C",
+        "sector": "Consumer Cyclical",
+        "chg": -19.66,
+        "mc_bn": 7.6,
+        "kategorie": null,
+        "r1": -13.09,
+        "r4": 0.73,
+        "r12": 7.78,
+        "b4": -0.57,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2022-10-21",
+        "ticker": "GNRC",
+        "name": "Generac Holdlings Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -20.05,
+        "mc_bn": 6.5,
+        "kategorie": null,
+        "r1": 6.59,
+        "r4": -6.04,
+        "r12": 3.82,
+        "b4": 5.81,
+        "dist": 0.15
+       },
+       {
+        "src": "backtest",
+        "date": "2017-03-31",
+        "ticker": "LULU",
+        "name": "lululemon athletica inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -18.56,
+        "mc_bn": 6.0,
+        "kategorie": null,
+        "r1": -2.39,
+        "r4": 0.25,
+        "r12": 6.75,
+        "b4": 0.99,
+        "dist": 0.18
+       },
+       {
+        "src": "backtest",
+        "date": "2022-04-15",
+        "ticker": "NUTX",
+        "name": "Nutex Health Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -18.98,
+        "mc_bn": 7.5,
+        "kategorie": null,
+        "r1": -37.12,
+        "r4": -16.16,
+        "r12": -56.85,
+        "b4": -8.24,
+        "dist": 0.18
+       },
+       {
+        "src": "backtest",
+        "date": "2024-04-05",
+        "ticker": "RH",
+        "name": "RH",
+        "sector": "Consumer Cyclical",
+        "chg": -20.09,
+        "mc_bn": 5.3,
+        "kategorie": null,
+        "r1": -8.31,
+        "r4": -1.17,
+        "r12": -12.17,
+        "b4": -1.38,
+        "dist": 0.19
+       }
+      ],
+      "text": "Z deseti podobných případů (sektor, velikost propadu, barva a velikost firmy) se po 4 týdnech akcie vrátila nahoru jen ve 3 případech, průměrný výnos byl -6.3 % a rozptyl je velmi široký, od -26.0 % (Carvana) po +22.4 % až +32.5 % u některých dalších firem, přičemž u 12týdenního horizontu se výsledky rozcházejí ještě výrazněji. Vzorek je malý a podobnost je jen částečná, protože barva a velikost firmy se u jednotlivých případů liší, takže tato čísla nelze brát jako spolehlivý průměr pro VSXY.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "GRFS",
+     "name": "Grifols, S.A.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -19.37,
+     "price_at_pick": 6.87,
+     "currency": "USD",
+     "market_cap_usd": 4676071433,
+     "duvod": "Hlavním titulkem je nečekané odvolání CEO Nachoa Abii, které podle zprávy připomnělo investorům, jak rychle může důvěra v plazmatickou skupinu zmizet. Ze stažených souhrnů nelze spolehlivě určit rozsah dopadu na cenu ani další detaily k výměně vedení.",
+     "zdroje": [
+      "https://app.moby.co/home/news/news-grifols-has-another-trust-problem-to-fix?utm_source=yahoo_finance&utm_medium=rss"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 6.87
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "cervena",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 5,
+      "avg4": 3.06,
+      "avg1": -4.48,
+      "avg12": -5.53,
+      "beat4": 6,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2020-10-23",
+        "ticker": "ANNX",
+        "name": "Annexon, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.39,
+        "mc_bn": 4.7,
+        "kategorie": null,
+        "r1": -14.85,
+        "r4": 2.09,
+        "r12": 12.32,
+        "b4": 2.76,
+        "dist": 0.01
+       },
+       {
+        "src": "backtest",
+        "date": "2018-07-27",
+        "ticker": "CRSP",
+        "name": "CRISPR Therapeutics AG",
+        "sector": "Healthcare",
+        "chg": -19.43,
+        "mc_bn": 4.6,
+        "kategorie": null,
+        "r1": 1.11,
+        "r4": 3.0,
+        "r12": -23.34,
+        "b4": 2.16,
+        "dist": 0.02
+       },
+       {
+        "src": "backtest",
+        "date": "2017-03-03",
+        "ticker": "BHC",
+        "name": "Bausch Health Companies Inc.",
+        "sector": "Healthcare",
+        "chg": -19.28,
+        "mc_bn": 4.9,
+        "kategorie": null,
+        "r1": -6.28,
+        "r4": -15.54,
+        "r12": -1.76,
+        "b4": -1.12,
+        "dist": 0.04
+       },
+       {
+        "src": "backtest",
+        "date": "2025-07-04",
+        "ticker": "OSCR",
+        "name": "Oscar Health, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.3,
+        "mc_bn": 5.1,
+        "kategorie": null,
+        "r1": -12.69,
+        "r4": -17.55,
+        "r12": 11.84,
+        "b4": -0.58,
+        "dist": 0.05
+       },
+       {
+        "src": "backtest",
+        "date": "2018-02-02",
+        "ticker": "IBRX",
+        "name": "ImmunityBio, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.43,
+        "mc_bn": 4.2,
+        "kategorie": null,
+        "r1": -1.52,
+        "r4": 20.56,
+        "r12": 4.31,
+        "b4": -2.31,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2024-11-29",
+        "ticker": "GRFS",
+        "name": "Grifols, S.A.",
+        "sector": "Healthcare",
+        "chg": -19.66,
+        "mc_bn": 4.8,
+        "kategorie": null,
+        "r1": 4.43,
+        "r4": 9.44,
+        "r12": 6.58,
+        "b4": -1.25,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2025-05-23",
+        "ticker": "OSCR",
+        "name": "Oscar Health, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.12,
+        "mc_bn": 4.4,
+        "kategorie": null,
+        "r1": -2.61,
+        "r4": 49.75,
+        "r12": 10.37,
+        "b4": 2.62,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2018-09-21",
+        "ticker": "CRSP",
+        "name": "CRISPR Therapeutics AG",
+        "sector": "Healthcare",
+        "chg": -19.64,
+        "mc_bn": 4.3,
+        "kategorie": null,
+        "r1": -0.31,
+        "r4": -18.99,
+        "r12": -26.52,
+        "b4": -5.39,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2018-11-09",
+        "ticker": "PVLA",
+        "name": "Palvella Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.09,
+        "mc_bn": 4.2,
+        "kategorie": null,
+        "r1": -2.25,
+        "r4": -1.4,
+        "r12": -18.26,
+        "b4": -5.11,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2018-10-05",
+        "ticker": "SENS",
+        "name": "Senseonics Holdings, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.08,
+        "mc_bn": 4.2,
+        "kategorie": null,
+        "r1": -9.84,
+        "r4": -0.78,
+        "r12": -30.83,
+        "b4": -5.53,
+        "dist": 0.1
+       }
+      ],
+      "text": "Z 10 podobných případů (sektor Healthcare, propad kolem -19 %, kapitalizace 4–5 mld. USD) bylo 5 po 4 týdnech výše, průměrný výnos byl +3.1 % a rozptyl je velký (od přibližně -19 % do +50 %), takže průměr nevypovídá o typickém výsledku. Vzorek je malý a podobnost je jen částečná, protože u většiny případů podklady neuvádějí důvod propadu, a proto nelze posoudit, zda je to srovnatelná situace s odvoláním CEO.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "MDB",
+     "name": "MongoDB, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": -18.75,
+     "price_at_pick": 260.09,
+     "currency": "USD",
+     "market_cap_usd": 20951898436,
+     "duvod": "MongoDB po výsledcích za kvartál, které překonaly odhady, klesla zhruba o 19 % následující den, zatímco S&P 500 se prakticky nehnul. Hlavní příčinou je podle zdrojů výhled: firma očekává růst tržeb 17–18 % v kvartálu končícím v lednu oproti 24 % v právě vykázaném kvartálu, a analytici upozorňují na pomalejší přírůstky zákazníků, opatrnější výhled pro Q4 a změny ve vedení.",
+     "zdroje": [
+      "https://www.trefis.com/stock/mdb/articles/631383/what-should-mongodb-stock-holders-take-from-this-quarter/2026-12-04",
+      "https://finance.yahoo.com/markets/stocks/articles/mongodb-mdb-stock-fair-value-001616827.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 260.09
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "cervena",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 6,
+      "avg4": -1.45,
+      "avg1": -0.26,
+      "avg12": 5.51,
+      "beat4": 8,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2025-03-28",
+        "ticker": "SMCI",
+        "name": "Super Micro Computer, Inc.",
+        "sector": "Technology",
+        "chg": -18.72,
+        "mc_bn": 22.6,
+        "kategorie": null,
+        "r1": -12.96,
+        "r4": 6.45,
+        "r12": 32.28,
+        "b4": -0.9,
+        "dist": 0.04
+       },
+       {
+        "src": "backtest",
+        "date": "2024-07-12",
+        "ticker": "HUBS",
+        "name": "HubSpot, Inc.",
+        "sector": "Technology",
+        "chg": -18.92,
+        "mc_bn": 23.3,
+        "kategorie": null,
+        "r1": 0.77,
+        "r4": -0.74,
+        "r12": 12.36,
+        "b4": -4.82,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2026-09-04",
+        "ticker": "FICO",
+        "name": "Fair Isaac Corporation",
+        "sector": "Technology",
+        "chg": -19.18,
+        "mc_bn": 19.9,
+        "kategorie": null,
+        "r1": 5.7,
+        "r4": -29.07,
+        "r12": -23.99,
+        "b4": -0.07,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2025-08-15",
+        "ticker": "COHR",
+        "name": "Coherent Corp.",
+        "sector": "Technology",
+        "chg": -19.09,
+        "mc_bn": 18.4,
+        "kategorie": null,
+        "r1": -3.75,
+        "r4": 10.27,
+        "r12": 65.43,
+        "b4": 2.17,
+        "dist": 0.12
+       },
+       {
+        "src": "backtest",
+        "date": "2022-08-26",
+        "ticker": "ZM",
+        "name": "Zoom Communications, Inc.",
+        "sector": "Technology",
+        "chg": -18.18,
+        "mc_bn": 23.6,
+        "kategorie": null,
+        "r1": -0.76,
+        "r4": -8.55,
+        "r12": 0.28,
+        "b4": -9.22,
+        "dist": 0.17
+       },
+       {
+        "src": "backtest",
+        "date": "2023-11-03",
+        "ticker": "ON",
+        "name": "ON Semiconductor Corporation",
+        "sector": "Technology",
+        "chg": -18.28,
+        "mc_bn": 26.6,
+        "kategorie": null,
+        "r1": -1.27,
+        "r4": 8.69,
+        "r12": 5.07,
+        "b4": 5.62,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2019-05-03",
+        "ticker": "CTSH",
+        "name": "Cognizant Technology Solutions Corporation",
+        "sector": "Technology",
+        "chg": -19.24,
+        "mc_bn": 26.5,
+        "kategorie": null,
+        "r1": -0.2,
+        "r4": 4.52,
+        "r12": 12.07,
+        "b4": -6.38,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2025-12-12",
+        "ticker": "CRDO",
+        "name": "Credo Technology Group Holding Ltd",
+        "sector": "Technology",
+        "chg": -18.25,
+        "mc_bn": 27.0,
+        "kategorie": null,
+        "r1": 4.32,
+        "r4": 4.52,
+        "r12": -23.68,
+        "b4": 1.81,
+        "dist": 0.21
+       },
+       {
+        "src": "backtest",
+        "date": "2018-04-20",
+        "ticker": "ASX",
+        "name": "ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares)",
+        "sector": "Technology",
+        "chg": -18.82,
+        "mc_bn": 13.3,
+        "kategorie": null,
+        "r1": 4.3,
+        "r4": -14.07,
+        "r12": -23.34,
+        "b4": 1.77,
+        "dist": 0.21
+       },
+       {
+        "src": "backtest",
+        "date": "2017-10-27",
+        "ticker": "NOK",
+        "name": "Nokia Corporation Sponsored American Depositary Shares",
+        "sector": "Technology",
+        "chg": -19.24,
+        "mc_bn": 27.8,
+        "kategorie": null,
+        "r1": 1.22,
+        "r4": 3.46,
+        "r12": -1.43,
+        "b4": 1.03,
+        "dist": 0.22
+       }
+      ],
+      "text": "Ze 10 podobných případů (technologický sektor, propad zhruba 18–19 %, podobná velikost firmy) se po 4 týdnech vrátilo nahoru 6×, průměr je -1.4 % a rozptyl je velký (od -29.1 % do +10.3 %). Případů je málo a podobnost je jen částečná, protože u některých chybí shoda v důvodu propadu a výsledky nelze z těchto čísel spolehlivě zobecnit.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "PATH",
+     "name": "UiPath, Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": -17.47,
+     "price_at_pick": 10.44,
+     "currency": "USD",
+     "market_cap_usd": 5440862251,
+     "duvod": "Akcie UiPath klesly po zveřejnění výhledu tržeb na čtvrté čtvrtletí (502–507 mil. USD), který byl pod očekáváním analytiků, přestože firma za třetí čtvrtletí překonala odhady. Zprávy uvádějí jako důvody devizový tlak, náročnější makroekonomické prostředí a delší prodejní cykly u větších AI zakázek, které CEO Daniel Dines očekává i v příštím roce.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/stocks/articles/uipath-stock-faces-soft-revenue-161519758.html",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-uipath-falls-after-fourth-quarter-revenue-guidance-misses-expectations/",
+      "https://www.proactiveinvestors.com/companies/news/1103001/uipath-shares-fall-as-fourth-quarter-revenue-outlook-disappoints-despite-earnings-beat-1103001.html",
+      "https://finance.yahoo.com/technology/ai/articles/ai-making-uipaths-deals-bigger-160241457.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 10.44
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "cervena",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 4,
+      "avg4": -0.09,
+      "avg1": -3.62,
+      "avg12": 3.04,
+      "beat4": 4,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2024-02-09",
+        "ticker": "BILL",
+        "name": "BILL Holdings, Inc.",
+        "sector": "Technology",
+        "chg": -17.74,
+        "mc_bn": 5.6,
+        "kategorie": null,
+        "r1": -3.01,
+        "r4": 4.84,
+        "r12": -13.57,
+        "b4": 2.1,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2019-11-15",
+        "ticker": "COHR",
+        "name": "Coherent Corp.",
+        "sector": "Technology",
+        "chg": -17.67,
+        "mc_bn": 5.8,
+        "kategorie": null,
+        "r1": -7.81,
+        "r4": 8.19,
+        "r12": 18.89,
+        "b4": 1.77,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2023-07-28",
+        "ticker": "DJT",
+        "name": "Trump Media & Technology Group Corp.",
+        "sector": "Technology",
+        "chg": -17.48,
+        "mc_bn": 4.6,
+        "kategorie": null,
+        "r1": -6.76,
+        "r4": -7.91,
+        "r12": -9.11,
+        "b4": -3.71,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2025-10-17",
+        "ticker": "ONDS",
+        "name": "Ondas Inc",
+        "sector": "Technology",
+        "chg": -17.46,
+        "mc_bn": 4.5,
+        "kategorie": null,
+        "r1": -1.97,
+        "r4": -5.65,
+        "r12": 79.89,
+        "b4": 1.13,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2026-05-22",
+        "ticker": "GDS",
+        "name": "GDS Holdings Limited",
+        "sector": "Technology",
+        "chg": -17.48,
+        "mc_bn": 7.0,
+        "kategorie": null,
+        "r1": 1.23,
+        "r4": -10.11,
+        "r12": -1.74,
+        "b4": 0.15,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2021-09-24",
+        "ticker": "CIFR",
+        "name": "Cipher Digital Inc.",
+        "sector": "Technology",
+        "chg": -17.04,
+        "mc_bn": 5.1,
+        "kategorie": null,
+        "r1": -13.42,
+        "r4": -28.89,
+        "r12": -59.2,
+        "b4": 2.07,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2022-12-23",
+        "ticker": "NTNX",
+        "name": "Nutanix, Inc.",
+        "sector": "Technology",
+        "chg": -17.58,
+        "mc_bn": 7.0,
+        "kategorie": null,
+        "r1": 1.4,
+        "r4": 4.32,
+        "r12": -0.82,
+        "b4": 3.39,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2023-01-06",
+        "ticker": "MNDY",
+        "name": "monday.com Ltd.",
+        "sector": "Technology",
+        "chg": -17.62,
+        "mc_bn": 4.2,
+        "kategorie": null,
+        "r1": 15.37,
+        "r4": 40.11,
+        "r12": 42.04,
+        "b4": 6.25,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2017-07-28",
+        "ticker": "STX",
+        "name": "Seagate Technology Holdings PLC",
+        "sector": "Technology",
+        "chg": -17.61,
+        "mc_bn": 7.5,
+        "kategorie": null,
+        "r1": 2.51,
+        "r4": -4.17,
+        "r12": 7.15,
+        "b4": -0.95,
+        "dist": 0.17
+       },
+       {
+        "src": "backtest",
+        "date": "2018-07-27",
+        "ticker": "GDS",
+        "name": "GDS Holdings Limited",
+        "sector": "Technology",
+        "chg": -17.7,
+        "mc_bn": 7.4,
+        "kategorie": null,
+        "r1": -23.73,
+        "r4": -1.6,
+        "r12": -33.11,
+        "b4": 2.16,
+        "dist": 0.18
+       }
+      ],
+      "text": "Z 10 podobných případů v sektoru Technology s propadem kolem 17 % a podobnou velikostí firmy se po 4 týdnech akcie vrátily nahoru ve 4 případech, průměrný výnos byl -0.1 %, ale rozptyl je velký (od -28.9 % po +40.1 %). Vzorek je malý a jednotlivé případy se od aktuálního propadu liší v detailech (například barva a důvody propadu), takže z něj nelze vyvodit spolehlivý závěr o dalším vývoji této akcie.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "PCVX",
+     "name": "Vaxcyte, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -17.3,
+     "price_at_pick": 52.45,
+     "currency": "USD",
+     "market_cap_usd": 8302834124,
+     "duvod": "Akcie Vaxcyte klesly hlavně po zveřejnění výsledků Phase 2 studie kandidátní vakcíny VAX-31 pro kojence, která podle zpráv nesplnila imunitní benchmarky u čtyř sérotypů (6A, 6B, 12F, 18C) ve srovnání s Pfizerovou vakcínou Prevnar 20. Část zpráv zároveň zdůrazňuje, že bezpečnost a většina imunitních cílů byla splněna a data podporují přípravu globální Fáze 3, takže reakce trhu je podle podkladů smíšená.",
+     "zdroje": [
+      "https://finance.yahoo.com/healthcare/articles/vaxcyte-stocks-plunge-22-72-194302528.html",
+      "https://www.investors.com/news/technology/vaxcyte-stock-pneumococcal-vaccine-pfizer-prevnar-20/?src=A00220&yptr=yahoo",
+      "https://www.barrons.com/articles/vaxcyte-stock-infant-pneumonia-vaccine-pfizer-d6edd222?siteid=yhoof2&yptr=yahoo",
+      "https://finance.yahoo.com/healthcare/articles/pfizer-pfe-holds-infant-pneumonia-101022247.html",
+      "https://finance.yahoo.com/healthcare/articles/infant-vaccine-trial-results-might-231611903.html",
+      "https://investorshub.advfn.com/market-news/article/41023/vaxcyte-reports-phase-2-infant-vaccine-results-supporting-potential-advancement-of-vax-31-to-phase-3"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 52.45
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 5,
+      "avg4": 1.89,
+      "avg1": -2.96,
+      "avg12": 0.09,
+      "beat4": 4,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2023-10-13",
+        "ticker": "FMS",
+        "name": "Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share)",
+        "sector": "Healthcare",
+        "chg": -17.09,
+        "mc_bn": 8.9,
+        "kategorie": null,
+        "r1": 3.04,
+        "r4": 0.35,
+        "r12": 20.08,
+        "b4": 2.11,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2020-05-01",
+        "ticker": "NVCR",
+        "name": "NovoCure Limited",
+        "sector": "Healthcare",
+        "chg": -17.35,
+        "mc_bn": 7.1,
+        "kategorie": null,
+        "r1": 2.93,
+        "r4": 11.49,
+        "r12": 10.78,
+        "b4": 7.61,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2025-07-18",
+        "ticker": "MOH",
+        "name": "Molina Healthcare Inc",
+        "sector": "Healthcare",
+        "chg": -17.41,
+        "mc_bn": 9.6,
+        "kategorie": null,
+        "r1": -9.82,
+        "r4": -8.47,
+        "r12": 6.05,
+        "b4": 2.53,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2020-07-03",
+        "ticker": "ELVN",
+        "name": "Enliven Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -16.86,
+        "mc_bn": 8.4,
+        "kategorie": null,
+        "r1": -12.33,
+        "r4": -29.06,
+        "r12": -21.82,
+        "b4": 4.58,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2023-03-31",
+        "ticker": "AGL",
+        "name": "agilon health, inc.",
+        "sector": "Healthcare",
+        "chg": -17.22,
+        "mc_bn": 10.0,
+        "kategorie": null,
+        "r1": 10.06,
+        "r4": 2.19,
+        "r12": -28.04,
+        "b4": 1.6,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2020-05-08",
+        "ticker": "ELAN",
+        "name": "Elanco Animal Health Incorporated",
+        "sector": "Healthcare",
+        "chg": -17.47,
+        "mc_bn": 9.9,
+        "kategorie": null,
+        "r1": -3.63,
+        "r4": 19.71,
+        "r12": 19.1,
+        "b4": 9.2,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2017-09-08",
+        "ticker": "ALNY",
+        "name": "Alnylam Pharmaceuticals, Inc.",
+        "sector": "Healthcare",
+        "chg": -17.12,
+        "mc_bn": 9.9,
+        "kategorie": null,
+        "r1": 3.42,
+        "r4": 66.44,
+        "r12": 86.33,
+        "b4": 3.16,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2026-08-14",
+        "ticker": "LQDA",
+        "name": "Liquidia Corporation",
+        "sector": "Healthcare",
+        "chg": -17.49,
+        "mc_bn": 6.7,
+        "kategorie": null,
+        "r1": -7.82,
+        "r4": -10.34,
+        "r12": -40.35,
+        "b4": -1.55,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2017-03-24",
+        "ticker": "RARE",
+        "name": "Ultragenyx Pharmaceutical Inc.",
+        "sector": "Healthcare",
+        "chg": -16.89,
+        "mc_bn": 7.2,
+        "kategorie": null,
+        "r1": -3.61,
+        "r4": -13.87,
+        "r12": -11.15,
+        "b4": 0.31,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2024-09-27",
+        "ticker": "ACHC",
+        "name": "Acadia Healthcare Company, Inc.",
+        "sector": "Healthcare",
+        "chg": -17.17,
+        "mc_bn": 5.9,
+        "kategorie": null,
+        "r1": -11.82,
+        "r4": -19.58,
+        "r12": -40.11,
+        "b4": 1.32,
+        "dist": 0.17
+       }
+      ],
+      "text": "Z 10 podobných případů (sektor, velikost propadu, barva a velikost firmy) se po 4 týdnech vrátilo nahoru 5, průměr byl +1.9 % a rozptyl je velmi široký, od -29.1 % (Enliven) po +66.4 % (Alnylam). Případů je málo a jen část z nich se týká podobného typu zprávy o klinickém selhání, takže tato čísla nelze brát jako spolehlivý vzorec pro PCVX.",
+      "ai": "ok"
+     }
+    },
+    {
+     "ticker": "M",
+     "name": "Macy's Inc",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": -16.54,
+     "price_at_pick": 20.38,
+     "currency": "USD",
+     "market_cap_usd": 5322779826,
+     "duvod": "Macy's klesla o 15,4 % na středu 2. prosince, kdy zveřejnila výsledky za třetí čtvrtletí a předpověď výdělků za vánoční čtvrtletí, která byla podle zprávy (Trefis) pod očekáváními analytiků. Vánoční čtvrtletí je pro firmu klíčové, protože zde generuje největší část ročního zisku.",
+     "zdroje": [
+      "https://www.trefis.com/stock/m/articles/631127/what-sent-macy-s-stock-lower/2026-12-03",
+      "https://finance.yahoo.com/markets/stocks/articles/macys-stock-beats-expectations-holiday-141519486.html",
+      "https://www.retail-insight-network.com/news/macys-raises-2026-outlook-q3/"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 20.38
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "cervena",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 2,
+      "avg4": -5.65,
+      "avg1": -0.04,
+      "avg12": -4.92,
+      "beat4": 2,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2022-08-26",
+        "ticker": "ZIM",
+        "name": "ZIM Integrated Shipping Services Ltd. Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -16.43,
+        "mc_bn": 5.0,
+        "kategorie": null,
+        "r1": -16.37,
+        "r4": -39.42,
+        "r12": -39.63,
+        "b4": -9.22,
+        "dist": 0.05
+       },
+       {
+        "src": "backtest",
+        "date": "2026-08-28",
+        "ticker": "AGX",
+        "name": "Argan, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -16.72,
+        "mc_bn": 5.9,
+        "kategorie": null,
+        "r1": 0.06,
+        "r4": -12.8,
+        "r12": -35.62,
+        "b4": 0.26,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2020-10-23",
+        "ticker": "MNSO",
+        "name": "MINISO Group Holding Limited American Depositary Shares, each representing four Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -16.22,
+        "mc_bn": 5.6,
+        "kategorie": null,
+        "r1": -1.65,
+        "r4": -2.11,
+        "r12": 47.22,
+        "b4": 2.76,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2024-12-20",
+        "ticker": "AMTM",
+        "name": "Amentum Holdings, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -16.83,
+        "mc_bn": 4.7,
+        "kategorie": null,
+        "r1": 6.83,
+        "r4": 18.88,
+        "r12": -6.62,
+        "b4": 1.09,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2023-04-07",
+        "ticker": "LEVI",
+        "name": "Levi Strauss & Co",
+        "sector": "Consumer Cyclical",
+        "chg": -16.95,
+        "mc_bn": 5.8,
+        "kategorie": null,
+        "r1": 0.2,
+        "r4": -6.41,
+        "r12": -4.69,
+        "b4": 0.84,
+        "dist": 0.12
+       },
+       {
+        "src": "backtest",
+        "date": "2024-10-18",
+        "ticker": "COTY",
+        "name": "Coty Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -16.4,
+        "mc_bn": 6.8,
+        "kategorie": null,
+        "r1": -1.69,
+        "r4": -6.49,
+        "r12": -13.38,
+        "b4": 0.2,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2017-01-06",
+        "ticker": "KSS",
+        "name": "Kohl's Corporation",
+        "sector": "Consumer Cyclical",
+        "chg": -16.1,
+        "mc_bn": 4.7,
+        "kategorie": null,
+        "r1": -1.54,
+        "r4": -3.04,
+        "r12": -3.91,
+        "b4": 0.94,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2024-06-07",
+        "ticker": "SITE",
+        "name": "SiteOne Landscape Supply, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -17.23,
+        "mc_bn": 5.5,
+        "kategorie": null,
+        "r1": 2.4,
+        "r4": -9.12,
+        "r12": 10.71,
+        "b4": 3.86,
+        "dist": 0.15
+       },
+       {
+        "src": "backtest",
+        "date": "2024-08-09",
+        "ticker": "W",
+        "name": "Wayfair Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -17.33,
+        "mc_bn": 5.4,
+        "kategorie": null,
+        "r1": 12.15,
+        "r4": 7.9,
+        "r12": 1.67,
+        "b4": 1.38,
+        "dist": 0.16
+       },
+       {
+        "src": "backtest",
+        "date": "2026-09-18",
+        "ticker": "AN",
+        "name": "AutoNation, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -17.37,
+        "mc_bn": 5.4,
+        "kategorie": null,
+        "r1": -0.78,
+        "r4": -3.9,
+        "r12": null,
+        "b4": 0.2,
+        "dist": 0.17
+       }
+      ],
+      "text": "Z 10 podobných případů (sektor, velikost propadu, barva a velikost firmy) se po 4 týdnech vrátily nahoru jen 2, průměr po 4 týdnech je -5,7 % a rozptyl je velký (od -39,4 % u ZIM po +18,9 % u Amentum). Případů je málo a několik z nich má odlišné pozadí, takže tyto čísla nelze brát jako spolehlivý vzorec pro Macy's, o jejíž budoucí vývoj podklady nic neříkají.",
+      "ai": "ok"
+     }
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "SMMT",
+     "name": "Summit Therapeutics Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 173.28,
+     "price_at_pick": 29.05,
+     "currency": "USD",
+     "market_cap_usd": 23233141208,
+     "duvod": "Hlavní příčinou růstu jsou pozitivní topline výsledky Phase III studie HARMONi-3, kde ivonescimab v kombinaci s chemoterapií prokázal statisticky významný benefit v přežití bez progrese oproti standardní léčbě, a v případě srovnání s Keytrudou podle titulků i lepší výsledek. Akcii dále podpořil upgrade od Wolfe Research a následné pozitivní zpravodajství, přičemž zprávy zmiňují i obrat v pohledu na data z Asie a západních zemí.",
+     "zdroje": [
+      "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-smmt-shares-jumped-151521832.html",
+      "https://www.tikr.com/blog/summit-therapeutics-soars-13-on-wolfe-upgrade-after-lung-cancer-drug-beats-keytruda?ref=yahoofinance&tlnk=yf-261202-cw2hwx4c",
+      "https://finance.yahoo.com/markets/stocks/articles/summit-therapeutics-smmt-winning-streak-085608107.html",
+      "https://www.fool.com/investing/2026/12/01/summit-therapeutics-stock-skyrockets-after-its-lung-cancer-drug-outperforms-keytruda/"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 29.05
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "zpravy_firmy",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "QNT",
+     "name": "Quantinuum Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 51.44,
+     "price_at_pick": 51.52,
+     "currency": "USD",
+     "market_cap_usd": 2347023245,
+     "duvod": "Akcie Quantinuum vzrostly hlavně kvůli širšímu rallye kvantových titulů, které se rozběhlo po varování americké NSA před hrozbou pro šifrování a výzvě k rychlému přechodu na post-kvantovou kryptografii. Zprávy zmiňují, že se k tomu přidaly velké technologické firmy, zatímco samotná firma Quantinuum v podkladech neoznámila žádné vlastní hospodářské výsledky ani zakázku.",
+     "zdroje": [
+      "https://www.tikr.com/blog/quantinuum-soars-11-as-big-tech-backs-post-quantum-push-after-nsa-warns-of-a-significant-threat?ref=yahoofinance&tlnk=yf-261203-rgcrfvwf",
+      "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-j6vq4j63",
+      "https://www.barrons.com/articles/quantum-stocks-encryption-threat-ec023c21?siteid=yhoof2&yptr=yahoo",
+      "https://www.fool.com/coverage/market-movers/2026/12/04/why-quantinuum-stock-surged-65-this-week/"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 51.52
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "odvetvi_trh",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "LSCC",
+     "name": "Lattice Semiconductor Corporation",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 39.0,
+     "price_at_pick": 144.03,
+     "currency": "USD",
+     "market_cap_usd": 20484766101,
+     "duvod": "Akcie vzrostla hlavně po zprávě o varování NSA ohledně šifrování, kvůli kterému se zvýšil zájem o kyberbezpečnost; Lattice už prodává čipy postavené na post-kvantovém standardu NSA, což by nucená modernizace šifrování mohla využít. Podpůrně zmiňované jsou i nedávné výsledky za třetí čtvrtletí převyšující odhady a dokončené převzetí AMI.",
+     "zdroje": [
+      "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-j6vq4j63",
+      "https://www.barrons.com/articles/lattice-semiconductor-stock-chips-ai-data-centers-0c9a904b?siteid=yhoof2&yptr=yahoo",
+      "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d",
+      "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 144.03
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "zpravy_firmy",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ATEX",
+     "name": "Anterix Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Communication Services",
+     "change_pct": 37.52,
+     "price_at_pick": 115.06,
+     "currency": "USD",
+     "market_cap_usd": 2263430356,
+     "duvod": "Akcie vzrostla hlavně kvůli zprávě agentury Bloomberg, že SpaceX zvažuje využití 900 MHz spektra, které Anterix vlastní, a kvůli tomu, že firma uvedla, že jedná s relevantními stranami. Podklady neobsahují žádnou nabídku ani potvrzenou transakci, takže jde o spekulaci o možném převzetí nebo prodeji spektra.",
+     "zdroje": [
+      "https://247wallst.com/investing/2026/11/28/anterix-and-nextnav-stocks-soar-as-spacex-goes-spectrum-shopping/",
+      "https://stocktwits.com/news-articles/markets/equity/atex-stock-jumps-after-space-x-reportedly-eyes-900-m-hz-spectrum-for-direct-to-device-expansion-alternative-target-nn-climbs-double-digits/cNb6G6ER9VO",
+      "https://finance.yahoo.com/markets/stocks/articles/anterix-atex-stock-9-7-171515553.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 115.06
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "prevzeti",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ANT",
+     "name": "Anthropic, PBC",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 37.14,
+     "price_at_pick": 126.0,
+     "currency": "USD",
+     "market_cap_usd": 1684196926524,
+     "duvod": "Ze zpráv nevyplývá jednoznačná příčina růstu akcie ANT o 37,1 % za týden; podklady neobsahují hospodářské výsledky ani oznámení převzetí. Nejvýraznější zmiňovanou událostí je zařazení Anthropic do indexu Nasdaq-100 od 21. prosince, které je ale v článcích popsáno pouze jako fakt bez přímého vysvětlení cenového pohybu.",
+     "zdroje": [
+      "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
+      "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 126.0
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "NLST",
+     "name": "Netlist, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 35.82,
+     "price_at_pick": 5.65,
+     "currency": "USD",
+     "market_cap_usd": 2192435015,
+     "duvod": "Hlavním spouštěčem růstu byla zpráva, že akcie získala schválení k přijetí na Nasdaq Global Select Market a obchodování na Nasdaq má začít 2. prosince, tedy po dřívějším obchodování mimo hlavní burzu. Zprávy zmiňují také rostoucí tržby z licencování a poptávku po AI paměťových řešeních, ale konkrétní čísla o výsledcích v podkladech nejsou.",
+     "zdroje": [
+      "https://investorshub.advfn.com/market-news/article/40916/netlist-secures-nasdaq-global-select-market-listing-approval-with-trading-expected-to-begin-december-2",
+      "https://stocktwits.com/news-articles/markets/equity/nlst-stock-sees-biggest-single-day-gain-since-august-on-nasdaq-return-after-8-years-ceo-sees-next-phase-of-growth/cNR4j2gR982",
+      "https://stocktwits.com/news-articles/markets/equity/nlst-stock-netlist-nasdaq-return-sparks-bullish-turn-among-retail-traders/cNP62XLR9od",
+      "https://finance.yahoo.com/markets/stocks/articles/netlist-secures-nasdaq-listing-does-124000540.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 5.65
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "zpravy_firmy",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "SLS",
+     "name": "SELLAS Life Sciences Group, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 32.36,
+     "price_at_pick": 18.08,
+     "currency": "USD",
+     "market_cap_usd": 3925681130,
+     "duvod": "Růst akcie SLS je podle zpráv spojen s klinickým úspěchem: Phase 3 studie REGAL s přípravkem galinpepimut-S splnila primární cíl celkového přežití u pacientů s akutní myeloidní leukemií (zpráva z 27. 11.). Zprávy dále zmiňují očekávání kolem dalšího vývoje a spekulace o převzetí (buyout buzz), ale žádná zpráva neuvádí konkrétní nabídku na odkup.",
+     "zdroje": [
+      "https://finance.yahoo.com/healthcare/articles/sellas-life-sciences-group-sls-231424591.html",
+      "https://stocktwits.com/news-articles/markets/equity/sls-stock-leukemia-vaccine-win-sellas-ceo-ring-nasdaq-bell-buyout-buzz/cNR4P9fR9nC",
+      "https://finance.yahoo.com/healthcare/articles/sellas-life-sciences-sls-climbs-020205192.html"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 18.08
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "zpravy_firmy",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BE",
+     "name": "Bloom Energy Corporation",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Energy",
+     "change_pct": 32.2,
+     "price_at_pick": 215.51,
+     "currency": "USD",
+     "market_cap_usd": 63716971422,
+     "duvod": "Růst akcie Bloom Energy (BE) je podle zpráv spojen se silnou poptávkou po jejích palivových článcích pro datová centra, kterou naznačuje soubor SpaceX (povolení zmiňuje velkou poptávku po palivových článcích Bloom). Zprávy také zmiňují rostoucí prodeje zařízení a zlepšující se marže a zásadnější čísla o výsledcích v podkladech nejsou, takže přesnou spouštěcí událost nelze jednoznačně potvrdit.",
+     "zdroje": [
+      "https://www.fool.com/investing/2026/12/04/bloom-energy-has-the-demand-can-it-build-fast-enough-spacex/",
+      "https://finance.yahoo.com/markets/stocks/articles/buy-growth-accelerates-despite-premium-160800769.html",
+      "https://finance.yahoo.com/markets/stocks/articles/gains-14-5-week-power-152500519.html",
+      "https://www.barrons.com/articles/bloom-diamondback-energy-stock-data-centers-ai-9743caff?siteid=yhoof2&yptr=yahoo"
+     ],
+     "ai": "ok",
+     "history": [
+      {
+       "date": "2026-12-04",
+       "price": 215.51
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "zpravy_firmy",
+     "bench": "SPY"
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "losers": [
@@ -28,10 +1816,18 @@
       {
        "date": "2026-11-27",
        "price": 32.1
+      },
+      {
+       "date": "2026-12-04",
+       "price": 31.3
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -2.49
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -195,8 +1991,8 @@
         "dist": 1.03
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů (sektor, velikost propadu, barva a velikost firmy) se po 4 týdnech vrátilo nahoru 5, průměr činil +0,4 % a rozptyl je velký, od -7,8 % (B&G Foods) po +12,0 % (Celsius). Případů je málo a jen část z nich je podobná i důvodem propadu, takže z těchto čísel nelze odvodit žádný závěr pro CENTA.",
+      "ai": "ok"
      }
     },
     {
@@ -216,10 +2012,18 @@
       {
        "date": "2026-11-27",
        "price": 10.72
+      },
+      {
+       "date": "2026-12-04",
+       "price": 13.25
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 23.6
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -383,8 +2187,8 @@
         "dist": 0.21
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů (sektor, velikost propadu, barva a velikost firmy) se po 4 týdnech cena vrátila nahoru v 6 případech, průměr činil +2.5 % a rozptyl výnosů je velmi široký (od -35.7 % u Akso Health po +23.8 % u Kohl's). Vzorek je malý, výběr je jen částečný a u CHA nejsou k dispozici zprávy o důvodu propadu, takže z těchto čísel nelze odvodit, jak bude vývoj pokračovat.",
+      "ai": "ok"
      }
     },
     {
@@ -406,10 +2210,18 @@
       {
        "date": "2026-11-27",
        "price": 8.23
+      },
+      {
+       "date": "2026-12-04",
+       "price": 8.39
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 1.94
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -573,8 +2385,8 @@
         "dist": 0.14
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů se po 4 týdnech akcie vrátila nahoru v 6 případech, ale průměrný výnos byl jen +0.2 % a rozptyl je velký (od -30 % do +28 %), takže výsledky jsou velmi nejednotné. Případů je málo a jsou podobné jen částečně (jiné roky, firmy i důvody propadu), a podklady neuvádějí, co u nich propad způsobilo, proto z nich nelze vyvozovat žádný závěr o aktuální akcii PLBL.",
+      "ai": "ok"
      }
     },
     {
@@ -596,10 +2408,18 @@
       {
        "date": "2026-11-27",
        "price": 174.1
+      },
+      {
+       "date": "2026-12-04",
+       "price": 173.1
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -0.57
+     },
+     "bench_returns": {
+      "1w": 1.98
+     },
      "verdict": "ceka",
      "kategorie": "cervena",
      "bench": "^STOXX",
@@ -763,8 +2583,8 @@
         "dist": 0.56
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů (sektor Industrials, podobný propad, velikost firmy) skončilo 6 po 4 týdnech nahoře, průměrný výnos byl +7.1 %, ale rozptyl je velký: od -3.2 % až po +25.8 % (medián a mediány jednotlivých horizontů v podkladech nejsou, takže jde jen o orientační přehled). Vzorek je malý a případy jsou podobné jen částečně, protože se liší důvod propadu i časové období, proto nelze výsledky z minulosti přenášet na Rockwool.",
+      "ai": "ok"
      }
     },
     {
@@ -791,10 +2611,18 @@
       {
        "date": "2026-11-27",
        "price": 46.5
+      },
+      {
+       "date": "2026-12-04",
+       "price": 48.07
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 3.38
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "kategorie": "cervena",
      "bench": "SPY",
@@ -958,8 +2786,8 @@
         "dist": 0.24
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů z technologického sektoru (propad přibližně 13.5–14.9 %, kapitalizace 9–16 mld. USD) se po 4 týdnech vrátilo nahoru 5×, průměrný výnos po 4 týdnech byl -3.9 % a rozptyl je velmi široký (od -31.4 % u SoundHound AI po +14.6 % u Full Truck Alliance). Jde o malý vzorek a podobnost je jen částečná, protože u některých případů se lišily důvody propadu a nelze z nich vyvozovat obecný závěr pro Nutanix.",
+      "ai": "ok"
      }
     },
     {
@@ -983,10 +2811,18 @@
       {
        "date": "2026-11-27",
        "price": 180.42
+      },
+      {
+       "date": "2026-12-04",
+       "price": 188.18
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 4.3
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -1150,8 +2986,8 @@
         "dist": 0.29
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů z Industrials (propad 11–13 %, podobná velikost firmy) se po 4 týdnech cena vrátila nahoru v 6 případech, průměr činil +4.9 %, ale rozptyl je velký (od -10.4 % u W.W. Grainger po +42.6 % u NIO), takže průměr je tažen několika silnými výsledky a výsledky jsou značně nejednotné. Případů je málo, nejde o reprezentativní vzorek a podobnost je jen částečná, protože podklady neobsahují přesný důvod propadů a nezachycují, zda šlo o stejný typ zpráv jako u Dycom.",
+      "ai": "ok"
      }
     },
     {
@@ -1174,10 +3010,18 @@
       {
        "date": "2026-11-27",
        "price": 53.44
+      },
+      {
+       "date": "2026-12-04",
+       "price": 56.38
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 5.5
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -1341,8 +3185,8 @@
         "dist": 0.28
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů z let 2017–2019 se po 4 týdnech vrátilo nahoru 7×, průměrný výnos byl +8,8 %, ale rozptyl je velký: od -12,6 % (Baytex 2017-01-13) po +59,3 % (Bloom Energy 2019-02-01), a průměr po 1 týdnu byl -0,9 %. Případů je málo a jsou si podobné jen částečně (výběr podle sektoru, velikosti propadu, barvy a velikosti firmy), takže z nich nelze vyvodit žádný závěr pro Delek US Holdings, u níž důvod propadu z podkladů nevyplývá.",
+      "ai": "ok"
      }
     },
     {
@@ -1367,10 +3211,18 @@
       {
        "date": "2026-11-27",
        "price": 32.67
+      },
+      {
+       "date": "2026-12-04",
+       "price": 32.07
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -1.84
+     },
+     "bench_returns": {
+      "1w": 1.98
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "^STOXX",
@@ -1534,8 +3386,8 @@
         "dist": 1.3
        }
       ],
-      "text": null,
-      "ai": "neprobehlo"
+      "text": "Z 10 podobných případů (sektor, velikost propadu, barva a velikost firmy) se po 4 týdnech vrátilo nahoru 6×, průměr po 4 týdnech byl +1.0 % a po 12 týdnech -3.1 %, přičemž výsledky jsou velmi rozptýlené od -26.6 % (Riot Platforms) po +17.1 % (Charles Schwab) a 4týdenní výnosy se pohybují od zhruba -27 % do +17 %. Vzorek je malý a jednotlivé případy jsou si podobné jen částečně (liší se obdobím, velikostí firem i důvody propadů), a důvod aktuálního propadu Commerzbank z podkladů nevyplývá.",
+      "ai": "ok"
      }
     }
    ],
@@ -1562,10 +3414,18 @@
       {
        "date": "2026-11-27",
        "price": 175.53
+      },
+      {
+       "date": "2026-12-04",
+       "price": 172.34
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -1.82
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "vysledky",
      "bench": "SPY"
@@ -1592,10 +3452,18 @@
       {
        "date": "2026-11-27",
        "price": 36.87
+      },
+      {
+       "date": "2026-12-04",
+       "price": 36.59
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -0.76
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "odvetvi_trh",
      "bench": "SPY"
@@ -1622,10 +3490,18 @@
       {
        "date": "2026-11-27",
        "price": 34.26
+      },
+      {
+       "date": "2026-12-04",
+       "price": 35.04
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 2.28
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "odvetvi_trh",
      "bench": "SPY"
@@ -1651,10 +3527,18 @@
       {
        "date": "2026-11-27",
        "price": 184.43
+      },
+      {
+       "date": "2026-12-04",
+       "price": 184.17
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -0.14
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "vysledky",
      "bench": "SPY"
@@ -1682,10 +3566,18 @@
       {
        "date": "2026-11-27",
        "price": 35.64
+      },
+      {
+       "date": "2026-12-04",
+       "price": 39.99
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 12.21
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "zpravy_firmy",
      "bench": "SPY"
@@ -1710,10 +3602,18 @@
       {
        "date": "2026-11-27",
        "price": 70.93
+      },
+      {
+       "date": "2026-12-04",
+       "price": 74.95
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 5.67
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -1738,10 +3638,18 @@
       {
        "date": "2026-11-27",
        "price": 22.84
+      },
+      {
+       "date": "2026-12-04",
+       "price": 23.24
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 1.75
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -1766,10 +3674,18 @@
       {
        "date": "2026-11-27",
        "price": 24.14
+      },
+      {
+       "date": "2026-12-04",
+       "price": 25.3
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 4.81
+     },
+     "bench_returns": {
+      "1w": -0.03
+     },
      "verdict": "ceka",
      "typ": "odvetvi_trh",
      "bench": "SPY"
@@ -1800,13 +3716,19 @@
       {
        "date": "2026-11-27",
        "price": 18.88
+      },
+      {
+       "date": "2026-12-04",
+       "price": 19.41
       }
      ],
      "returns": {
-      "1w": 7.33
+      "1w": 7.33,
+      "2w": 10.35
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -1925,13 +3847,19 @@
       {
        "date": "2026-11-27",
        "price": 38.05
+      },
+      {
+       "date": "2026-12-04",
+       "price": 37.12
       }
      ],
      "returns": {
-      "1w": 3.88
+      "1w": 3.88,
+      "2w": 1.34
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -2121,13 +4049,19 @@
       {
        "date": "2026-11-27",
        "price": 13.61
+      },
+      {
+       "date": "2026-12-04",
+       "price": 14.48
       }
      ],
      "returns": {
-      "1w": 15.14
+      "1w": 15.14,
+      "2w": 22.5
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -2317,13 +4251,19 @@
       {
        "date": "2026-11-27",
        "price": 40.9
+      },
+      {
+       "date": "2026-12-04",
+       "price": 39.25
       }
      ],
      "returns": {
-      "1w": 24.2
+      "1w": 24.2,
+      "2w": 19.19
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -2515,13 +4455,19 @@
       {
        "date": "2026-11-27",
        "price": 13.49
+      },
+      {
+       "date": "2026-12-04",
+       "price": 12.63
       }
      ],
      "returns": {
-      "1w": 1.2
+      "1w": 1.2,
+      "2w": -5.25
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -2711,13 +4657,19 @@
       {
        "date": "2026-11-27",
        "price": 7.58
+      },
+      {
+       "date": "2026-12-04",
+       "price": 9.51
       }
      ],
      "returns": {
-      "1w": 16.26
+      "1w": 16.26,
+      "2w": 45.86
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -2910,13 +4862,19 @@
       {
        "date": "2026-11-27",
        "price": 6.38
+      },
+      {
+       "date": "2026-12-04",
+       "price": 6.59
       }
      ],
      "returns": {
-      "1w": 21.06
+      "1w": 21.06,
+      "2w": 25.05
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -3106,13 +5064,19 @@
       {
        "date": "2026-11-27",
        "price": 81.62
+      },
+      {
+       "date": "2026-12-04",
+       "price": 64.4
       }
      ],
      "returns": {
-      "1w": 4.91
+      "1w": 4.91,
+      "2w": -17.22
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -3307,13 +5271,19 @@
       {
        "date": "2026-11-27",
        "price": 13.66
+      },
+      {
+       "date": "2026-12-04",
+       "price": 18.08
       }
      ],
      "returns": {
-      "1w": 0.0
+      "1w": 0.0,
+      "2w": 32.36
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "vysledky",
@@ -3340,13 +5310,19 @@
       {
        "date": "2026-11-27",
        "price": 8.23
+      },
+      {
+       "date": "2026-12-04",
+       "price": 8.39
       }
      ],
      "returns": {
-      "1w": -15.5
+      "1w": -15.5,
+      "2w": -13.86
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "nejasne",
@@ -3373,13 +5349,19 @@
       {
        "date": "2026-11-27",
        "price": 10.79
+      },
+      {
+       "date": "2026-12-04",
+       "price": 10.41
       }
      ],
      "returns": {
-      "1w": -2.53
+      "1w": -2.53,
+      "2w": -5.96
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "nejasne",
@@ -3406,13 +5388,19 @@
       {
        "date": "2026-11-27",
        "price": 170.44
+      },
+      {
+       "date": "2026-12-04",
+       "price": 170.5
       }
      ],
      "returns": {
-      "1w": 20.6
+      "1w": 20.6,
+      "2w": 20.64
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "nejasne",
@@ -3445,13 +5433,19 @@
       {
        "date": "2026-11-27",
        "price": 61.73
+      },
+      {
+       "date": "2026-12-04",
+       "price": 61.99
       }
      ],
      "returns": {
-      "1w": 0.47
+      "1w": 0.47,
+      "2w": 0.9
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "prevzeti",
@@ -3483,13 +5477,19 @@
       {
        "date": "2026-11-27",
        "price": 84.19
+      },
+      {
+       "date": "2026-12-04",
+       "price": 86.14
       }
      ],
      "returns": {
-      "1w": 7.04
+      "1w": 7.04,
+      "2w": 9.52
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "vysledky",
@@ -3518,13 +5518,19 @@
       {
        "date": "2026-11-27",
        "price": 53.63
+      },
+      {
+       "date": "2026-12-04",
+       "price": 54.55
       }
      ],
      "returns": {
-      "1w": 11.43
+      "1w": 11.43,
+      "2w": 13.34
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "nejasne",
@@ -3551,13 +5557,19 @@
       {
        "date": "2026-11-27",
        "price": 63.2
+      },
+      {
+       "date": "2026-12-04",
+       "price": 63.52
       }
      ],
      "returns": {
-      "1w": -2.95
+      "1w": -2.95,
+      "2w": -2.46
      },
      "bench_returns": {
-      "1w": 5.58
+      "1w": 5.58,
+      "2w": 5.55
      },
      "verdict": "ceka",
      "typ": "nejasne",
@@ -3593,6 +5605,10 @@
       {
        "date": "2026-11-27",
        "price": 5.6
+      },
+      {
+       "date": "2026-12-04",
+       "price": 5.38
       }
      ],
      "returns": {
@@ -3795,6 +5811,10 @@
       {
        "date": "2026-11-27",
        "price": 15.24
+      },
+      {
+       "date": "2026-12-04",
+       "price": 13.91
       }
      ],
      "returns": {
@@ -3997,6 +6017,10 @@
       {
        "date": "2026-11-27",
        "price": 29.16
+      },
+      {
+       "date": "2026-12-04",
+       "price": 30.35
       }
      ],
      "returns": {
@@ -4199,6 +6223,10 @@
       {
        "date": "2026-11-27",
        "price": 18.11
+      },
+      {
+       "date": "2026-12-04",
+       "price": 19.275
       }
      ],
      "returns": {
@@ -4401,6 +6429,10 @@
       {
        "date": "2026-11-27",
        "price": 15.0
+      },
+      {
+       "date": "2026-12-04",
+       "price": 14.87
       }
      ],
      "returns": {
@@ -4603,6 +6635,10 @@
       {
        "date": "2026-11-27",
        "price": 8.26
+      },
+      {
+       "date": "2026-12-04",
+       "price": 8.17
       }
      ],
      "returns": {
@@ -4805,6 +6841,10 @@
       {
        "date": "2026-11-27",
        "price": 8.53
+      },
+      {
+       "date": "2026-12-04",
+       "price": 10.675
       }
      ],
      "returns": {
@@ -5007,6 +7047,10 @@
       {
        "date": "2026-11-27",
        "price": 49.95
+      },
+      {
+       "date": "2026-12-04",
+       "price": 52.0
       }
      ],
      "returns": {
@@ -5211,6 +7255,10 @@
       {
        "date": "2026-11-27",
        "price": 140.85
+      },
+      {
+       "date": "2026-12-04",
+       "price": 142.59
       }
      ],
      "returns": {
@@ -5250,6 +7298,10 @@
       {
        "date": "2026-11-27",
        "price": 75.9
+      },
+      {
+       "date": "2026-12-04",
+       "price": 78.44
       }
      ],
      "returns": {
@@ -5289,6 +7341,10 @@
       {
        "date": "2026-11-27",
        "price": 8.23
+      },
+      {
+       "date": "2026-12-04",
+       "price": 8.39
       }
      ],
      "returns": {
@@ -5328,6 +7384,10 @@
       {
        "date": "2026-11-27",
        "price": 26.14
+      },
+      {
+       "date": "2026-12-04",
+       "price": 24.27
       }
      ],
      "returns": {
@@ -5367,6 +7427,10 @@
       {
        "date": "2026-11-27",
        "price": 57.61
+      },
+      {
+       "date": "2026-12-04",
+       "price": 61.45
       }
      ],
      "returns": {
@@ -5406,6 +7470,10 @@
       {
        "date": "2026-11-27",
        "price": 17.3
+      },
+      {
+       "date": "2026-12-04",
+       "price": 16.94
       }
      ],
      "returns": {
@@ -5445,6 +7513,10 @@
       {
        "date": "2026-11-27",
        "price": 10.24
+      },
+      {
+       "date": "2026-12-04",
+       "price": 12.43
       }
      ],
      "returns": {
@@ -5484,6 +7556,10 @@
       {
        "date": "2026-11-27",
        "price": 34.81
+      },
+      {
+       "date": "2026-12-04",
+       "price": 35.06
       }
      ],
      "returns": {
@@ -5532,17 +7608,23 @@
       {
        "date": "2026-11-27",
        "price": 5.59
+      },
+      {
+       "date": "2026-12-04",
+       "price": 5.62
       }
      ],
      "returns": {
       "1w": -1.19,
-      "2w": -5.35
+      "2w": -5.35,
+      "4w": -16.49
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -5678,17 +7760,23 @@
       {
        "date": "2026-11-27",
        "price": 514.63
+      },
+      {
+       "date": "2026-12-04",
+       "price": 577.87
       }
      ],
      "returns": {
       "1w": 10.77,
-      "2w": -14.49
+      "2w": -14.49,
+      "4w": 7.29
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -5884,17 +7972,23 @@
       {
        "date": "2026-11-27",
        "price": 30.45
+      },
+      {
+       "date": "2026-12-04",
+       "price": 31.57
       }
      ],
      "returns": {
       "1w": 7.34,
-      "2w": -13.85
+      "2w": -13.85,
+      "4w": -17.2
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -6090,17 +8184,23 @@
       {
        "date": "2026-11-27",
        "price": 43.62
+      },
+      {
+       "date": "2026-12-04",
+       "price": 44.73
       }
      ],
      "returns": {
       "1w": 6.41,
-      "2w": -2.16
+      "2w": -2.16,
+      "4w": 6.27
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -6296,17 +8396,23 @@
       {
        "date": "2026-11-27",
        "price": 8.864
+      },
+      {
+       "date": "2026-12-04",
+       "price": 9.5
       }
      ],
      "returns": {
       "1w": -5.18,
-      "2w": -21.79
+      "2w": -21.79,
+      "4w": -11.34
      },
      "bench_returns": {
       "1w": 2.44,
-      "2w": -3.5
+      "2w": -3.5,
+      "4w": 1.28
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "kategorie": null,
      "bench": "^STOXX",
      "podobne": {
@@ -6502,17 +8608,23 @@
       {
        "date": "2026-11-27",
        "price": 16.53
+      },
+      {
+       "date": "2026-12-04",
+       "price": 19.85
       }
      ],
      "returns": {
       "1w": 4.86,
-      "2w": -5.93
+      "2w": -5.93,
+      "4w": 25.24
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -6708,17 +8820,23 @@
       {
        "date": "2026-11-27",
        "price": 14.92
+      },
+      {
+       "date": "2026-12-04",
+       "price": 14.0
       }
      ],
      "returns": {
       "1w": 16.43,
-      "2w": 15.33
+      "2w": 15.33,
+      "4w": 3.17
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -6914,17 +9032,23 @@
       {
        "date": "2026-11-27",
        "price": 36.37
+      },
+      {
+       "date": "2026-12-04",
+       "price": 36.7
       }
      ],
      "returns": {
       "1w": 7.61,
-      "2w": -21.37
+      "2w": -21.37,
+      "4w": -5.61
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "kategorie": null,
      "bench": "SPY",
      "podobne": {
@@ -7122,17 +9246,23 @@
       {
        "date": "2026-11-27",
        "price": 399.21
+      },
+      {
+       "date": "2026-12-04",
+       "price": 387.49
       }
      ],
      "returns": {
       "1w": 4.57,
-      "2w": -10.97
+      "2w": -10.97,
+      "4w": -0.95
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "typ": null,
      "bench": "SPY"
     },
@@ -7165,17 +9295,23 @@
       {
        "date": "2026-11-27",
        "price": 16.45
+      },
+      {
+       "date": "2026-12-04",
+       "price": 16.62
       }
      ],
      "returns": {
       "1w": 2.89,
-      "2w": -12.83
+      "2w": -12.83,
+      "4w": -3.93
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": null,
      "bench": "SPY"
     },
@@ -7208,17 +9344,23 @@
       {
        "date": "2026-11-27",
        "price": 17.93
+      },
+      {
+       "date": "2026-12-04",
+       "price": 18.94
       }
      ],
      "returns": {
       "1w": 9.61,
-      "2w": 11.64
+      "2w": 11.64,
+      "4w": 24.61
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "typ": null,
      "bench": "SPY"
     },
@@ -7251,17 +9393,23 @@
       {
        "date": "2026-11-27",
        "price": 50.3
+      },
+      {
+       "date": "2026-12-04",
+       "price": 50.02
       }
      ],
      "returns": {
       "1w": 2.56,
-      "2w": -13.09
+      "2w": -13.09,
+      "4w": -2.85
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": null,
      "bench": "SPY"
     },
@@ -7294,17 +9442,23 @@
       {
        "date": "2026-11-27",
        "price": 61.37
+      },
+      {
+       "date": "2026-12-04",
+       "price": 63.04
       }
      ],
      "returns": {
       "1w": 4.28,
-      "2w": 5.31
+      "2w": 5.31,
+      "4w": 15.42
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "typ": null,
      "bench": "SPY"
     },
@@ -7337,17 +9491,23 @@
       {
        "date": "2026-11-27",
        "price": 17.16
+      },
+      {
+       "date": "2026-12-04",
+       "price": 18.27
       }
      ],
      "returns": {
       "1w": -13.97,
-      "2w": -36.84
+      "2w": -36.84,
+      "4w": -32.63
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": null,
      "bench": "SPY"
     },
@@ -7380,17 +9540,23 @@
       {
        "date": "2026-11-27",
        "price": 96.18
+      },
+      {
+       "date": "2026-12-04",
+       "price": 98.37
       }
      ],
      "returns": {
       "1w": 3.56,
-      "2w": -3.39
+      "2w": -3.39,
+      "4w": 11.48
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "typ": null,
      "bench": "SPY"
     },
@@ -7423,17 +9589,23 @@
       {
        "date": "2026-11-27",
        "price": 6.97
+      },
+      {
+       "date": "2026-12-04",
+       "price": 7.1
       }
      ],
      "returns": {
       "1w": -13.53,
-      "2w": -33.87
+      "2w": -33.87,
+      "4w": -28.86
      },
      "bench_returns": {
       "1w": 2.59,
-      "2w": -6.19
+      "2w": -6.19,
+      "4w": -0.98
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": null,
      "bench": "SPY"
     }
@@ -7475,6 +9647,10 @@
       {
        "date": "2026-11-27",
        "price": 16.99
+      },
+      {
+       "date": "2026-12-04",
+       "price": 15.77
       }
      ],
      "returns": {
@@ -7687,6 +9863,10 @@
       {
        "date": "2026-11-27",
        "price": 7.12
+      },
+      {
+       "date": "2026-12-04",
+       "price": 7.16
       }
      ],
      "returns": {
@@ -7899,6 +10079,10 @@
       {
        "date": "2026-11-27",
        "price": 2.8
+      },
+      {
+       "date": "2026-12-04",
+       "price": 2.5
       }
      ],
      "returns": {
@@ -8111,6 +10295,10 @@
       {
        "date": "2026-11-27",
        "price": 93.83
+      },
+      {
+       "date": "2026-12-04",
+       "price": 97.39
       }
      ],
      "returns": {
@@ -8323,6 +10511,10 @@
       {
        "date": "2026-11-27",
        "price": 92.8
+      },
+      {
+       "date": "2026-12-04",
+       "price": 84.46
       }
      ],
      "returns": {
@@ -8535,6 +10727,10 @@
       {
        "date": "2026-11-27",
        "price": 8.27
+      },
+      {
+       "date": "2026-12-04",
+       "price": 7.86
       }
      ],
      "returns": {
@@ -8747,6 +10943,10 @@
       {
        "date": "2026-11-27",
        "price": 5.41
+      },
+      {
+       "date": "2026-12-04",
+       "price": 5.05
       }
      ],
      "returns": {
@@ -8959,6 +11159,10 @@
       {
        "date": "2026-11-27",
        "price": 162.7
+      },
+      {
+       "date": "2026-12-04",
+       "price": 176.68
       }
      ],
      "returns": {
@@ -9173,6 +11377,10 @@
       {
        "date": "2026-11-27",
        "price": 3910.0
+      },
+      {
+       "date": "2026-12-04",
+       "price": 4134.0
       }
      ],
      "returns": {
@@ -9222,6 +11430,10 @@
       {
        "date": "2026-11-27",
        "price": 26.75
+      },
+      {
+       "date": "2026-12-04",
+       "price": 26.46
       }
      ],
      "returns": {
@@ -9271,6 +11483,10 @@
       {
        "date": "2026-11-27",
        "price": 9.95
+      },
+      {
+       "date": "2026-12-04",
+       "price": 9.93
       }
      ],
      "returns": {
@@ -9320,6 +11536,10 @@
       {
        "date": "2026-11-27",
        "price": 264.06
+      },
+      {
+       "date": "2026-12-04",
+       "price": 266.37
       }
      ],
      "returns": {
@@ -9369,6 +11589,10 @@
       {
        "date": "2026-11-27",
        "price": 60.62
+      },
+      {
+       "date": "2026-12-04",
+       "price": 63.27
       }
      ],
      "returns": {
@@ -9418,6 +11642,10 @@
       {
        "date": "2026-11-27",
        "price": 144.96
+      },
+      {
+       "date": "2026-12-04",
+       "price": 152.67
       }
      ],
      "returns": {
@@ -9467,6 +11695,10 @@
       {
        "date": "2026-11-27",
        "price": 8.67
+      },
+      {
+       "date": "2026-12-04",
+       "price": 9.26
       }
      ],
      "returns": {
@@ -9516,6 +11748,10 @@
       {
        "date": "2026-11-27",
        "price": 16.69
+      },
+      {
+       "date": "2026-12-04",
+       "price": 17.07
       }
      ],
      "returns": {
@@ -9574,6 +11810,10 @@
       {
        "date": "2026-11-27",
        "price": 264.14
+      },
+      {
+       "date": "2026-12-04",
+       "price": 305.38
       }
      ],
      "returns": {
@@ -9790,6 +12030,10 @@
       {
        "date": "2026-11-27",
        "price": 19.66
+      },
+      {
+       "date": "2026-12-04",
+       "price": 21.9
       }
      ],
      "returns": {
@@ -10006,6 +12250,10 @@
       {
        "date": "2026-11-27",
        "price": 66.38
+      },
+      {
+       "date": "2026-12-04",
+       "price": 74.05
       }
      ],
      "returns": {
@@ -10222,6 +12470,10 @@
       {
        "date": "2026-11-27",
        "price": 19.86
+      },
+      {
+       "date": "2026-12-04",
+       "price": 19.24
       }
      ],
      "returns": {
@@ -10438,6 +12690,10 @@
       {
        "date": "2026-11-27",
        "price": 69.11
+      },
+      {
+       "date": "2026-12-04",
+       "price": 69.02
       }
      ],
      "returns": {
@@ -10654,6 +12910,10 @@
       {
        "date": "2026-11-27",
        "price": 105.0
+      },
+      {
+       "date": "2026-12-04",
+       "price": 111.6
       }
      ],
      "returns": {
@@ -10870,6 +13130,10 @@
       {
        "date": "2026-11-27",
        "price": 4.98
+      },
+      {
+       "date": "2026-12-04",
+       "price": 5.31
       }
      ],
      "returns": {
@@ -11086,6 +13350,10 @@
       {
        "date": "2026-11-27",
        "price": 179.47
+      },
+      {
+       "date": "2026-12-04",
+       "price": 179.99
       }
      ],
      "returns": {
@@ -11304,6 +13572,10 @@
       {
        "date": "2026-11-27",
        "price": 46.51
+      },
+      {
+       "date": "2026-12-04",
+       "price": 46.59
       }
      ],
      "returns": {
@@ -11357,6 +13629,10 @@
       {
        "date": "2026-11-27",
        "price": 37.83
+      },
+      {
+       "date": "2026-12-04",
+       "price": 37.27
       }
      ],
      "returns": {
@@ -11410,6 +13686,10 @@
       {
        "date": "2026-11-27",
        "price": 289.5
+      },
+      {
+       "date": "2026-12-04",
+       "price": 303.0
       }
      ],
      "returns": {
@@ -11463,6 +13743,10 @@
       {
        "date": "2026-11-27",
        "price": 89.95
+      },
+      {
+       "date": "2026-12-04",
+       "price": 86.77
       }
      ],
      "returns": {
@@ -11516,6 +13800,10 @@
       {
        "date": "2026-11-27",
        "price": 14.96
+      },
+      {
+       "date": "2026-12-04",
+       "price": 14.42
       }
      ],
      "returns": {
@@ -11569,6 +13857,10 @@
       {
        "date": "2026-11-27",
        "price": 28.5
+      },
+      {
+       "date": "2026-12-04",
+       "price": 36.91
       }
      ],
      "returns": {
@@ -11622,6 +13914,10 @@
       {
        "date": "2026-11-27",
        "price": 130.38
+      },
+      {
+       "date": "2026-12-04",
+       "price": 134.98
       }
      ],
      "returns": {
@@ -11675,6 +13971,10 @@
       {
        "date": "2026-11-27",
        "price": 56.13
+      },
+      {
+       "date": "2026-12-04",
+       "price": 56.05
       }
      ],
      "returns": {
@@ -11737,6 +14037,10 @@
       {
        "date": "2026-11-27",
        "price": 5.68
+      },
+      {
+       "date": "2026-12-04",
+       "price": 7.0
       }
      ],
      "returns": {
@@ -11957,6 +14261,10 @@
       {
        "date": "2026-11-27",
        "price": 40.9
+      },
+      {
+       "date": "2026-12-04",
+       "price": 39.25
       }
      ],
      "returns": {
@@ -12177,6 +14485,10 @@
       {
        "date": "2026-11-27",
        "price": 10.24
+      },
+      {
+       "date": "2026-12-04",
+       "price": 12.43
       }
      ],
      "returns": {
@@ -12397,6 +14709,10 @@
       {
        "date": "2026-11-27",
        "price": 28.23
+      },
+      {
+       "date": "2026-12-04",
+       "price": 31.49
       }
      ],
      "returns": {
@@ -12617,6 +14933,10 @@
       {
        "date": "2026-11-27",
        "price": 131.17
+      },
+      {
+       "date": "2026-12-04",
+       "price": 140.75
       }
      ],
      "returns": {
@@ -12837,6 +15157,10 @@
       {
        "date": "2026-11-27",
        "price": 97.36
+      },
+      {
+       "date": "2026-12-04",
+       "price": 105.37
       }
      ],
      "returns": {
@@ -13057,6 +15381,10 @@
       {
        "date": "2026-11-27",
        "price": 73.48
+      },
+      {
+       "date": "2026-12-04",
+       "price": 80.88
       }
      ],
      "returns": {
@@ -13277,6 +15605,10 @@
       {
        "date": "2026-11-27",
        "price": 28.15
+      },
+      {
+       "date": "2026-12-04",
+       "price": 30.95
       }
      ],
      "returns": {
@@ -13499,6 +15831,10 @@
       {
        "date": "2026-11-27",
        "price": 4.98
+      },
+      {
+       "date": "2026-12-04",
+       "price": 5.31
       }
      ],
      "returns": {
@@ -13556,6 +15892,10 @@
       {
        "date": "2026-11-27",
        "price": 57.61
+      },
+      {
+       "date": "2026-12-04",
+       "price": 61.45
       }
      ],
      "returns": {
@@ -13613,6 +15953,10 @@
       {
        "date": "2026-11-27",
        "price": 45.03
+      },
+      {
+       "date": "2026-12-04",
+       "price": 41.54
       }
      ],
      "returns": {
@@ -13670,6 +16014,10 @@
       {
        "date": "2026-11-27",
        "price": 22.59
+      },
+      {
+       "date": "2026-12-04",
+       "price": 22.25
       }
      ],
      "returns": {
@@ -13727,6 +16075,10 @@
       {
        "date": "2026-11-27",
        "price": 55.8
+      },
+      {
+       "date": "2026-12-04",
+       "price": 58.2
       }
      ],
      "returns": {
@@ -13784,6 +16136,10 @@
       {
        "date": "2026-11-27",
        "price": 20.47
+      },
+      {
+       "date": "2026-12-04",
+       "price": 18.08
       }
      ],
      "returns": {
@@ -13841,6 +16197,10 @@
       {
        "date": "2026-11-27",
        "price": 791.1
+      },
+      {
+       "date": "2026-12-04",
+       "price": 765.4
       }
      ],
      "returns": {
@@ -13898,6 +16258,10 @@
       {
        "date": "2026-11-27",
        "price": 708.57
+      },
+      {
+       "date": "2026-12-04",
+       "price": 653.46
       }
      ],
      "returns": {
@@ -13964,17 +16328,23 @@
       {
        "date": "2026-11-27",
        "price": 43.6
+      },
+      {
+       "date": "2026-12-04",
+       "price": 51.43
       }
      ],
      "returns": {
       "1w": -28.4,
       "2w": -34.65,
-      "4w": -36.71
+      "4w": -36.71,
+      "8w": -39.24
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "kategorie": null,
@@ -14188,17 +16558,23 @@
       {
        "date": "2026-11-27",
        "price": 36.37
+      },
+      {
+       "date": "2026-12-04",
+       "price": 36.7
       }
      ],
      "returns": {
       "1w": -24.82,
       "2w": -23.93,
-      "4w": -43.21
+      "4w": -43.21,
+      "8w": -46.39
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "kategorie": null,
@@ -14412,17 +16788,23 @@
       {
        "date": "2026-11-27",
        "price": 16.29
+      },
+      {
+       "date": "2026-12-04",
+       "price": 17.79
       }
      ],
      "returns": {
       "1w": -9.94,
       "2w": 6.13,
-      "4w": -2.68
+      "4w": -2.68,
+      "8w": 17.93
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ano",
      "kategorie": null,
@@ -14636,17 +17018,23 @@
       {
        "date": "2026-11-27",
        "price": 5.15
+      },
+      {
+       "date": "2026-12-04",
+       "price": 4.97
       }
      ],
      "returns": {
       "1w": -19.96,
       "2w": -24.92,
-      "4w": -41.31
+      "4w": -41.31,
+      "8w": -52.64
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "kategorie": null,
@@ -14860,17 +17248,23 @@
       {
        "date": "2026-11-27",
        "price": 132.28
+      },
+      {
+       "date": "2026-12-04",
+       "price": 140.07
       }
      ],
      "returns": {
       "1w": -2.71,
       "2w": 2.38,
-      "4w": 12.79
+      "4w": 12.79,
+      "8w": 31.63
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ano",
      "kategorie": null,
@@ -15084,17 +17478,23 @@
       {
        "date": "2026-11-27",
        "price": 7.05
+      },
+      {
+       "date": "2026-12-04",
+       "price": 9.19
       }
      ],
      "returns": {
       "1w": -22.55,
       "2w": -20.74,
-      "4w": -19.47
+      "4w": -19.47,
+      "8w": -16.76
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "kategorie": null,
@@ -15308,17 +17708,23 @@
       {
        "date": "2026-11-27",
        "price": 13.61
+      },
+      {
+       "date": "2026-12-04",
+       "price": 14.48
       }
      ],
      "returns": {
       "1w": -23.3,
       "2w": -29.23,
-      "4w": -38.51
+      "4w": -38.51,
+      "8w": -58.85
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "kategorie": null,
@@ -15532,17 +17938,23 @@
       {
        "date": "2026-11-27",
        "price": 11.13
+      },
+      {
+       "date": "2026-12-04",
+       "price": 14.1
       }
      ],
      "returns": {
       "1w": 3.98,
       "2w": 5.54,
-      "4w": -11.85
+      "4w": -11.85,
+      "8w": 21.97
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "kategorie": null,
@@ -15758,17 +18170,23 @@
       {
        "date": "2026-11-27",
        "price": 16.99
+      },
+      {
+       "date": "2026-12-04",
+       "price": 15.77
       }
      ],
      "returns": {
       "1w": -9.28,
       "2w": -5.62,
-      "4w": -53.01
+      "4w": -53.01,
+      "8w": -51.06
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "typ": null,
@@ -15819,17 +18237,23 @@
       {
        "date": "2026-11-27",
        "price": 4.66
+      },
+      {
+       "date": "2026-12-04",
+       "price": 4.19
       }
      ],
      "returns": {
       "1w": -12.37,
       "2w": -6.38,
-      "4w": -49.74
+      "4w": -49.74,
+      "8w": -45.44
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "typ": null,
@@ -15880,17 +18304,23 @@
       {
        "date": "2026-11-27",
        "price": 31.68
+      },
+      {
+       "date": "2026-12-04",
+       "price": 31.54
       }
      ],
      "returns": {
       "1w": 0.42,
       "2w": 0.48,
-      "4w": 1.87
+      "4w": 1.87,
+      "8w": 1.51
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ano",
      "typ": null,
@@ -15941,17 +18371,23 @@
       {
        "date": "2026-11-27",
        "price": 196.85
+      },
+      {
+       "date": "2026-12-04",
+       "price": 196.5
       }
      ],
      "returns": {
       "1w": -0.76,
       "2w": -0.33,
-      "4w": 0.32
+      "4w": 0.32,
+      "8w": 1.05
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ano",
      "typ": null,
@@ -16002,17 +18438,23 @@
       {
        "date": "2026-11-27",
        "price": 8.1
+      },
+      {
+       "date": "2026-12-04",
+       "price": 7.25
       }
      ],
      "returns": {
       "1w": -9.47,
       "2w": -7.87,
-      "4w": -39.73
+      "4w": -39.73,
+      "8w": -41.81
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "typ": null,
@@ -16063,17 +18505,23 @@
       {
        "date": "2026-11-27",
        "price": 63.42
+      },
+      {
+       "date": "2026-12-04",
+       "price": 52.45
       }
      ],
      "returns": {
       "1w": -10.87,
       "2w": -15.34,
-      "4w": -10.49
+      "4w": -10.49,
+      "8w": -26.52
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "typ": null,
@@ -16124,17 +18572,23 @@
       {
        "date": "2026-11-27",
        "price": 5.41
+      },
+      {
+       "date": "2026-12-04",
+       "price": 5.05
       }
      ],
      "returns": {
       "1w": -7.12,
       "2w": -5.04,
-      "4w": -28.64
+      "4w": -28.64,
+      "8w": -25.07
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ne",
      "typ": null,
@@ -16185,17 +18639,23 @@
       {
        "date": "2026-11-27",
        "price": 29.47
+      },
+      {
+       "date": "2026-12-04",
+       "price": 29.54
       }
      ],
      "returns": {
       "1w": -1.65,
       "2w": -1.13,
-      "4w": -5.09
+      "4w": -5.09,
+      "8w": 1.58
      },
      "bench_returns": {
       "1w": -1.97,
       "2w": -2.39,
-      "4w": -5.56
+      "4w": -5.56,
+      "8w": -6.48
      },
      "verdict": "ano",
      "typ": null,

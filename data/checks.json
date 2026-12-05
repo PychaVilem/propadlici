@@ -1,4 +1,52 @@
 {
- "positions": {},
- "updated": "2026-11-30T16:16+00:00"
+ "positions": {
+  "mx4aqoar": {
+   "stav": "zmena",
+   "veta": "Důvod nákupu je označen ✅ bez bližšího popisu, takže ho nelze přesně posoudit; zprávy za týden jsou smíšené a obsahují zpoždění robota Optimus V3, zpoždění čipového projektu Terafab a nejasnosti kolem možné fúze se SpaceX, což může částečně oslabit předpoklady nákupu, zatímco kroky k fúzi a AI5/AI6 čipy jsou zatím bez potvrzených podmínek.",
+   "zdroje": [
+    "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html",
+    "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html",
+    "https://finance.yahoo.com/video/tesla-shareholders-are-still-waiting-for-answers-about-a-spacex-merger-145030591.html",
+    "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html",
+    "https://finance.yahoo.com/technology/ai/articles/space-exploration-technologies-spcx-rethinks-001739134.html",
+    "https://www.fool.com/investing/2026/12/04/a-spacex-deal-could-reward-tesla-shareholders-here-s-what-to-check/",
+    "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-scraps-ai4-233005719.html"
+   ],
+   "ai": "ok",
+   "ticker": "TSLA",
+   "week": "2026-12-04",
+   "reason": "✅",
+   "prev": null
+  },
+  "mx4aol0b": {
+   "stav": "zmena",
+   "veta": "Důvod nákupu (zřejmě růst/vedoucí pozice Nvidie v AI) zprávy nevyvracejí přímo, ale oslabují ho: Nvidia odložila 10-Q kvůli selhání interních pojistek a zmiňuje vztahy CEO s zaměstnanci, CEO čelí kritice v Kongresu a podle titulků je NVDA nejhorší čipová akcie roku 2026.",
+   "zdroje": [
+    "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
+    "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+    "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
+    "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
+   ],
+   "ai": "ok",
+   "ticker": "NVDA",
+   "week": "2026-12-04",
+   "reason": "✅",
+   "prev": null
+  },
+  "mx4alboo": {
+   "stav": "plati",
+   "veta": "Podle zpráv za poslední týden žádná nezpochybňuje důvod nákupu (✅ bez upřesnění textu), zprávy se týkají hlavně přijetí do Nasdaq-100, debaty o moci AI firem a bezpečnostního varování NSA, které se Anthropic dotýká jen nepřímo; podklady neobsahují informaci o samotném důvodu nákupu, takže jeho platnost lze posoudit jen obecně.",
+   "zdroje": [
+    "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
+    "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-joins-nsa-quantum-231702343.html",
+    "https://finance.yahoo.com/video/hugging-face-ceo-ais-power-concentration-is-quite-scary-215718594.html"
+   ],
+   "ai": "ok",
+   "ticker": "ANT",
+   "week": "2026-12-04",
+   "reason": "✅",
+   "prev": null
+  }
+ },
+ "updated": "2026-12-05T03:09+00:00"
 }

@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-01T06:11+00:00",
+ "updated": "2026-12-05T03:06+00:00",
  "events": [
+  {
+   "ticker": "ARWR",
+   "name": "Arrowhead Pharmaceuticals, Inc.",
+   "date": "2026-12-07",
+   "type": "udalost",
+   "title": "Investorský webinář s novými kardiometabolickými daty",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arrowhead-pharmaceuticals-arwr-stock-looks-032030524.html",
+   "source": "výběr"
+  },
+  {
+   "ticker": "EMBJ",
+   "name": "Embraer S.A.",
+   "date": "2026-12-17",
+   "type": "udalost",
+   "title": "Druhá žádost Brazílie o zřízení panelu WTO k clům USA",
+   "url": "http://www.intellinews.com/brazil-says-us-tariff-threat-on-embraer-jets-is-aimed-at-pix-488897/",
+   "source": "výběr"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic, PBC",
+   "date": "2026-12-21",
+   "type": "udalost",
+   "title": "Akcie Anthropic vstoupí do indexu Nasdaq-100",
+   "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
+   "source": "pozice"
+  },
   {
    "ticker": "TSLA",
    "name": "Tesla, Inc.",
@@ -13,24 +40,6 @@
   {
    "ticker": "CTVA",
    "name": "Corteva, Inc.",
-   "date": "2027-02-02",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "DOX",
-   "name": "Amdocs Limited",
-   "date": "2027-02-02",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "LITE",
-   "name": "Lumentum Holdings Inc.",
    "date": "2027-02-02",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
@@ -83,6 +92,15 @@
    "url": null
   },
   {
+   "ticker": "BE",
+   "name": "Bloom Energy Corporation",
+   "date": "2027-02-04",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
    "ticker": "BILL",
    "name": "BILL Holdings, Inc.",
    "date": "2027-02-04",
@@ -119,6 +137,24 @@
    "url": null
   },
   {
+   "ticker": "FRHC",
+   "name": "Freedom Holdings Corp.",
+   "date": "2027-02-08",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
+   "ticker": "LSCC",
+   "name": "Lattice Semiconductor Corporation",
+   "date": "2027-02-08",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
    "ticker": "TSN",
    "name": "Tyson Foods, Inc.",
    "date": "2027-02-08",
@@ -128,26 +164,8 @@
    "url": null
   },
   {
-   "ticker": "APP",
-   "name": "AppLovin Corporation",
-   "date": "2027-02-10",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "FSLY",
-   "name": "Fastly, Inc.",
-   "date": "2027-02-10",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "U",
-   "name": "Unity Software Inc.",
+   "ticker": "ATEX",
+   "name": "Anterix Inc.",
    "date": "2027-02-10",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
@@ -182,27 +200,9 @@
    "url": null
   },
   {
-   "ticker": "CVI",
-   "name": "CVR Energy, Inc.",
-   "date": "2027-02-17",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
    "ticker": "NAMS",
    "name": "NewAmsterdam Pharma Company N.V.",
    "date": "2027-02-17",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "AXTI",
-   "name": "AXT, Inc.",
-   "date": "2027-02-18",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
    "source": "výběr",
@@ -221,6 +221,24 @@
    "ticker": "IBRX",
    "name": "ImmunityBio, Inc.",
    "date": "2027-02-22",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
+   "ticker": "SMMT",
+   "name": "Summit Therapeutics Inc.",
+   "date": "2027-02-22",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
+   "ticker": "PCVX",
+   "name": "Vaxcyte, Inc.",
+   "date": "2027-02-23",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
    "source": "výběr",
@@ -263,6 +281,15 @@
    "url": null
   },
   {
+   "ticker": "GRFS",
+   "name": "Grifols, S.A.",
+   "date": "2027-02-25",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
    "ticker": "KYMR",
    "name": "Kymera Therapeutics, Inc.",
    "date": "2027-02-25",
@@ -274,24 +301,6 @@
   {
    "ticker": "QBTS",
    "name": "D-Wave Quantum Inc.",
-   "date": "2027-02-25",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "RUN",
-   "name": "Sunrun Inc.",
-   "date": "2027-02-25",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "VCEL",
-   "name": "Vericel Corporation",
    "date": "2027-02-25",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
@@ -317,6 +326,15 @@
    "url": null
   },
   {
+   "ticker": "VERA",
+   "name": "Vera Therapeutics, Inc.",
+   "date": "2027-02-28",
+   "type": "udalost",
+   "title": "FDA konečné rozhodnutí o povetacicepTu (Vertex, IgA nefropatie)",
+   "url": "https://finance.yahoo.com/healthcare/articles/review-delay-may-vera-therapeutics-191018983.html",
+   "source": "výběr"
+  },
+  {
    "ticker": "AAON",
    "name": "AAON, Inc.",
    "date": "2027-03-01",
@@ -335,9 +353,18 @@
    "url": null
   },
   {
-   "ticker": "TMDX",
-   "name": "TransMedics Group, Inc.",
-   "date": "2027-03-01",
+   "ticker": "MDB",
+   "name": "MongoDB, Inc.",
+   "date": "2027-03-02",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
+   "ticker": "NLST",
+   "name": "Netlist, Inc.",
+   "date": "2027-03-02",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
    "source": "výběr",
@@ -346,15 +373,6 @@
   {
    "ticker": "ANF",
    "name": "Abercrombie & Fitch Co.",
-   "date": "2027-03-03",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "ARDT",
-   "name": "Ardent Health, Inc.",
    "date": "2027-03-03",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
@@ -380,15 +398,6 @@
    "url": null
   },
   {
-   "ticker": "STVN",
-   "name": "Stevanato Group S.p.A.",
-   "date": "2027-03-03",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
    "ticker": "EMBJ",
    "name": "Embraer S.A.",
    "date": "2027-03-04",
@@ -407,18 +416,9 @@
    "url": null
   },
   {
-   "ticker": "XERS",
-   "name": "Xeris Biopharma Holdings, Inc.",
+   "ticker": "VSXY",
+   "name": "Victorias Secret & Co.",
    "date": "2027-03-04",
-   "type": "vysledky",
-   "title": "Hospodářské výsledky",
-   "source": "výběr",
-   "url": null
-  },
-  {
-   "ticker": "BETA",
-   "name": "BETA Technologies, Inc.",
-   "date": "2027-03-09",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
    "source": "výběr",
@@ -428,6 +428,15 @@
    "ticker": "LEGN",
    "name": "Legend Biotech Corporation",
    "date": "2027-03-09",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
+   "ticker": "PATH",
+   "name": "UiPath, Inc.",
+   "date": "2027-03-10",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
    "source": "výběr",
@@ -470,6 +479,15 @@
    "url": null
   },
   {
+   "ticker": "M",
+   "name": "Macy's Inc",
+   "date": "2027-03-17",
+   "type": "vysledky",
+   "title": "Hospodářské výsledky",
+   "source": "výběr",
+   "url": null
+  },
+  {
    "ticker": "LFTO",
    "name": "Liftoff Mobile, Inc.",
    "date": "2027-03-18",
@@ -488,8 +506,8 @@
    "url": null
   },
   {
-   "ticker": "CDLR",
-   "name": "Cadeler plc",
+   "ticker": "GDS",
+   "name": "GDS Holdings Limited",
    "date": "2027-03-23",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
@@ -497,8 +515,8 @@
    "url": null
   },
   {
-   "ticker": "GDS",
-   "name": "GDS Holdings Limited",
+   "ticker": "QNT",
+   "name": "Quantinuum Inc.",
    "date": "2027-03-23",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
@@ -533,13 +551,77 @@
    "url": null
   },
   {
-   "ticker": "ALO.PA",
-   "name": "Alstom SA",
-   "date": "2027-05-12",
+   "ticker": "CHA",
+   "name": "Chagee Holdings Limited",
+   "date": "2027-03-30",
    "type": "vysledky",
    "title": "Hospodářské výsledky",
    "source": "výběr",
    "url": null
   }
- ]
+ ],
+ "catalysts_checked": {
+  "AAOI": "2026-12-05",
+  "AAON": "2026-12-05",
+  "ACM": "2026-12-05",
+  "ANF": "2026-12-05",
+  "ANT": "2026-12-05",
+  "ARWR": "2026-12-05",
+  "ATEX": "2026-12-05",
+  "AYA": "2026-12-05",
+  "BE": "2026-12-05",
+  "BILL": "2026-12-05",
+  "BZ": "2026-12-05",
+  "CBK.DE": "2026-12-05",
+  "CELC": "2026-12-05",
+  "CENTA": "2026-12-05",
+  "CHA": "2026-12-05",
+  "COGT": "2026-12-05",
+  "CTVA": "2026-12-05",
+  "DK": "2026-12-05",
+  "DY": "2026-12-05",
+  "EMBJ": "2026-12-05",
+  "FRHC": "2026-12-05",
+  "FRVO": "2026-12-05",
+  "GDS": "2026-12-05",
+  "GRFS": "2026-12-05",
+  "GUNN": "2026-12-05",
+  "HIMS": "2026-12-05",
+  "IBRX": "2026-12-05",
+  "INSM": "2026-12-05",
+  "IONS": "2026-12-05",
+  "IREN": "2026-12-05",
+  "KYMR": "2026-12-05",
+  "LEGN": "2026-12-05",
+  "LFTO": "2026-12-05",
+  "LGN": "2026-12-05",
+  "LQDA": "2026-12-05",
+  "LSCC": "2026-12-05",
+  "M": "2026-12-05",
+  "MDB": "2026-12-05",
+  "MOD": "2026-12-05",
+  "MSTR": "2026-12-05",
+  "NAMS": "2026-12-05",
+  "NLST": "2026-12-05",
+  "NTNX": "2026-12-05",
+  "NVDA": "2026-12-05",
+  "PATH": "2026-12-05",
+  "PCVX": "2026-12-05",
+  "PLBL": "2026-12-05",
+  "QBTS": "2026-12-05",
+  "QNT": "2026-12-05",
+  "RGTI": "2026-12-05",
+  "ROCK-B.CO": "2026-12-05",
+  "SLS": "2026-12-05",
+  "SMMT": "2026-12-05",
+  "SNEX": "2026-12-05",
+  "SRRK": "2026-12-05",
+  "STOK": "2026-12-05",
+  "TOP": "2026-12-05",
+  "TSLA": "2026-12-05",
+  "TSN": "2026-12-05",
+  "TU": "2026-12-05",
+  "VERA": "2026-12-05",
+  "VSXY": "2026-12-05"
+ }
 }

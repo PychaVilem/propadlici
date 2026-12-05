@@ -1,0 +1,24 @@
+{
+ "runs": [
+  {
+   "time": "2026-12-05T03:09+00:00",
+   "script": "update.py",
+   "models": {
+    "claude-haiku-5-5": {
+     "calls": 98,
+     "input_tokens": 243845,
+     "output_tokens": 14200,
+     "cost_usd": 0.03148
+    },
+    "claude-sonnet-5-5": {
+     "calls": 2,
+     "input_tokens": 7498,
+     "output_tokens": 1887,
+     "cost_usd": 0.03387
+    }
+   },
+   "cost_usd": 0.06535
+  }
+ ],
+ "note": "Spotřeba tokenů Claude API po bězích; ceny podle config.json (USD za 1M tokenů)."
+}

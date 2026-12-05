@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-05",
  "fields": [
   "ticker",
   "name",
@@ -836,12 +836,6 @@
    "NASDAQ"
   ],
   [
-   "AES",
-   "The AES Corporation",
-   "USD",
-   "NYSE"
-  ],
-  [
    "AESI",
    "Atlas Energy Solutions Inc.",
    "USD",
@@ -1058,6 +1052,12 @@
    "NYSE"
   ],
   [
+   "AGXI",
+   "Ace Green Holdings, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "AGYS",
    "Agilysys, Inc.",
    "USD",
@@ -1090,12 +1090,6 @@
   [
    "AHRT",
    "AH Realty Trust, Inc.",
-   "USD",
-   "NYSE"
-  ],
-  [
-   "AHT",
-   "Ashford Hospitality Trust Inc",
    "USD",
    "NYSE"
   ],
@@ -4971,7 +4965,7 @@
   ],
   [
    "BN",
-   "Brookfield Corporation Limited Voting Shares",
+   "Brookfield Corporation Ltd. Limited Voting Shares",
    "USD",
    "NYSE"
   ],
@@ -5038,12 +5032,6 @@
   [
    "BNS",
    "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
-   "USD",
-   "NYSE"
-  ],
-  [
-   "BNT",
-   "Brookfield Wealth Solutions Ltd. Exchangeable Limited Voting Shares",
    "USD",
    "NYSE"
   ],
@@ -6336,12 +6324,6 @@
    "Coca-Cola HBC AG",
    "GBP",
    "Londýn"
-  ],
-  [
-   "CCHH",
-   "CCH Holdings Ltd",
-   "USD",
-   "NASDAQ"
   ],
   [
    "CCI",
@@ -8186,12 +8168,6 @@
    "NASDAQ"
   ],
   [
-   "CRMT",
-   "America's Car-Mart, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "CRNC",
    "Cerence Inc.",
    "USD",
@@ -9800,12 +9776,6 @@
    "NASDAQ"
   ],
   [
-   "DSGR",
-   "Distribution Solutions Group, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "DSGX",
    "The Descartes Systems Group Inc.",
    "USD",
@@ -10377,7 +10347,7 @@
   ],
   [
    "EHGO",
-   "Eshallgo Inc.",
+   "Eshallgo International Inc",
    "USD",
    "NASDAQ"
   ],
@@ -10540,6 +10510,12 @@
   [
    "ELPW",
    "Elong Power Holding Limited",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "ELRY",
+   "Elroy Air, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -11824,6 +11800,12 @@
   [
    "FDSB",
    "Fifth District Bancorp, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "FDVS",
+   "Foodverse Holding Limited",
    "USD",
    "NASDAQ"
   ],
@@ -14024,12 +14006,6 @@
    "NYSE"
   ],
   [
-   "GPMT",
-   "Granite Point Mortgage Trust Inc.",
-   "USD",
-   "NYSE"
-  ],
-  [
    "GPN",
    "Global Payments Inc.",
    "USD",
@@ -15682,12 +15658,6 @@
   [
    "HZN",
    "Bright Horizon Energy Corporation",
-   "USD",
-   "NYSE"
-  ],
-  [
-   "HZO",
-   "MarineMax, Inc.  (FL)",
    "USD",
    "NYSE"
   ],
@@ -21422,12 +21392,6 @@
    "NASDAQ"
   ],
   [
-   "MYND",
-   "Mynd.ai, Inc. American Depositary Shares",
-   "USD",
-   "NYSE American"
-  ],
-  [
    "MYO",
    "Myomo Inc.",
    "USD",
@@ -21945,9 +21909,9 @@
   ],
   [
    "NG",
-   "Novagold Resources Inc.",
+   "NovaGold Corp Voting",
    "USD",
-   "NYSE American"
+   "NYSE"
   ],
   [
    "NG.L",
@@ -22152,6 +22116,12 @@
    "NLI Holdings, Inc.",
    "USD",
    "NYSE"
+  ],
+  [
+   "NLST",
+   "Netlist, Inc.",
+   "USD",
+   "NASDAQ"
   ],
   [
    "NLY",
@@ -22604,6 +22574,12 @@
    "Madrid"
   ],
   [
+   "NTH",
+   "Nth Cycle Holdings, Inc.",
+   "USD",
+   "NYSE"
+  ],
+  [
    "NTHI",
    "NeOnc Technologies Holdings, Inc.",
    "USD",
@@ -22779,7 +22755,7 @@
   ],
   [
    "NVGS",
-   "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)",
+   "Navigator Gas plc Ordinary Shares",
    "USD",
    "NYSE"
   ],
@@ -23619,7 +23595,7 @@
   ],
   [
    "OPHI",
-   "CollPlant Biotechnologies Ltd.",
+   "OptiPhi Computing Ltd.",
    "USD",
    "NASDAQ"
   ],
@@ -24278,12 +24254,6 @@
    "NYSE"
   ],
   [
-   "PBK",
-   "PowerBank Corporation",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "PBLS",
    "Parabilis Medicines, Inc.",
    "USD",
@@ -24309,7 +24279,7 @@
   ],
   [
    "PBT",
-   "Permian Basin Royalty Trust",
+   "PBT Land and Minerals, Inc.",
    "USD",
    "NYSE"
   ],
@@ -25220,6 +25190,12 @@
    "Vídeň"
   ],
   [
+   "POWB",
+   "PowerBank Corporation",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "POWI",
    "Power Integrations, Inc.",
    "USD",
@@ -25602,12 +25578,6 @@
    "Persimmon Plc",
    "GBP",
    "Londýn"
-  ],
-  [
-   "PSNL",
-   "Personalis, Inc.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "PSNY",
@@ -26160,6 +26130,12 @@
    "Ferrari N.V.",
    "EUR",
    "Milán"
+  ],
+  [
+   "RACV",
+   "Research Alliance Corporation V",
+   "USD",
+   "NASDAQ"
   ],
   [
    "RADX",
@@ -28664,12 +28640,6 @@
    "NASDAQ"
   ],
   [
-   "SITC",
-   "SITE Centers Corp.",
-   "USD",
-   "NYSE"
-  ],
-  [
    "SITE",
    "SiteOne Landscape Supply, Inc.",
    "USD",
@@ -28840,12 +28810,6 @@
   [
    "SLDP",
    "Solid Power, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "SLE",
-   "Super League Enterprise, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -29810,12 +29774,6 @@
    "NASDAQ"
   ],
   [
-   "SST",
-   "System1, Inc.",
-   "USD",
-   "NYSE"
-  ],
-  [
    "SSTK",
    "Shutterstock, Inc.",
    "USD",
@@ -30178,6 +30136,12 @@
   [
    "SUNS",
    "Sunrise Realty Trust, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "SUPA",
+   "Superplanet, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -30742,12 +30706,6 @@
   [
    "TEAM",
    "Atlassian Corporation",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "TECH",
-   "Bio-Techne Corp",
    "USD",
    "NASDAQ"
   ],
@@ -32898,12 +32856,6 @@
    "Valor Energy Incorporated",
    "USD",
    "NASDAQ"
-  ],
-  [
-   "VAL",
-   "Valaris Limited Common Shares",
-   "USD",
-   "NYSE"
   ],
   [
    "VALE",

@@ -17845,7 +17845,12 @@
   "shares_tried": "2026-11-30",
   "shares": 19671740,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-12-05",
+  "name": "Anterix Inc.",
+  "sector": "Communication Services",
+  "industry": "Telecom Services",
+  "exchange": "NasdaqCM"
  },
  "MCB": {
   "shares_tried": "2026-11-30",
@@ -24622,7 +24627,7 @@
   "fetched": "2026-11-30"
  },
  "DPU": {
-  "shares_tried": "2026-11-30"
+  "shares_tried": "2026-12-05"
  },
  "HLP": {
   "shares_tried": "2026-11-30",
@@ -27482,5 +27487,103 @@
   "currency": "EUR",
   "fetched": "2026-11-30",
   "profile_tried": "2026-11-30"
+ },
+ "QSPC": {
+  "shares_tried": "2026-12-05",
+  "shares": 94225945,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "VIVK": {
+  "shares_tried": "2026-12-05",
+  "shares": 718683,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "FRHC": {
+  "shares_tried": "2026-12-05",
+  "shares": 63804793,
+  "currency": "USD",
+  "fetched": "2026-12-05",
+  "profile_tried": "2026-12-05",
+  "name": "Freedom Holdings Corp.",
+  "sector": "Financial Services",
+  "industry": "Financial Conglomerates",
+  "exchange": "NasdaqCM"
+ },
+ "DLX": {
+  "shares_tried": "2026-12-05",
+  "shares": 45902913,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "QXL": {
+  "shares_tried": "2026-12-05",
+  "shares": 22125921,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "WQEY": {
+  "shares_tried": "2026-12-05",
+  "shares": 5721544,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "CIGL": {
+  "shares_tried": "2026-12-05",
+  "shares": 247070562,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "TRXB": {
+  "shares_tried": "2026-12-05",
+  "shares": 28788654,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "QNT": {
+  "shares_tried": "2026-12-05",
+  "shares": 45555575,
+  "currency": "USD",
+  "fetched": "2026-12-05",
+  "profile_tried": "2026-12-05",
+  "name": "Quantinuum Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGM"
+ },
+ "EVRL": {
+  "shares_tried": "2026-12-05",
+  "shares": 28286836,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "CTY": {
+  "shares_tried": "2026-12-05",
+  "shares": 53634670,
+  "currency": "USD",
+  "fetched": "2026-12-05"
+ },
+ "ANT": {
+  "shares_tried": "2026-12-05",
+  "shares": 13366642274,
+  "currency": "USD",
+  "fetched": "2026-12-05",
+  "profile_tried": "2026-12-05",
+  "name": "Anthropic, PBC",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "NLST": {
+  "shares_tried": "2026-12-05",
+  "shares": 388041589,
+  "currency": "USD",
+  "fetched": "2026-12-05",
+  "profile_tried": "2026-12-05",
+  "name": "Netlist, Inc.",
+  "sector": "Technology",
+  "industry": "Electronics & Computer Distribution",
+  "exchange": "OTC Markets OTCQB"
  }
 }
