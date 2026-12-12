@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "fields": [
   "ticker",
   "name",
@@ -876,12 +876,6 @@
    "American Financial Group, Inc.",
    "USD",
    "NYSE"
-  ],
-  [
-   "AFJK",
-   "Aimei Health Technology Co., Ltd",
-   "USD",
-   "NASDAQ"
   ],
   [
    "AFL",
@@ -2178,6 +2172,12 @@
    "Annovis Bio, Inc.",
    "USD",
    "NYSE"
+  ],
+  [
+   "AOMC",
+   "American Ocean Minerals Corporation",
+   "USD",
+   "NASDAQ"
   ],
   [
    "AOMR",
@@ -4286,12 +4286,6 @@
    "NYSE"
   ],
   [
-   "BFLR",
-   "BlueFlare, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "BFLY",
    "Butterfly Network, Inc.",
    "USD",
@@ -4803,7 +4797,7 @@
   ],
   [
    "BLNK",
-   "Blink Charging Co.",
+   "Blink Energy Co.",
    "USD",
    "NASDAQ"
   ],
@@ -5604,12 +5598,6 @@
    "Burlington Stores, Inc.",
    "USD",
    "NYSE"
-  ],
-  [
-   "BURU",
-   "Nuburu, Inc.",
-   "USD",
-   "NYSE American"
   ],
   [
    "BUSE",
@@ -12573,7 +12561,7 @@
   ],
   [
    "FRHC",
-   "Freedom Holding Corp.",
+   "Freedom Holdings Corp.",
    "USD",
    "NASDAQ"
   ],
@@ -12790,12 +12778,6 @@
   [
    "FTH",
    "Faeth Therapeutics, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "FTHM",
-   "Fathom Holdings Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -14382,6 +14364,12 @@
    "Granite Construction Incorporated",
    "USD",
    "NYSE"
+  ],
+  [
+   "GVAI",
+   "Goodvision AI Holding Limited",
+   "USD",
+   "NASDAQ"
   ],
   [
    "GVH",
@@ -16520,12 +16508,6 @@
    "NYSE American"
   ],
   [
-   "INV",
-   "Innventure, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "INVA",
    "Innoviva, Inc.",
    "USD",
@@ -17074,12 +17056,6 @@
   [
    "JAZZ",
    "Jazz Pharmaceuticals plc",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "JBDI",
-   "JBDI Holdings Limited",
    "USD",
    "NASDAQ"
   ],
@@ -18252,12 +18228,6 @@
    "Loews Corporation",
    "USD",
    "NYSE"
-  ],
-  [
-   "LAB",
-   "Standard BioTools Inc.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "LABT",
@@ -21392,6 +21362,12 @@
    "NASDAQ"
   ],
   [
+   "MYND",
+   "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Ordinary Shares",
+   "USD",
+   "NYSE American"
+  ],
+  [
    "MYO",
    "Myomo Inc.",
    "USD",
@@ -21438,6 +21414,12 @@
    "N-able, Inc.",
    "USD",
    "NYSE"
+  ],
+  [
+   "NACB",
+   "National Capital Bancorp, Inc.",
+   "USD",
+   "NASDAQ"
   ],
   [
    "NAGE",
@@ -23420,26 +23402,20 @@
    "NASDAQ"
   ],
   [
-   "OMEX",
-   "Odyssey Marine Exploration, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "OMF",
    "OneMain Holdings, Inc.",
    "USD",
    "NYSE"
   ],
   [
-   "OMH",
-   "Ohmyhome Limited",
+   "OMSE",
+   "OMS Energy Technologies Inc.",
    "USD",
    "NASDAQ"
   ],
   [
-   "OMSE",
-   "OMS Energy Technologies Inc.",
+   "OMSW",
+   "Ohmyswift Limited",
    "USD",
    "NASDAQ"
   ],
@@ -26492,12 +26468,6 @@
    "NASDAQ"
   ],
   [
-   "REFR",
-   "Research Frontiers Incorporated",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "REG",
    "Regency Centers Corporation",
    "USD",
@@ -26808,6 +26778,12 @@
    "Rithm Capital Corp.",
    "USD",
    "NYSE"
+  ],
+  [
+   "RITR",
+   "Reitar Logtech Holdings Limited",
+   "USD",
+   "NASDAQ"
   ],
   [
    "RIVN",
@@ -27172,12 +27148,6 @@
   [
    "RPGL",
    "Republic Power Group Limited",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "RPID",
-   "Rapid Micro Biosystems, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -28962,6 +28932,12 @@
    "Super Micro Computer, Inc.",
    "USD",
    "NASDAQ"
+  ],
+  [
+   "SMDS",
+   "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+   "USD",
+   "NYSE"
   ],
   [
    "SMFG",
@@ -30896,18 +30872,6 @@
    "NYSE American"
   ],
   [
-   "TGHL",
-   "The GrowHub Limited",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "TGL",
-   "Treasure Global Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "TGLS",
    "Tecnoglass Holdings Inc.",
    "USD",
@@ -31186,6 +31150,12 @@
   [
    "TLSI",
    "TriSalus Life Sciences, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "TLWR",
+   "Talawar Tx Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -31610,6 +31580,12 @@
    "NASDAQ"
   ],
   [
+   "TRLN",
+   "Treeline Biosciences, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "TRLV",
    "Trulieve Cannabis Corp. Subordinate Voting Shares",
    "USD",
@@ -31810,6 +31786,12 @@
   [
    "TSEM",
    "Tower Semiconductor Ltd.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "TSGB",
+   "Treasure Global Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -35446,6 +35428,12 @@
   [
    "ZYME",
    "Zymeworks Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "ZYMX",
+   "JBDI Holdings Limited",
    "USD",
    "NASDAQ"
   ],

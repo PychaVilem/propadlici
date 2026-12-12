@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "week": "2026-12-11",
+   "created": "2026-12-12T11:35+00:00",
+   "portfolio": {
+    "positions": [
+     {
+      "id": "mx4aqoar",
+      "ticker": "TSLA",
+      "week_pct": -14.97,
+      "total_pct": 44.4,
+      "value_eur": 42.11,
+      "pnl_eur": 12.95
+     },
+     {
+      "id": "mx4aol0b",
+      "ticker": "NVDA",
+      "week_pct": -8.13,
+      "total_pct": -38.27,
+      "value_eur": 6.32,
+      "pnl_eur": -3.92
+     },
+     {
+      "id": "mx3erafo",
+      "ticker": "NVDA",
+      "week_pct": -8.13,
+      "total_pct": -23.54,
+      "value_eur": 7.85,
+      "pnl_eur": -2.42
+     },
+     {
+      "id": "mx4alboo",
+      "ticker": "ANT",
+      "week_pct": -3.46,
+      "total_pct": 25.1,
+      "value_eur": 12.89,
+      "pnl_eur": 2.59
+     }
+    ],
+    "value_eur": 69.16,
+    "week_eur": -8.76,
+    "week_pct": -11.24,
+    "pnl_eur": 9.2,
+    "pnl_pct": 15.35
+   },
+   "simulace": {
+    "strategie": {
+     "investovano": 100.0,
+     "hodnota": 96.41,
+     "vynos_pct": -3.59
+    },
+    "etf": {
+     "investovano": 100.0,
+     "hodnota": 98.35,
+     "vynos_pct": -1.65
+    },
+    "etf_ticker": "VWCE.DE"
+   },
+   "text": "AI analýza selhala",
+   "pozornost": [],
+   "ai": "selhalo"
+  },
+  {
    "week": "2026-12-04",
    "created": "2026-12-05T03:09+00:00",
    "portfolio": {
@@ -62,5 +123,5 @@
    "ai": "selhalo"
   }
  ],
- "updated": "2026-12-05T03:09+00:00"
+ "updated": "2026-12-12T11:35+00:00"
 }

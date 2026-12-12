@@ -3826,7 +3826,12 @@
   "shares_tried": "2026-11-30",
   "shares": 242089880,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-12-12",
+  "name": "Agility Robotics, Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "exchange": "NasdaqGM"
  },
  "LEGN": {
   "shares_tried": "2026-11-30",
@@ -12317,7 +12322,11 @@
   "shares": 4406244869,
   "currency": "DKK",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Novo Nordisk A/S",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General",
+  "exchange": "Copenhagen"
  },
  "RH": {
   "shares_tried": "2026-11-30",
@@ -21592,7 +21601,11 @@
   "shares": 1154204232,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "SAP SE",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "XETRA"
  },
  "BQ": {
   "shares_tried": "2026-11-30",
@@ -24627,7 +24640,7 @@
   "fetched": "2026-11-30"
  },
  "DPU": {
-  "shares_tried": "2026-12-05"
+  "shares_tried": "2026-12-12"
  },
  "HLP": {
   "shares_tried": "2026-11-30",
@@ -24704,7 +24717,11 @@
   "shares": 536810247,
   "currency": "CZK",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "CEZ, a. s.",
+  "sector": "Utilities",
+  "industry": "Utilities - Regulated Electric",
+  "exchange": "Prague"
  },
  "ARTNA": {
   "shares_tried": "2026-11-30",
@@ -27176,7 +27193,11 @@
   "shares": 2124519233,
   "currency": "USD",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Berkshire Hathaway Inc.",
+  "sector": "Financial Services",
+  "industry": "Insurance - Diversified",
+  "exchange": "NYSE"
  },
  "LLY": {
   "shares_tried": "2026-11-30",
@@ -27381,112 +27402,176 @@
   "shares": 385417742,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "ASML Holding N.V.",
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "exchange": "Amsterdam"
  },
  "MC.PA": {
   "shares_tried": "2026-11-30",
   "shares": 490630174,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+  "sector": "Consumer Cyclical",
+  "industry": "Luxury Goods",
+  "exchange": "Paris"
  },
  "NESN.SW": {
   "shares_tried": "2026-11-30",
   "shares": 2572220000,
   "currency": "CHF",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Nestlé S.A.",
+  "sector": "Consumer Defensive",
+  "industry": "Packaged Foods",
+  "exchange": "Swiss"
  },
  "AZN.L": {
   "shares_tried": "2026-11-30",
   "shares": 1550918240,
   "currency": "GBp",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "AstraZeneca PLC",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General",
+  "exchange": "LSE"
  },
  "SHEL.L": {
   "shares_tried": "2026-11-30",
   "shares": 5632721198,
   "currency": "GBp",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Shell plc",
+  "sector": "Energy",
+  "industry": "Oil & Gas Integrated",
+  "exchange": "LSE"
  },
  "NOVN.SW": {
   "shares_tried": "2026-11-30",
   "shares": 1888623572,
   "currency": "CHF",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Novartis AG",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General",
+  "exchange": "Swiss"
  },
  "SIE.DE": {
   "shares_tried": "2026-11-30",
   "shares": 764214809,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Siemens Aktiengesellschaft",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "XETRA"
  },
  "TTE.PA": {
   "shares_tried": "2026-11-30",
   "shares": 2190574255,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "TotalEnergies SE",
+  "sector": "Energy",
+  "industry": "Oil & Gas Integrated",
+  "exchange": "Paris"
  },
  "HSBA.L": {
   "shares_tried": "2026-11-30",
   "shares": 17081607306,
   "currency": "GBp",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "HSBC Holdings plc",
+  "sector": "Financial Services",
+  "industry": "Banks - Diversified",
+  "exchange": "LSE"
  },
  "OR.PA": {
   "shares_tried": "2026-11-30",
   "shares": 533314966,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "L'Oréal S.A.",
+  "sector": "Consumer Defensive",
+  "industry": "Household & Personal Products",
+  "exchange": "Paris"
  },
  "ALV.DE": {
   "shares_tried": "2026-11-30",
   "shares": 373994237,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Allianz SE",
+  "sector": "Financial Services",
+  "industry": "Insurance - Diversified",
+  "exchange": "XETRA"
  },
  "SAN.PA": {
   "shares_tried": "2026-11-30",
   "shares": 1200606331,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Sanofi",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General",
+  "exchange": "Paris"
  },
  "ULVR.L": {
   "shares_tried": "2026-11-30",
   "shares": 2153366959,
   "currency": "GBp",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Unilever PLC",
+  "sector": "Consumer Defensive",
+  "industry": "Household & Personal Products",
+  "exchange": "LSE"
  },
  "AIR.PA": {
   "shares_tried": "2026-11-30",
   "shares": 789141199,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Airbus SE",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "exchange": "Paris"
  },
  "DTE.DE": {
   "shares_tried": "2026-11-30",
   "shares": 4782610264,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Deutsche Telekom AG",
+  "sector": "Communication Services",
+  "industry": "Telecom Services",
+  "exchange": "XETRA"
  },
  "SU.PA": {
   "shares_tried": "2026-11-30",
   "shares": 587633141,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-12",
+  "name": "Schneider Electric S.E.",
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery",
+  "exchange": "Paris"
  },
  "QSPC": {
   "shares_tried": "2026-12-05",
@@ -27585,5 +27670,76 @@
   "sector": "Technology",
   "industry": "Electronics & Computer Distribution",
   "exchange": "OTC Markets OTCQB"
+ },
+ "NTH": {
+  "shares_tried": "2026-12-12",
+  "shares": 59396754,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "EPRX": {
+  "shares_tried": "2026-12-12",
+  "shares": 67268251,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "TRUG": {
+  "shares_tried": "2026-12-12",
+  "shares": 572630,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "OMSW": {
+  "shares_tried": "2026-12-12",
+  "shares": 35328724,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "BKV": {
+  "shares_tried": "2026-12-12",
+  "shares": 106011321,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "AGCC": {
+  "shares_tried": "2026-12-12",
+  "shares": 42786500,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "GLOO": {
+  "shares_tried": "2026-12-12",
+  "shares": 91531041,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "UROY": {
+  "shares_tried": "2026-12-12",
+  "shares": 381070673,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "GENB": {
+  "shares_tried": "2026-12-12",
+  "shares": 129096666,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "NTHI": {
+  "shares_tried": "2026-12-12",
+  "shares": 28850588,
+  "currency": "USD",
+  "fetched": "2026-12-12"
+ },
+ "TRLN": {
+  "shares_tried": "2026-12-12",
+  "shares": 65644000,
+  "currency": "USD",
+  "fetched": "2026-12-12",
+  "profile_tried": "2026-12-12",
+  "name": "Treeline Biosciences, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGS"
  }
 }
