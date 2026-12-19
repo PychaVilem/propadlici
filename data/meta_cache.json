@@ -281,7 +281,12 @@
   "shares_tried": "2026-11-30",
   "shares": 69481651,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-12-19",
+  "name": "Alamar Biosciences, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Devices",
+  "exchange": "NasdaqGS"
  },
  "FLUX": {
   "shares_tried": "2026-11-30",
@@ -6878,7 +6883,11 @@
   "shares": 147208905,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-19",
+  "name": "PUMA SE",
+  "sector": "Consumer Cyclical",
+  "industry": "Footwear & Accessories",
+  "exchange": "XETRA"
  },
  "CALC": {
   "shares_tried": "2026-11-30",
@@ -11295,7 +11304,12 @@
   "shares_tried": "2026-11-30",
   "shares": 82071692,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-12-19",
+  "name": "Braveheart Bio, Inc.",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "exchange": "NasdaqGM"
  },
  "ALKT": {
   "shares_tried": "2026-11-30",
@@ -12215,7 +12229,11 @@
   "shares": 2904596446,
   "currency": "EUR",
   "fetched": "2026-11-30",
-  "profile_tried": "2026-11-30"
+  "profile_tried": "2026-12-19",
+  "name": "Stellantis N.V.",
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Manufacturers",
+  "exchange": "Milan"
  },
  "MNDY": {
   "shares_tried": "2026-11-30",
@@ -24640,7 +24658,7 @@
   "fetched": "2026-11-30"
  },
  "DPU": {
-  "shares_tried": "2026-12-12"
+  "shares_tried": "2026-12-19"
  },
  "HLP": {
   "shares_tried": "2026-11-30",
@@ -25221,7 +25239,12 @@
   "shares_tried": "2026-11-30",
   "shares": 124314576,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-12-19",
+  "name": "Warby Parker Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Instruments & Supplies",
+  "exchange": "NYSE"
  },
  "BAER.SW": {
   "shares_tried": "2026-11-30",
@@ -27741,5 +27764,86 @@
   "sector": "Healthcare",
   "industry": "Biotechnology",
   "exchange": "NasdaqGS"
+ },
+ "SLTE": {
+  "shares_tried": "2026-12-19"
+ },
+ "AGXI": {
+  "shares_tried": "2026-12-19",
+  "shares": 32585808,
+  "currency": "USD",
+  "fetched": "2026-12-19"
+ },
+ "CIX": {
+  "shares_tried": "2026-12-19",
+  "shares": 12336657,
+  "currency": "USD",
+  "fetched": "2026-12-19"
+ },
+ "BIII": {
+  "shares_tried": "2026-12-19",
+  "shares": 23000000,
+  "currency": "USD",
+  "fetched": "2026-12-19"
+ },
+ "ELRY": {
+  "shares_tried": "2026-12-19",
+  "shares": 105460742,
+  "currency": "USD",
+  "fetched": "2026-12-19"
+ },
+ "PWP": {
+  "shares_tried": "2026-12-19",
+  "shares": 81019401,
+  "currency": "USD",
+  "fetched": "2026-12-19"
+ },
+ "LEN-B": {
+  "shares_tried": "2026-12-19",
+  "shares": 237900239,
+  "currency": "USD",
+  "fetched": "2026-12-19",
+  "profile_tried": "2026-12-19",
+  "name": "Lennar Corporation",
+  "sector": "Consumer Cyclical",
+  "industry": "Residential Construction",
+  "exchange": "NYSE"
+ },
+ "LEN": {
+  "shares_tried": "2026-12-19",
+  "shares": 237900239,
+  "currency": "USD",
+  "fetched": "2026-12-19",
+  "profile_tried": "2026-12-19",
+  "name": "Lennar Corporation",
+  "sector": "Consumer Cyclical",
+  "industry": "Residential Construction",
+  "exchange": "NYSE"
+ },
+ "GLIBK": {
+  "shares_tried": "2026-12-19",
+  "shares": 39904994,
+  "currency": "USD",
+  "fetched": "2026-12-19"
+ },
+ "AVRX": {
+  "shares_tried": "2026-12-19"
+ },
+ "IQMX": {
+  "shares_tried": "2026-12-19",
+  "shares": 200567413,
+  "currency": "USD",
+  "fetched": "2026-12-19",
+  "profile_tried": "2026-12-19",
+  "name": "IQM Quantum Computers Oyj",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "exchange": "NasdaqGS"
+ },
+ "SIND": {
+  "shares_tried": "2026-12-19",
+  "shares": 158790885,
+  "currency": "USD",
+  "fetched": "2026-12-19"
  }
 }

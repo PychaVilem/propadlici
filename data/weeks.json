@@ -1,7 +1,1718 @@
 {
- "updated": "2026-12-12T11:24+00:00",
- "last_friday": "2026-12-11",
+ "updated": "2026-12-19T01:08+00:00",
+ "last_friday": "2026-12-18",
  "weeks": [
+  {
+   "date": "2026-12-18",
+   "losers": [
+    {
+     "ticker": "SLS",
+     "name": "SELLAS Life Sciences Group, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -34.72,
+     "price_at_pick": 10.81,
+     "currency": "USD",
+     "market_cap_usd": 2347157901,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 10.81
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 8,
+      "avg4": 7.15,
+      "avg1": 3.85,
+      "avg12": -2.04,
+      "beat4": 7,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2021-12-03",
+        "ticker": "TGTX",
+        "name": "TG Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -34.78,
+        "mc_bn": 2.4,
+        "kategorie": null,
+        "r1": 5.95,
+        "r4": 21.48,
+        "r12": -36.7,
+        "b4": 4.75,
+        "dist": 0.02
+       },
+       {
+        "src": "backtest",
+        "date": "2021-06-04",
+        "ticker": "IMVT",
+        "name": "Immunovant, Inc.",
+        "sector": "Healthcare",
+        "chg": -34.5,
+        "mc_bn": 2.1,
+        "kategorie": null,
+        "r1": 7.85,
+        "r4": 10.98,
+        "r12": -15.41,
+        "b4": 2.63,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2021-01-29",
+        "ticker": "ZYME",
+        "name": "Zymeworks Inc.",
+        "sector": "Healthcare",
+        "chg": -35.16,
+        "mc_bn": 2.3,
+        "kategorie": null,
+        "r1": 19.4,
+        "r4": 7.36,
+        "r12": -16.17,
+        "b4": 2.78,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2026-03-27",
+        "ticker": "ADMA",
+        "name": "ADMA Biologics Inc",
+        "sector": "Healthcare",
+        "chg": -35.41,
+        "mc_bn": 2.1,
+        "kategorie": null,
+        "r1": -0.65,
+        "r4": 21.73,
+        "r12": -10.16,
+        "b4": 12.59,
+        "dist": 0.19
+       },
+       {
+        "src": "backtest",
+        "date": "2024-11-01",
+        "ticker": "TMDX",
+        "name": "TransMedics Group, Inc.",
+        "sector": "Healthcare",
+        "chg": -34.17,
+        "mc_bn": 2.9,
+        "kategorie": null,
+        "r1": 4.34,
+        "r4": 5.23,
+        "r12": -26.19,
+        "b4": 5.52,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2025-08-22",
+        "ticker": "VKTX",
+        "name": "Viking Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -35.05,
+        "mc_bn": 3.3,
+        "kategorie": null,
+        "r1": 4.04,
+        "r4": -2.31,
+        "r12": 50.42,
+        "b4": 2.85,
+        "dist": 0.21
+       },
+       {
+        "src": "backtest",
+        "date": "2017-07-28",
+        "ticker": "NVAX",
+        "name": "Novavax, Inc.",
+        "sector": "Healthcare",
+        "chg": -35.14,
+        "mc_bn": 3.2,
+        "kategorie": null,
+        "r1": 5.21,
+        "r4": 10.42,
+        "r12": 9.37,
+        "b4": -0.95,
+        "dist": 0.22
+       },
+       {
+        "src": "backtest",
+        "date": "2020-09-25",
+        "ticker": "PVLA",
+        "name": "Palvella Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -33.56,
+        "mc_bn": 2.3,
+        "kategorie": null,
+        "r1": 0.0,
+        "r4": 14.8,
+        "r12": 43.37,
+        "b4": 5.19,
+        "dist": 0.24
+       },
+       {
+        "src": "backtest",
+        "date": "2022-12-23",
+        "ticker": "RCUS",
+        "name": "Arcus Biosciences, Inc.",
+        "sector": "Healthcare",
+        "chg": -33.93,
+        "mc_bn": 2.9,
+        "kategorie": null,
+        "r1": 1.32,
+        "r4": 4.16,
+        "r12": -19.4,
+        "b4": 3.39,
+        "dist": 0.25
+       },
+       {
+        "src": "backtest",
+        "date": "2023-09-15",
+        "ticker": "PTCT",
+        "name": "PTC Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -35.9,
+        "mc_bn": 2.2,
+        "kategorie": null,
+        "r1": -8.91,
+        "r4": -22.35,
+        "r12": 0.5,
+        "b4": -2.68,
+        "dist": 0.26
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "PUM.DE",
+     "name": "PUMA SE",
+     "market": "Evropa",
+     "exchange": "Xetra",
+     "sector": "Consumer Cyclical",
+     "change_pct": -19.14,
+     "price_at_pick": 18.565,
+     "currency": "EUR",
+     "market_cap_usd": 2932615295,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 18.565
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "^STOXX",
+     "podobne": {
+      "n": 10,
+      "up4": 5,
+      "avg4": 1.65,
+      "avg1": 1.23,
+      "avg12": 16.32,
+      "beat4": 5,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2024-04-05",
+        "ticker": "AMC",
+        "name": "AMC Entertainment Holdings, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -19.09,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": -11.96,
+        "r4": 9.63,
+        "r12": 65.45,
+        "b4": -1.38,
+        "dist": 0.35
+       },
+       {
+        "src": "backtest",
+        "date": "2023-05-26",
+        "ticker": "DLO",
+        "name": "DLocal Limited",
+        "sector": "Consumer Cyclical",
+        "chg": -19.14,
+        "mc_bn": 3.3,
+        "kategorie": null,
+        "r1": -8.33,
+        "r4": 6.4,
+        "r12": 72.13,
+        "b4": 3.14,
+        "dist": 0.35
+       },
+       {
+        "src": "backtest",
+        "date": "2018-06-15",
+        "ticker": "HRB",
+        "name": "H&R Block, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -18.83,
+        "mc_bn": 2.9,
+        "kategorie": null,
+        "r1": -2.79,
+        "r4": 1.14,
+        "r12": 10.61,
+        "b4": 0.89,
+        "dist": 0.37
+       },
+       {
+        "src": "backtest",
+        "date": "2020-09-25",
+        "ticker": "NOV",
+        "name": "NOV Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -18.99,
+        "mc_bn": 3.4,
+        "kategorie": null,
+        "r1": -8.52,
+        "r4": -3.36,
+        "r12": 44.06,
+        "b4": 5.19,
+        "dist": 0.39
+       },
+       {
+        "src": "backtest",
+        "date": "2021-07-30",
+        "ticker": "RERE",
+        "name": "ATRenew Inc. American Depositary Shares (every three of which representing two ordinary shares)",
+        "sector": "Consumer Cyclical",
+        "chg": -19.18,
+        "mc_bn": 2.4,
+        "kategorie": null,
+        "r1": 14.55,
+        "r4": -17.82,
+        "r12": -17.73,
+        "b4": 2.68,
+        "dist": 0.4
+       },
+       {
+        "src": "backtest",
+        "date": "2024-06-14",
+        "ticker": "BWLP",
+        "name": "BW LPG Limited Common Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -18.96,
+        "mc_bn": 2.5,
+        "kategorie": null,
+        "r1": 6.68,
+        "r4": -6.32,
+        "r12": -11.93,
+        "b4": 3.17,
+        "dist": 0.41
+       },
+       {
+        "src": "backtest",
+        "date": "2022-03-18",
+        "ticker": "CTEV",
+        "name": "Claritev Corporation",
+        "sector": "Consumer Cyclical",
+        "chg": -18.78,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": 15.58,
+        "r4": 19.85,
+        "r12": 27.89,
+        "b4": -1.51,
+        "dist": 0.41
+       },
+       {
+        "src": "backtest",
+        "date": "2019-05-17",
+        "ticker": "JMIA",
+        "name": "Jumia Technologies AG American Depositary Shares, each representing two Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -18.69,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": 17.47,
+        "r4": 21.64,
+        "r12": -38.0,
+        "b4": 1.2,
+        "dist": 0.43
+       },
+       {
+        "src": "backtest",
+        "date": "2026-02-20",
+        "ticker": "DNOW",
+        "name": "DNOW Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -19.48,
+        "mc_bn": 2.4,
+        "kategorie": null,
+        "r1": -10.96,
+        "r4": -12.7,
+        "r12": -0.68,
+        "b4": -5.93,
+        "dist": 0.46
+       },
+       {
+        "src": "backtest",
+        "date": "2025-05-02",
+        "ticker": "HTZ",
+        "name": "Hertz Global Holdings, Inc",
+        "sector": "Consumer Cyclical",
+        "chg": -19.52,
+        "mc_bn": 2.4,
+        "kategorie": null,
+        "r1": 0.6,
+        "r4": -1.95,
+        "r12": 11.38,
+        "b4": 3.99,
+        "dist": 0.46
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "PRAX",
+     "name": "Praxis Precision Medicines, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -18.43,
+     "price_at_pick": 314.19,
+     "currency": "USD",
+     "market_cap_usd": 8782098505,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 314.19
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 5,
+      "avg4": 3.24,
+      "avg1": -0.94,
+      "avg12": 14.42,
+      "beat4": 4,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2018-10-12",
+        "ticker": "VSTM",
+        "name": "Verastem, Inc.",
+        "sector": "Healthcare",
+        "chg": -18.47,
+        "mc_bn": 8.5,
+        "kategorie": null,
+        "r1": 0.71,
+        "r4": -2.48,
+        "r12": -33.27,
+        "b4": 0.66,
+        "dist": 0.02
+       },
+       {
+        "src": "backtest",
+        "date": "2022-07-29",
+        "ticker": "FMS",
+        "name": "Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share)",
+        "sector": "Healthcare",
+        "chg": -18.7,
+        "mc_bn": 9.6,
+        "kategorie": null,
+        "r1": 0.86,
+        "r4": -8.21,
+        "r12": -26.3,
+        "b4": -1.62,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2018-08-10",
+        "ticker": "XRAY",
+        "name": "DENTSPLY SIRONA Inc.",
+        "sector": "Healthcare",
+        "chg": -18.25,
+        "mc_bn": 7.7,
+        "kategorie": null,
+        "r1": -0.9,
+        "r4": -1.23,
+        "r12": -10.23,
+        "b4": 1.57,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2020-02-14",
+        "ticker": "MRNA",
+        "name": "Moderna, Inc.",
+        "sector": "Healthcare",
+        "chg": -18.24,
+        "mc_bn": 7.7,
+        "kategorie": null,
+        "r1": -4.05,
+        "r4": 12.11,
+        "r12": 211.84,
+        "b4": -20.23,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2019-12-27",
+        "ticker": "QGEN",
+        "name": "Qiagen N.V. Common Shares",
+        "sector": "Healthcare",
+        "chg": -18.67,
+        "mc_bn": 7.2,
+        "kategorie": null,
+        "r1": 0.86,
+        "r4": 3.83,
+        "r12": 8.17,
+        "b4": 1.83,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2026-09-18",
+        "ticker": "IONS",
+        "name": "Ionis Pharmaceuticals, Inc.",
+        "sector": "Healthcare",
+        "chg": -18.02,
+        "mc_bn": 7.4,
+        "kategorie": null,
+        "r1": 0.14,
+        "r4": -3.38,
+        "r12": null,
+        "b4": 0.2,
+        "dist": 0.16
+       },
+       {
+        "src": "backtest",
+        "date": "2020-07-17",
+        "ticker": "ELVN",
+        "name": "Enliven Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -18.4,
+        "mc_bn": 6.0,
+        "kategorie": null,
+        "r1": -0.05,
+        "r4": 1.23,
+        "r12": -2.55,
+        "b4": 4.7,
+        "dist": 0.17
+       },
+       {
+        "src": "backtest",
+        "date": "2018-03-02",
+        "ticker": "EXEL",
+        "name": "Exelixis, Inc.",
+        "sector": "Healthcare",
+        "chg": -18.4,
+        "mc_bn": 5.9,
+        "kategorie": null,
+        "r1": 1.87,
+        "r4": -8.01,
+        "r12": -13.46,
+        "b4": -2.2,
+        "dist": 0.18
+       },
+       {
+        "src": "backtest",
+        "date": "2022-06-03",
+        "ticker": "NVAX",
+        "name": "Novavax, Inc.",
+        "sector": "Healthcare",
+        "chg": -19.05,
+        "mc_bn": 7.4,
+        "kategorie": null,
+        "r1": -9.25,
+        "r4": 27.68,
+        "r12": -21.36,
+        "b4": -7.14,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2024-05-24",
+        "ticker": "CYTK",
+        "name": "Cytokinetics, Incorporated",
+        "sector": "Healthcare",
+        "chg": -18.86,
+        "mc_bn": 6.7,
+        "kategorie": null,
+        "r1": 0.43,
+        "r4": 10.81,
+        "r12": 16.98,
+        "b4": 2.85,
+        "dist": 0.2
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "LEN-B",
+     "name": "Lennar Corporation",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": -15.95,
+     "price_at_pick": 61.7,
+     "currency": "USD",
+     "market_cap_usd": 14678444928,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 61.7
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 5,
+      "avg4": -1.29,
+      "avg1": -0.49,
+      "avg12": -0.08,
+      "beat4": 4,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2019-11-29",
+        "ticker": "DLTR",
+        "name": "Dollar Tree, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -16.12,
+        "mc_bn": 17.0,
+        "kategorie": null,
+        "r1": 0.85,
+        "r4": 1.51,
+        "r12": 2.66,
+        "b4": 2.72,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2018-08-10",
+        "ticker": "ZG",
+        "name": "Zillow Group, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.91,
+        "mc_bn": 11.0,
+        "kategorie": null,
+        "r1": -5.59,
+        "r4": -9.21,
+        "r12": -15.27,
+        "b4": 1.57,
+        "dist": 0.13
+       },
+       {
+        "src": "backtest",
+        "date": "2025-10-03",
+        "ticker": "DKNG",
+        "name": "DraftKings Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -16.42,
+        "mc_bn": 17.6,
+        "kategorie": null,
+        "r1": -7.58,
+        "r4": -13.51,
+        "r12": -1.39,
+        "b4": 1.92,
+        "dist": 0.17
+       },
+       {
+        "src": "backtest",
+        "date": "2022-02-04",
+        "ticker": "CLX",
+        "name": "Clorox Company (The)",
+        "sector": "Consumer Cyclical",
+        "chg": -15.29,
+        "mc_bn": 17.1,
+        "kategorie": null,
+        "r1": 1.86,
+        "r4": 2.35,
+        "r12": 1.46,
+        "b4": -3.68,
+        "dist": 0.2
+       },
+       {
+        "src": "backtest",
+        "date": "2019-03-08",
+        "ticker": "BURL",
+        "name": "Burlington Stores, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.97,
+        "mc_bn": 9.0,
+        "kategorie": null,
+        "r1": -2.53,
+        "r4": 9.02,
+        "r12": 9.1,
+        "b4": 5.14,
+        "dist": 0.22
+       },
+       {
+        "src": "backtest",
+        "date": "2024-06-21",
+        "ticker": "GME",
+        "name": "GameStop Corporation",
+        "sector": "Consumer Cyclical",
+        "chg": -16.62,
+        "mc_bn": 12.1,
+        "kategorie": null,
+        "r1": 3.18,
+        "r4": 4.35,
+        "r12": -13.71,
+        "b4": 0.82,
+        "dist": 0.22
+       },
+       {
+        "src": "backtest",
+        "date": "2018-10-19",
+        "ticker": "TCOM",
+        "name": "Trip.com Group Limited",
+        "sector": "Consumer Cyclical",
+        "chg": -15.58,
+        "mc_bn": 20.5,
+        "kategorie": null,
+        "r1": -4.66,
+        "r4": -19.09,
+        "r12": -8.61,
+        "b4": -0.91,
+        "dist": 0.22
+       },
+       {
+        "src": "backtest",
+        "date": "2025-11-28",
+        "ticker": "BURL",
+        "name": "Burlington Stores, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.93,
+        "mc_bn": 15.8,
+        "kategorie": null,
+        "r1": 7.75,
+        "r4": 15.1,
+        "r12": 25.0,
+        "b4": 1.01,
+        "dist": 0.24
+       },
+       {
+        "src": "backtest",
+        "date": "2025-01-17",
+        "ticker": "GME",
+        "name": "GameStop Corporation",
+        "sector": "Consumer Cyclical",
+        "chg": -14.86,
+        "mc_bn": 13.9,
+        "kategorie": null,
+        "r1": 0.95,
+        "r4": -1.85,
+        "r12": -4.03,
+        "b4": 2.03,
+        "dist": 0.24
+       },
+       {
+        "src": "backtest",
+        "date": "2017-08-25",
+        "ticker": "COTY",
+        "name": "Coty Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.72,
+        "mc_bn": 14.5,
+        "kategorie": null,
+        "r1": 0.91,
+        "r4": -1.52,
+        "r12": 3.96,
+        "b4": 2.0,
+        "dist": 0.25
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "IBRX",
+     "name": "ImmunityBio, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": -15.66,
+     "price_at_pick": 3.77,
+     "currency": "USD",
+     "market_cap_usd": 4010624275,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 3.77
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 6,
+      "avg4": 9.22,
+      "avg1": -2.52,
+      "avg12": -7.2,
+      "beat4": 5,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2026-10-02",
+        "ticker": "VKTX",
+        "name": "Viking Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.8,
+        "mc_bn": 3.8,
+        "kategorie": null,
+        "r1": -4.78,
+        "r4": -8.88,
+        "r12": null,
+        "b4": -1.81,
+        "dist": 0.05
+       },
+       {
+        "src": "backtest",
+        "date": "2024-10-11",
+        "ticker": "ADMA",
+        "name": "ADMA Biologics Inc",
+        "sector": "Healthcare",
+        "chg": -15.5,
+        "mc_bn": 3.8,
+        "kategorie": null,
+        "r1": -7.96,
+        "r4": 31.93,
+        "r12": 7.55,
+        "b4": 3.21,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2025-06-13",
+        "ticker": "SRPT",
+        "name": "Sarepta Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.88,
+        "mc_bn": 3.9,
+        "kategorie": null,
+        "r1": -44.5,
+        "r4": -49.78,
+        "r12": -48.29,
+        "b4": 4.46,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2021-01-22",
+        "ticker": "HIMS",
+        "name": "Hims & Hers Health, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.74,
+        "mc_bn": 3.6,
+        "kategorie": null,
+        "r1": 24.93,
+        "r4": 26.71,
+        "r12": -19.08,
+        "b4": 1.87,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2019-12-06",
+        "ticker": "PVLA",
+        "name": "Palvella Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.97,
+        "mc_bn": 4.0,
+        "kategorie": null,
+        "r1": -3.8,
+        "r4": 0.0,
+        "r12": -9.06,
+        "b4": 2.39,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2020-07-24",
+        "ticker": "PTCT",
+        "name": "PTC Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.35,
+        "mc_bn": 3.9,
+        "kategorie": null,
+        "r1": -1.74,
+        "r4": 3.03,
+        "r12": 8.99,
+        "b4": 5.8,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2017-12-22",
+        "ticker": "NVAX",
+        "name": "Novavax, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.94,
+        "mc_bn": 3.8,
+        "kategorie": null,
+        "r1": 6.9,
+        "r4": 69.83,
+        "r12": 86.21,
+        "b4": 4.82,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2022-12-02",
+        "ticker": "PRME",
+        "name": "Prime Medicine, Inc.",
+        "sector": "Healthcare",
+        "chg": -16.08,
+        "mc_bn": 3.9,
+        "kategorie": null,
+        "r1": -2.93,
+        "r4": 6.9,
+        "r12": -2.01,
+        "b4": -6.02,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2023-12-22",
+        "ticker": "ZLAB",
+        "name": "Zai Lab Limited",
+        "sector": "Healthcare",
+        "chg": -15.64,
+        "mc_bn": 3.2,
+        "kategorie": null,
+        "r1": 8.02,
+        "r4": -7.35,
+        "r12": -27.0,
+        "b4": 1.85,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2022-04-15",
+        "ticker": "PRAX",
+        "name": "Praxis Precision Medicines, Inc.",
+        "sector": "Healthcare",
+        "chg": -15.95,
+        "mc_bn": 3.6,
+        "kategorie": null,
+        "r1": 0.69,
+        "r4": 19.79,
+        "r12": -62.15,
+        "b4": -8.24,
+        "dist": 0.1
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "STLAM.MI",
+     "name": "Stellantis N.V.",
+     "market": "Evropa",
+     "exchange": "Milán",
+     "sector": "Consumer Cyclical",
+     "change_pct": -15.27,
+     "price_at_pick": 2.6325,
+     "currency": "EUR",
+     "market_cap_usd": 8205030834,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 2.6325
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "^STOXX",
+     "podobne": {
+      "n": 10,
+      "up4": 3,
+      "avg4": -5.37,
+      "avg1": -2.01,
+      "avg12": -10.12,
+      "beat4": 2,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2017-08-18",
+        "ticker": "TPR",
+        "name": "Tapestry, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.08,
+        "mc_bn": 7.9,
+        "kategorie": null,
+        "r1": 3.71,
+        "r4": 2.53,
+        "r12": 1.09,
+        "b4": 2.67,
+        "dist": 0.35
+       },
+       {
+        "src": "backtest",
+        "date": "2024-03-22",
+        "ticker": "FIVE",
+        "name": "Five Below, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.17,
+        "mc_bn": 9.4,
+        "kategorie": null,
+        "r1": 6.08,
+        "r4": -12.11,
+        "r12": -33.98,
+        "b4": -5.0,
+        "dist": 0.38
+       },
+       {
+        "src": "backtest",
+        "date": "2021-10-22",
+        "ticker": "RELY",
+        "name": "Remitly Global, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.12,
+        "mc_bn": 7.3,
+        "kategorie": null,
+        "r1": -10.26,
+        "r4": -21.31,
+        "r12": -56.04,
+        "b4": 3.48,
+        "dist": 0.38
+       },
+       {
+        "src": "backtest",
+        "date": "2018-10-19",
+        "ticker": "URI",
+        "name": "United Rentals, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.06,
+        "mc_bn": 7.3,
+        "kategorie": null,
+        "r1": -6.74,
+        "r4": -1.84,
+        "r12": 0.28,
+        "b4": -0.91,
+        "dist": 0.39
+       },
+       {
+        "src": "backtest",
+        "date": "2025-12-19",
+        "ticker": "GSAT",
+        "name": "Globalstar, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.74,
+        "mc_bn": 8.1,
+        "kategorie": null,
+        "r1": 1.03,
+        "r4": -3.36,
+        "r12": -5.73,
+        "b4": 1.63,
+        "dist": 0.41
+       },
+       {
+        "src": "backtest",
+        "date": "2019-07-26",
+        "ticker": "MHK",
+        "name": "Mohawk Industries, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.78,
+        "mc_bn": 7.5,
+        "kategorie": null,
+        "r1": -6.57,
+        "r4": -13.0,
+        "r12": -2.85,
+        "b4": -5.68,
+        "dist": 0.44
+       },
+       {
+        "src": "backtest",
+        "date": "2026-01-23",
+        "ticker": "MMYT",
+        "name": "MakeMyTrip Limited",
+        "sector": "Consumer Cyclical",
+        "chg": -15.29,
+        "mc_bn": 5.9,
+        "kategorie": null,
+        "r1": -0.35,
+        "r4": -10.54,
+        "r12": -18.5,
+        "b4": 0.03,
+        "dist": 0.45
+       },
+       {
+        "src": "backtest",
+        "date": "2019-03-08",
+        "ticker": "BURL",
+        "name": "Burlington Stores, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.97,
+        "mc_bn": 9.0,
+        "kategorie": null,
+        "r1": -2.53,
+        "r4": 9.02,
+        "r12": 9.1,
+        "b4": 5.14,
+        "dist": 0.48
+       },
+       {
+        "src": "backtest",
+        "date": "2024-05-03",
+        "ticker": "NCLH",
+        "name": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -16.02,
+        "mc_bn": 7.3,
+        "kategorie": null,
+        "r1": 0.69,
+        "r4": 3.81,
+        "r12": 15.51,
+        "b4": 3.14,
+        "dist": 0.5
+       },
+       {
+        "src": "backtest",
+        "date": "2017-05-05",
+        "ticker": "AKAM",
+        "name": "Akamai Technologies, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.46,
+        "mc_bn": 7.5,
+        "kategorie": null,
+        "r1": -5.18,
+        "r4": -6.91,
+        "r12": -10.05,
+        "b4": 1.86,
+        "dist": 0.5
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "WRBY",
+     "name": "Warby Parker Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Healthcare",
+     "change_pct": -14.85,
+     "price_at_pick": 19.79,
+     "currency": "USD",
+     "market_cap_usd": 2460185573,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 19.79
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 4,
+      "avg4": -11.81,
+      "avg1": 2.52,
+      "avg12": -27.15,
+      "beat4": 4,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2019-07-19",
+        "ticker": "LXRX",
+        "name": "Lexicon Pharmaceuticals, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.84,
+        "mc_bn": 2.4,
+        "kategorie": null,
+        "r1": 7.77,
+        "r4": -74.05,
+        "r12": -37.5,
+        "b4": -2.8,
+        "dist": 0.01
+       },
+       {
+        "src": "backtest",
+        "date": "2025-01-24",
+        "ticker": "MTRI",
+        "name": "Mentari Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.75,
+        "mc_bn": 2.5,
+        "kategorie": null,
+        "r1": -27.01,
+        "r4": -26.07,
+        "r12": -35.64,
+        "b4": -1.32,
+        "dist": 0.03
+       },
+       {
+        "src": "backtest",
+        "date": "2026-09-25",
+        "ticker": "MBX",
+        "name": "MBX Biosciences, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.75,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": 9.1,
+        "r4": -9.57,
+        "r12": null,
+        "b4": -1.48,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2019-01-25",
+        "ticker": "PTCT",
+        "name": "PTC Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.58,
+        "mc_bn": 2.5,
+        "kategorie": null,
+        "r1": 5.1,
+        "r4": 11.96,
+        "r12": 22.67,
+        "b4": 5.03,
+        "dist": 0.06
+       },
+       {
+        "src": "backtest",
+        "date": "2018-09-14",
+        "ticker": "OPK",
+        "name": "Opko Health, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.85,
+        "mc_bn": 2.9,
+        "kategorie": null,
+        "r1": 10.77,
+        "r4": -6.41,
+        "r12": -15.9,
+        "b4": -5.13,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2022-02-11",
+        "ticker": "AMLX",
+        "name": "Amylyx Pharmaceuticals, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.52,
+        "mc_bn": 2.5,
+        "kategorie": null,
+        "r1": 37.61,
+        "r4": 35.12,
+        "r12": -60.26,
+        "b4": -4.63,
+        "dist": 0.07
+       },
+       {
+        "src": "backtest",
+        "date": "2018-04-06",
+        "ticker": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "sector": "Healthcare",
+        "chg": -14.59,
+        "mc_bn": 2.3,
+        "kategorie": null,
+        "r1": 8.04,
+        "r4": -59.8,
+        "r12": -74.87,
+        "b4": 2.43,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2023-02-03",
+        "ticker": "RLX",
+        "name": "RLX Technology Inc. American Depositary Shares, each representing the right to receive one (1) ordinary share",
+        "sector": "Healthcare",
+        "chg": -15.06,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": -5.91,
+        "r4": 10.91,
+        "r12": 11.82,
+        "b4": -1.98,
+        "dist": 0.08
+       },
+       {
+        "src": "backtest",
+        "date": "2020-12-11",
+        "ticker": "AUTL",
+        "name": "Autolus Therapeutics plc",
+        "sector": "Healthcare",
+        "chg": -15.24,
+        "mc_bn": 2.4,
+        "kategorie": null,
+        "r1": -3.15,
+        "r4": 4.27,
+        "r12": -30.45,
+        "b4": 4.08,
+        "dist": 0.09
+       },
+       {
+        "src": "backtest",
+        "date": "2021-02-12",
+        "ticker": "LGND",
+        "name": "Ligand Pharmaceuticals Incorporated",
+        "sector": "Healthcare",
+        "chg": -15.06,
+        "mc_bn": 2.2,
+        "kategorie": null,
+        "r1": -17.16,
+        "r4": -4.45,
+        "r12": -24.26,
+        "b4": 0.36,
+        "dist": 0.09
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    },
+    {
+     "ticker": "ZGN",
+     "name": "Ermenegildo Zegna N.V. Ordinary Shares",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Consumer Cyclical",
+     "change_pct": -14.67,
+     "price_at_pick": 10.7,
+     "currency": "USD",
+     "market_cap_usd": 2877116400,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 10.7
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "kategorie": "zluta",
+     "bench": "SPY",
+     "podobne": {
+      "n": 10,
+      "up4": 6,
+      "avg4": 2.41,
+      "avg1": 3.47,
+      "avg12": 13.61,
+      "beat4": 5,
+      "n_beat": 10,
+      "cases": [
+       {
+        "src": "backtest",
+        "date": "2023-11-24",
+        "ticker": "AEO",
+        "name": "American Eagle Outfitters, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -15.09,
+        "mc_bn": 2.8,
+        "kategorie": null,
+        "r1": 17.18,
+        "r4": 27.21,
+        "r12": 33.51,
+        "b4": 4.03,
+        "dist": 0.1
+       },
+       {
+        "src": "backtest",
+        "date": "2020-06-19",
+        "ticker": "CMBT",
+        "name": "CMB.TECH NV Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -14.44,
+        "mc_bn": 2.5,
+        "kategorie": null,
+        "r1": -7.15,
+        "r4": 7.97,
+        "r12": 13.01,
+        "b4": 4.24,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2026-09-25",
+        "ticker": "RSI",
+        "name": "Rush Street Interactive, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.72,
+        "mc_bn": 2.3,
+        "kategorie": null,
+        "r1": 0.7,
+        "r4": -19.98,
+        "r12": null,
+        "b4": -1.48,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2025-04-11",
+        "ticker": "ATAT",
+        "name": "Atour Lifestyle Holdings Limited",
+        "sector": "Consumer Cyclical",
+        "chg": -15.07,
+        "mc_bn": 3.1,
+        "kategorie": null,
+        "r1": 7.79,
+        "r4": 28.14,
+        "r12": 52.14,
+        "b4": 5.69,
+        "dist": 0.11
+       },
+       {
+        "src": "backtest",
+        "date": "2023-08-25",
+        "ticker": "KSS",
+        "name": "Kohl's Corporation",
+        "sector": "Consumer Cyclical",
+        "chg": -15.11,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": 10.68,
+        "r4": -13.82,
+        "r12": 7.04,
+        "b4": -2.17,
+        "dist": 0.12
+       },
+       {
+        "src": "backtest",
+        "date": "2019-01-11",
+        "ticker": "HELE",
+        "name": "Helen of Troy Limited",
+        "sector": "Consumer Cyclical",
+        "chg": -15.15,
+        "mc_bn": 2.7,
+        "kategorie": null,
+        "r1": 0.92,
+        "r4": 1.07,
+        "r12": 0.77,
+        "b4": 4.44,
+        "dist": 0.12
+       },
+       {
+        "src": "backtest",
+        "date": "2024-09-20",
+        "ticker": "ZGN",
+        "name": "Ermenegildo Zegna N.V. Ordinary Shares",
+        "sector": "Consumer Cyclical",
+        "chg": -14.87,
+        "mc_bn": 2.3,
+        "kategorie": null,
+        "r1": 15.11,
+        "r4": -0.94,
+        "r12": 3.66,
+        "b4": 2.88,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2023-09-15",
+        "ticker": "PLNT",
+        "name": "Planet Fitness, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.53,
+        "mc_bn": 3.7,
+        "kategorie": null,
+        "r1": -9.78,
+        "r4": 1.37,
+        "r12": 34.52,
+        "b4": -2.68,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2024-10-11",
+        "ticker": "IQ",
+        "name": "iQIYI, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.19,
+        "mc_bn": 2.6,
+        "kategorie": null,
+        "r1": -9.02,
+        "r4": -12.03,
+        "r12": -25.94,
+        "b4": 3.21,
+        "dist": 0.14
+       },
+       {
+        "src": "backtest",
+        "date": "2016-12-30",
+        "ticker": "GSAT",
+        "name": "Globalstar, Inc.",
+        "sector": "Consumer Cyclical",
+        "chg": -14.13,
+        "mc_bn": 3.1,
+        "kategorie": null,
+        "r1": 8.23,
+        "r4": 5.06,
+        "r12": 3.8,
+        "b4": 2.43,
+        "dist": 0.14
+       }
+      ],
+      "text": "AI analýza selhala",
+      "ai": "selhalo"
+     }
+    }
+   ],
+   "gainers": [
+    {
+     "ticker": "IQMX",
+     "name": "IQM Quantum Computers Oyj",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 53.74,
+     "price_at_pick": 14.39,
+     "currency": "USD",
+     "market_cap_usd": 2886165142,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 14.39
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "FRVO",
+     "name": "Fervo Energy Company",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Utilities",
+     "change_pct": 45.65,
+     "price_at_pick": 17.58,
+     "currency": "USD",
+     "market_cap_usd": 5186466538,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 17.58
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "ALMR",
+     "name": "Alamar Biosciences, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 38.31,
+     "price_at_pick": 34.01,
+     "currency": "USD",
+     "market_cap_usd": 2363070834,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 34.01
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CoreWeave, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 36.22,
+     "price_at_pick": 55.51,
+     "currency": "USD",
+     "market_cap_usd": 30870538006,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 55.51
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "CBRS",
+     "name": "Cerebras Systems Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 35.33,
+     "price_at_pick": 142.52,
+     "currency": "USD",
+     "market_cap_usd": 34632840476,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 142.52
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "BRVE",
+     "name": "Braveheart Bio, Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Healthcare",
+     "change_pct": 34.65,
+     "price_at_pick": 37.07,
+     "currency": "USD",
+     "market_cap_usd": 3042397597,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 37.07
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "JBL",
+     "name": "Jabil Inc.",
+     "market": "USA",
+     "exchange": "NYSE",
+     "sector": "Technology",
+     "change_pct": 34.31,
+     "price_at_pick": 312.96,
+     "currency": "USD",
+     "market_cap_usd": 32226889251,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 312.96
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    },
+    {
+     "ticker": "QNT",
+     "name": "Quantinuum Inc.",
+     "market": "USA",
+     "exchange": "NASDAQ",
+     "sector": "Technology",
+     "change_pct": 33.74,
+     "price_at_pick": 67.7,
+     "currency": "USD",
+     "market_cap_usd": 3084112288,
+     "duvod": "AI analýza selhala",
+     "zdroje": [],
+     "ai": "selhalo",
+     "history": [
+      {
+       "date": "2026-12-18",
+       "price": 67.7
+      }
+     ],
+     "returns": {},
+     "bench_returns": {},
+     "verdict": "ceka",
+     "typ": "nejasne",
+     "bench": "SPY"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "losers": [
@@ -22,10 +1733,18 @@
       {
        "date": "2026-12-11",
        "price": 24.9
+      },
+      {
+       "date": "2026-12-18",
+       "price": 26.94
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 8.19
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -210,10 +1929,18 @@
       {
        "date": "2026-12-11",
        "price": 10.665
+      },
+      {
+       "date": "2026-12-18",
+       "price": 11.58
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 8.58
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -398,10 +2125,18 @@
       {
        "date": "2026-12-11",
        "price": 25.23
+      },
+      {
+       "date": "2026-12-18",
+       "price": 26.07
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 3.33
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "kategorie": "zluta",
      "bench": "SPY",
@@ -588,10 +2323,18 @@
       {
        "date": "2026-12-11",
        "price": 253.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 253.21
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 0.08
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -613,10 +2356,18 @@
       {
        "date": "2026-12-11",
        "price": 31.01
+      },
+      {
+       "date": "2026-12-18",
+       "price": 29.24
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -5.71
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -638,10 +2389,18 @@
       {
        "date": "2026-12-11",
        "price": 184.26
+      },
+      {
+       "date": "2026-12-18",
+       "price": 192.8
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 4.63
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -663,10 +2422,18 @@
       {
        "date": "2026-12-11",
        "price": 26.72
+      },
+      {
+       "date": "2026-12-18",
+       "price": 25.69
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -3.85
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -688,10 +2455,18 @@
       {
        "date": "2026-12-11",
        "price": 135.82
+      },
+      {
+       "date": "2026-12-18",
+       "price": 133.92
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": -1.4
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -713,10 +2488,18 @@
       {
        "date": "2026-12-11",
        "price": 78.91
+      },
+      {
+       "date": "2026-12-18",
+       "price": 80.82
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 2.42
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -738,10 +2521,18 @@
       {
        "date": "2026-12-11",
        "price": 10.42
+      },
+      {
+       "date": "2026-12-18",
+       "price": 12.73
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 22.17
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -763,10 +2554,18 @@
       {
        "date": "2026-12-11",
        "price": 21.15
+      },
+      {
+       "date": "2026-12-18",
+       "price": 24.03
       }
      ],
-     "returns": {},
-     "bench_returns": {},
+     "returns": {
+      "1w": 13.62
+     },
+     "bench_returns": {
+      "1w": 1.96
+     },
      "verdict": "ceka",
      "typ": "nejasne",
      "bench": "SPY"
@@ -803,13 +2602,19 @@
       {
        "date": "2026-12-11",
        "price": 184.26
+      },
+      {
+       "date": "2026-12-18",
+       "price": 192.8
       }
      ],
      "returns": {
-      "1w": 40.65
+      "1w": 40.65,
+      "2w": 47.16
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "cervena",
@@ -1006,13 +2811,19 @@
       {
        "date": "2026-12-11",
        "price": 60.16
+      },
+      {
+       "date": "2026-12-18",
+       "price": 58.8
       }
      ],
      "returns": {
-      "1w": -6.58
+      "1w": -6.58,
+      "2w": -8.7
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "zelena",
@@ -1209,13 +3020,19 @@
       {
        "date": "2026-12-11",
        "price": 77.53
+      },
+      {
+       "date": "2026-12-18",
+       "price": 79.79
       }
      ],
      "returns": {
-      "1w": 2.12
+      "1w": 2.12,
+      "2w": 5.1
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -1407,13 +3224,19 @@
       {
        "date": "2026-12-11",
        "price": 6.58
+      },
+      {
+       "date": "2026-12-18",
+       "price": 6.61
       }
      ],
      "returns": {
-      "1w": -4.22
+      "1w": -4.22,
+      "2w": -3.78
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "cervena",
@@ -1606,13 +3429,19 @@
       {
        "date": "2026-12-11",
        "price": 252.28
+      },
+      {
+       "date": "2026-12-18",
+       "price": 269.76
       }
      ],
      "returns": {
-      "1w": -3.0
+      "1w": -3.0,
+      "2w": 3.72
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "cervena",
@@ -1807,13 +3636,19 @@
       {
        "date": "2026-12-11",
        "price": 9.1
+      },
+      {
+       "date": "2026-12-18",
+       "price": 8.99
       }
      ],
      "returns": {
-      "1w": -12.84
+      "1w": -12.84,
+      "2w": -13.89
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "cervena",
@@ -2010,13 +3845,19 @@
       {
        "date": "2026-12-11",
        "price": 47.49
+      },
+      {
+       "date": "2026-12-18",
+       "price": 49.35
       }
      ],
      "returns": {
-      "1w": -9.46
+      "1w": -9.46,
+      "2w": -5.91
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "zluta",
@@ -2210,13 +4051,19 @@
       {
        "date": "2026-12-11",
        "price": 18.41
+      },
+      {
+       "date": "2026-12-18",
+       "price": 18.33
       }
      ],
      "returns": {
-      "1w": -9.67
+      "1w": -9.67,
+      "2w": -10.06
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "kategorie": "cervena",
@@ -2413,13 +4260,19 @@
       {
        "date": "2026-12-11",
        "price": 23.96
+      },
+      {
+       "date": "2026-12-18",
+       "price": 23.44
       }
      ],
      "returns": {
-      "1w": -17.52
+      "1w": -17.52,
+      "2w": -19.31
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "zpravy_firmy",
@@ -2451,13 +4304,19 @@
       {
        "date": "2026-12-11",
        "price": 50.62
+      },
+      {
+       "date": "2026-12-18",
+       "price": 58.24
       }
      ],
      "returns": {
-      "1w": -1.75
+      "1w": -1.75,
+      "2w": 13.04
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "odvetvi_trh",
@@ -2489,13 +4348,19 @@
       {
        "date": "2026-12-11",
        "price": 149.03
+      },
+      {
+       "date": "2026-12-18",
+       "price": 181.36
       }
      ],
      "returns": {
-      "1w": 3.47
+      "1w": 3.47,
+      "2w": 25.92
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "zpravy_firmy",
@@ -2526,13 +4391,19 @@
       {
        "date": "2026-12-11",
        "price": 103.18
+      },
+      {
+       "date": "2026-12-18",
+       "price": 109.22
       }
      ],
      "returns": {
-      "1w": -10.33
+      "1w": -10.33,
+      "2w": -5.08
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "prevzeti",
@@ -2562,13 +4433,19 @@
       {
        "date": "2026-12-11",
        "price": 121.64
+      },
+      {
+       "date": "2026-12-18",
+       "price": 137.5
       }
      ],
      "returns": {
-      "1w": -3.46
+      "1w": -3.46,
+      "2w": 9.13
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "nejasne",
@@ -2600,13 +4477,19 @@
       {
        "date": "2026-12-11",
        "price": 4.81
+      },
+      {
+       "date": "2026-12-18",
+       "price": 5.41
       }
      ],
      "returns": {
-      "1w": -14.87
+      "1w": -14.87,
+      "2w": -4.25
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "zpravy_firmy",
@@ -2637,13 +4520,19 @@
       {
        "date": "2026-12-11",
        "price": 16.56
+      },
+      {
+       "date": "2026-12-18",
+       "price": 11.46
       }
      ],
      "returns": {
-      "1w": -8.41
+      "1w": -8.41,
+      "2w": -36.62
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "zpravy_firmy",
@@ -2675,13 +4564,19 @@
       {
        "date": "2026-12-11",
        "price": 175.94
+      },
+      {
+       "date": "2026-12-18",
+       "price": 212.21
       }
      ],
      "returns": {
-      "1w": -18.36
+      "1w": -18.36,
+      "2w": -1.53
      },
      "bench_returns": {
-      "1w": -3.13
+      "1w": -3.13,
+      "2w": -1.23
      },
      "verdict": "ceka",
      "typ": "zpravy_firmy",
@@ -2723,6 +4618,10 @@
       {
        "date": "2026-12-11",
        "price": 31.44
+      },
+      {
+       "date": "2026-12-18",
+       "price": 31.35
       }
      ],
      "returns": {
@@ -2925,6 +4824,10 @@
       {
        "date": "2026-12-11",
        "price": 13.19
+      },
+      {
+       "date": "2026-12-18",
+       "price": 13.88
       }
      ],
      "returns": {
@@ -3129,6 +5032,10 @@
       {
        "date": "2026-12-11",
        "price": 7.88
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.34
       }
      ],
      "returns": {
@@ -3333,6 +5240,10 @@
       {
        "date": "2026-12-11",
        "price": 174.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 168.8
       }
      ],
      "returns": {
@@ -3542,6 +5453,10 @@
       {
        "date": "2026-12-11",
        "price": 44.78
+      },
+      {
+       "date": "2026-12-18",
+       "price": 48.83
       }
      ],
      "returns": {
@@ -3748,6 +5663,10 @@
       {
        "date": "2026-12-11",
        "price": 172.73
+      },
+      {
+       "date": "2026-12-18",
+       "price": 180.87
       }
      ],
      "returns": {
@@ -3953,6 +5872,10 @@
       {
        "date": "2026-12-11",
        "price": 53.04
+      },
+      {
+       "date": "2026-12-18",
+       "price": 53.96
       }
      ],
      "returns": {
@@ -4160,6 +6083,10 @@
       {
        "date": "2026-12-11",
        "price": 31.3
+      },
+      {
+       "date": "2026-12-18",
+       "price": 31.71
       }
      ],
      "returns": {
@@ -4369,6 +6296,10 @@
       {
        "date": "2026-12-11",
        "price": 153.05
+      },
+      {
+       "date": "2026-12-18",
+       "price": 159.0
       }
      ],
      "returns": {
@@ -4413,6 +6344,10 @@
       {
        "date": "2026-12-11",
        "price": 34.5
+      },
+      {
+       "date": "2026-12-18",
+       "price": 34.6
       }
      ],
      "returns": {
@@ -4457,6 +6392,10 @@
       {
        "date": "2026-12-11",
        "price": 29.14
+      },
+      {
+       "date": "2026-12-18",
+       "price": 31.04
       }
      ],
      "returns": {
@@ -4500,6 +6439,10 @@
       {
        "date": "2026-12-11",
        "price": 178.66
+      },
+      {
+       "date": "2026-12-18",
+       "price": 182.29
       }
      ],
      "returns": {
@@ -4545,6 +6488,10 @@
       {
        "date": "2026-12-11",
        "price": 24.9
+      },
+      {
+       "date": "2026-12-18",
+       "price": 26.94
       }
      ],
      "returns": {
@@ -4587,6 +6534,10 @@
       {
        "date": "2026-12-11",
        "price": 64.3
+      },
+      {
+       "date": "2026-12-18",
+       "price": 63.215
       }
      ],
      "returns": {
@@ -4629,6 +6580,10 @@
       {
        "date": "2026-12-11",
        "price": 22.55
+      },
+      {
+       "date": "2026-12-18",
+       "price": 22.57
       }
      ],
      "returns": {
@@ -4671,6 +6626,10 @@
       {
        "date": "2026-12-11",
        "price": 23.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 24.19
       }
      ],
      "returns": {
@@ -4719,17 +6678,23 @@
       {
        "date": "2026-12-11",
        "price": 19.62
+      },
+      {
+       "date": "2026-12-18",
+       "price": 19.45
       }
      ],
      "returns": {
       "1w": 7.33,
-      "2w": 10.35
+      "2w": 10.35,
+      "4w": 10.57
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -4854,17 +6819,23 @@
       {
        "date": "2026-12-11",
        "price": 36.53
+      },
+      {
+       "date": "2026-12-18",
+       "price": 37.23
       }
      ],
      "returns": {
       "1w": 3.88,
-      "2w": 1.34
+      "2w": 1.34,
+      "4w": 1.64
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -5060,17 +7031,23 @@
       {
        "date": "2026-12-11",
        "price": 12.06
+      },
+      {
+       "date": "2026-12-18",
+       "price": 13.19
       }
      ],
      "returns": {
       "1w": 15.14,
-      "2w": 22.5
+      "2w": 22.5,
+      "4w": 11.59
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -5266,17 +7243,23 @@
       {
        "date": "2026-12-11",
        "price": 34.99
+      },
+      {
+       "date": "2026-12-18",
+       "price": 37.24
       }
      ],
      "returns": {
       "1w": 24.2,
-      "2w": 19.19
+      "2w": 19.19,
+      "4w": 13.09
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -5474,17 +7457,23 @@
       {
        "date": "2026-12-11",
        "price": 12.7
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.4
       }
      ],
      "returns": {
       "1w": 1.2,
-      "2w": -5.25
+      "2w": -5.25,
+      "4w": 8.03
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -5680,17 +7669,23 @@
       {
        "date": "2026-12-11",
        "price": 8.64
+      },
+      {
+       "date": "2026-12-18",
+       "price": 9.32
       }
      ],
      "returns": {
       "1w": 16.26,
-      "2w": 45.86
+      "2w": 45.86,
+      "4w": 42.94
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -5889,17 +7884,23 @@
       {
        "date": "2026-12-11",
        "price": 6.25
+      },
+      {
+       "date": "2026-12-18",
+       "price": 6.57
       }
      ],
      "returns": {
       "1w": 21.06,
-      "2w": 25.05
+      "2w": 25.05,
+      "4w": 24.67
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -6095,17 +8096,23 @@
       {
        "date": "2026-12-11",
        "price": 60.16
+      },
+      {
+       "date": "2026-12-18",
+       "price": 58.8
       }
      ],
      "returns": {
       "1w": 4.91,
-      "2w": -17.22
+      "2w": -17.22,
+      "4w": -24.42
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "kategorie": "zluta",
      "bench": "SPY",
      "podobne": {
@@ -6306,17 +8313,23 @@
       {
        "date": "2026-12-11",
        "price": 16.56
+      },
+      {
+       "date": "2026-12-18",
+       "price": 11.46
       }
      ],
      "returns": {
       "1w": 0.0,
-      "2w": 32.36
+      "2w": 32.36,
+      "4w": -16.11
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "vysledky",
      "bench": "SPY"
     },
@@ -6349,17 +8362,23 @@
       {
        "date": "2026-12-11",
        "price": 7.88
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.34
       }
      ],
      "returns": {
       "1w": -15.5,
-      "2w": -13.86
+      "2w": -13.86,
+      "4w": -24.64
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "nejasne",
      "bench": "SPY"
     },
@@ -6392,17 +8411,23 @@
       {
        "date": "2026-12-11",
        "price": 9.81
+      },
+      {
+       "date": "2026-12-18",
+       "price": 9.6
       }
      ],
      "returns": {
       "1w": -2.53,
-      "2w": -5.96
+      "2w": -5.96,
+      "4w": -13.28
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "nejasne",
      "bench": "SPY"
     },
@@ -6435,17 +8460,23 @@
       {
        "date": "2026-12-11",
        "price": 170.09
+      },
+      {
+       "date": "2026-12-18",
+       "price": 170.3
       }
      ],
      "returns": {
       "1w": 20.6,
-      "2w": 20.64
+      "2w": 20.64,
+      "4w": 20.5
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ano",
      "typ": "nejasne",
      "bench": "SPY"
     },
@@ -6484,17 +8515,23 @@
       {
        "date": "2026-12-11",
        "price": 61.75
+      },
+      {
+       "date": "2026-12-18",
+       "price": 61.84
       }
      ],
      "returns": {
       "1w": 0.47,
-      "2w": 0.9
+      "2w": 0.9,
+      "4w": 0.65
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "prevzeti",
      "bench": "SPY"
     },
@@ -6532,17 +8569,23 @@
       {
        "date": "2026-12-11",
        "price": 81.25
+      },
+      {
+       "date": "2026-12-18",
+       "price": 81.5
       }
      ],
      "returns": {
       "1w": 7.04,
-      "2w": 9.52
+      "2w": 9.52,
+      "4w": 3.62
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "vysledky",
      "bench": "SPY"
     },
@@ -6577,17 +8620,23 @@
       {
        "date": "2026-12-11",
        "price": 47.76
+      },
+      {
+       "date": "2026-12-18",
+       "price": 45.95
       }
      ],
      "returns": {
       "1w": 11.43,
-      "2w": 13.34
+      "2w": 13.34,
+      "4w": -4.53
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "nejasne",
      "bench": "SPY"
     },
@@ -6620,17 +8669,23 @@
       {
        "date": "2026-12-11",
        "price": 62.74
+      },
+      {
+       "date": "2026-12-18",
+       "price": 62.32
       }
      ],
      "returns": {
       "1w": -2.95,
-      "2w": -2.46
+      "2w": -2.46,
+      "4w": -4.3
      },
      "bench_returns": {
       "1w": 5.58,
-      "2w": 5.55
+      "2w": 5.55,
+      "4w": 4.25
      },
-     "verdict": "ceka",
+     "verdict": "ne",
      "typ": "nejasne",
      "bench": "SPY"
     }
@@ -6672,6 +8727,10 @@
       {
        "date": "2026-12-11",
        "price": 4.47
+      },
+      {
+       "date": "2026-12-18",
+       "price": 3.975
       }
      ],
      "returns": {
@@ -6884,6 +8943,10 @@
       {
        "date": "2026-12-11",
        "price": 15.81
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.72
       }
      ],
      "returns": {
@@ -7096,6 +9159,10 @@
       {
        "date": "2026-12-11",
        "price": 28.65
+      },
+      {
+       "date": "2026-12-18",
+       "price": 27.8
       }
      ],
      "returns": {
@@ -7308,6 +9375,10 @@
       {
        "date": "2026-12-11",
        "price": 16.79
+      },
+      {
+       "date": "2026-12-18",
+       "price": 18.07
       }
      ],
      "returns": {
@@ -7520,6 +9591,10 @@
       {
        "date": "2026-12-11",
        "price": 12.91
+      },
+      {
+       "date": "2026-12-18",
+       "price": 12.99
       }
      ],
      "returns": {
@@ -7732,6 +9807,10 @@
       {
        "date": "2026-12-11",
        "price": 7.75
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.91
       }
      ],
      "returns": {
@@ -7944,6 +10023,10 @@
       {
        "date": "2026-12-11",
        "price": 10.27
+      },
+      {
+       "date": "2026-12-18",
+       "price": 11.25
       }
      ],
      "returns": {
@@ -8156,6 +10239,10 @@
       {
        "date": "2026-12-11",
        "price": 46.85
+      },
+      {
+       "date": "2026-12-18",
+       "price": 46.45
       }
      ],
      "returns": {
@@ -8370,6 +10457,10 @@
       {
        "date": "2026-12-11",
        "price": 253.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 253.21
       }
      ],
      "returns": {
@@ -8419,6 +10510,10 @@
       {
        "date": "2026-12-11",
        "price": 85.62
+      },
+      {
+       "date": "2026-12-18",
+       "price": 87.57
       }
      ],
      "returns": {
@@ -8468,6 +10563,10 @@
       {
        "date": "2026-12-11",
        "price": 7.88
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.34
       }
      ],
      "returns": {
@@ -8517,6 +10616,10 @@
       {
        "date": "2026-12-11",
        "price": 26.88
+      },
+      {
+       "date": "2026-12-18",
+       "price": 31.04
       }
      ],
      "returns": {
@@ -8566,6 +10669,10 @@
       {
        "date": "2026-12-11",
        "price": 60.98
+      },
+      {
+       "date": "2026-12-18",
+       "price": 65.5
       }
      ],
      "returns": {
@@ -8615,6 +10722,10 @@
       {
        "date": "2026-12-11",
        "price": 17.56
+      },
+      {
+       "date": "2026-12-18",
+       "price": 13.52
       }
      ],
      "returns": {
@@ -8664,6 +10775,10 @@
       {
        "date": "2026-12-11",
        "price": 12.07
+      },
+      {
+       "date": "2026-12-18",
+       "price": 18.08
       }
      ],
      "returns": {
@@ -8713,6 +10828,10 @@
       {
        "date": "2026-12-11",
        "price": 33.31
+      },
+      {
+       "date": "2026-12-18",
+       "price": 40.42
       }
      ],
      "returns": {
@@ -8771,6 +10890,10 @@
       {
        "date": "2026-12-11",
        "price": 5.17
+      },
+      {
+       "date": "2026-12-18",
+       "price": 5.48
       }
      ],
      "returns": {
@@ -8927,6 +11050,10 @@
       {
        "date": "2026-12-11",
        "price": 574.78
+      },
+      {
+       "date": "2026-12-18",
+       "price": 699.42
       }
      ],
      "returns": {
@@ -9143,6 +11270,10 @@
       {
        "date": "2026-12-11",
        "price": 27.28
+      },
+      {
+       "date": "2026-12-18",
+       "price": 24.77
       }
      ],
      "returns": {
@@ -9359,6 +11490,10 @@
       {
        "date": "2026-12-11",
        "price": 43.15
+      },
+      {
+       "date": "2026-12-18",
+       "price": 44.98
       }
      ],
      "returns": {
@@ -9575,6 +11710,10 @@
       {
        "date": "2026-12-11",
        "price": 8.922
+      },
+      {
+       "date": "2026-12-18",
+       "price": 8.566
       }
      ],
      "returns": {
@@ -9791,6 +11930,10 @@
       {
        "date": "2026-12-11",
        "price": 17.55
+      },
+      {
+       "date": "2026-12-18",
+       "price": 19.86
       }
      ],
      "returns": {
@@ -10007,6 +12150,10 @@
       {
        "date": "2026-12-11",
        "price": 14.5
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.7
       }
      ],
      "returns": {
@@ -10223,6 +12370,10 @@
       {
        "date": "2026-12-11",
        "price": 33.66
+      },
+      {
+       "date": "2026-12-18",
+       "price": 38.56
       }
      ],
      "returns": {
@@ -10441,6 +12592,10 @@
       {
        "date": "2026-12-11",
        "price": 448.53
+      },
+      {
+       "date": "2026-12-18",
+       "price": 450.08
       }
      ],
      "returns": {
@@ -10494,6 +12649,10 @@
       {
        "date": "2026-12-11",
        "price": 16.96
+      },
+      {
+       "date": "2026-12-18",
+       "price": 17.96
       }
      ],
      "returns": {
@@ -10547,6 +12706,10 @@
       {
        "date": "2026-12-11",
        "price": 18.2
+      },
+      {
+       "date": "2026-12-18",
+       "price": 20.64
       }
      ],
      "returns": {
@@ -10600,6 +12763,10 @@
       {
        "date": "2026-12-11",
        "price": 52.69
+      },
+      {
+       "date": "2026-12-18",
+       "price": 47.37
       }
      ],
      "returns": {
@@ -10653,6 +12820,10 @@
       {
        "date": "2026-12-11",
        "price": 61.55
+      },
+      {
+       "date": "2026-12-18",
+       "price": 61.73
       }
      ],
      "returns": {
@@ -10706,6 +12877,10 @@
       {
        "date": "2026-12-11",
        "price": 16.45
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.68
       }
      ],
      "returns": {
@@ -10759,6 +12934,10 @@
       {
        "date": "2026-12-11",
        "price": 90.25
+      },
+      {
+       "date": "2026-12-18",
+       "price": 91.99
       }
      ],
      "returns": {
@@ -10812,6 +12991,10 @@
       {
        "date": "2026-12-11",
        "price": 7.075
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.71
       }
      ],
      "returns": {
@@ -10874,6 +13057,10 @@
       {
        "date": "2026-12-11",
        "price": 14.85
+      },
+      {
+       "date": "2026-12-18",
+       "price": 15.64
       }
      ],
      "returns": {
@@ -11094,6 +13281,10 @@
       {
        "date": "2026-12-11",
        "price": 6.5
+      },
+      {
+       "date": "2026-12-18",
+       "price": 6.25
       }
      ],
      "returns": {
@@ -11314,6 +13505,10 @@
       {
        "date": "2026-12-11",
        "price": 2.38
+      },
+      {
+       "date": "2026-12-18",
+       "price": 2.47
       }
      ],
      "returns": {
@@ -11534,6 +13729,10 @@
       {
        "date": "2026-12-11",
        "price": 94.78
+      },
+      {
+       "date": "2026-12-18",
+       "price": 100.53
       }
      ],
      "returns": {
@@ -11754,6 +13953,10 @@
       {
        "date": "2026-12-11",
        "price": 75.55
+      },
+      {
+       "date": "2026-12-18",
+       "price": 79.14
       }
      ],
      "returns": {
@@ -11974,6 +14177,10 @@
       {
        "date": "2026-12-11",
        "price": 7.72
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.57
       }
      ],
      "returns": {
@@ -12194,6 +14401,10 @@
       {
        "date": "2026-12-11",
        "price": 4.76
+      },
+      {
+       "date": "2026-12-18",
+       "price": 4.88
       }
      ],
      "returns": {
@@ -12414,6 +14625,10 @@
       {
        "date": "2026-12-11",
        "price": 170.96
+      },
+      {
+       "date": "2026-12-18",
+       "price": 171.22
       }
      ],
      "returns": {
@@ -12636,6 +14851,10 @@
       {
        "date": "2026-12-11",
        "price": 3893.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 3639.0
       }
      ],
      "returns": {
@@ -12693,6 +14912,10 @@
       {
        "date": "2026-12-11",
        "price": 25.76
+      },
+      {
+       "date": "2026-12-18",
+       "price": 26.22
       }
      ],
      "returns": {
@@ -12750,6 +14973,10 @@
       {
        "date": "2026-12-11",
        "price": 9.93
+      },
+      {
+       "date": "2026-12-18",
+       "price": 9.96
       }
      ],
      "returns": {
@@ -12807,6 +15034,10 @@
       {
        "date": "2026-12-11",
        "price": 255.85
+      },
+      {
+       "date": "2026-12-18",
+       "price": 262.2
       }
      ],
      "returns": {
@@ -12864,6 +15095,10 @@
       {
        "date": "2026-12-11",
        "price": 61.94
+      },
+      {
+       "date": "2026-12-18",
+       "price": 65.15
       }
      ],
      "returns": {
@@ -12921,6 +15156,10 @@
       {
        "date": "2026-12-11",
        "price": 145.24
+      },
+      {
+       "date": "2026-12-18",
+       "price": 142.67
       }
      ],
      "returns": {
@@ -12978,6 +15217,10 @@
       {
        "date": "2026-12-11",
        "price": 8.57
+      },
+      {
+       "date": "2026-12-18",
+       "price": 8.54
       }
      ],
      "returns": {
@@ -13035,6 +15278,10 @@
       {
        "date": "2026-12-11",
        "price": 16.27
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.99
       }
      ],
      "returns": {
@@ -13101,17 +15348,23 @@
       {
        "date": "2026-12-11",
        "price": 312.26
+      },
+      {
+       "date": "2026-12-18",
+       "price": 319.8
       }
      ],
      "returns": {
       "1w": -0.56,
       "2w": -2.23,
-      "4w": -10.77
+      "4w": -10.77,
+      "8w": 12.34
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "kategorie": null,
@@ -13325,17 +15578,23 @@
       {
        "date": "2026-12-11",
        "price": 21.15
+      },
+      {
+       "date": "2026-12-18",
+       "price": 23.61
       }
      ],
      "returns": {
       "1w": 6.56,
       "2w": -19.57,
-      "4w": -25.68
+      "4w": -25.68,
+      "8w": -2.52
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "kategorie": null,
@@ -13549,17 +15808,23 @@
       {
        "date": "2026-12-11",
        "price": 74.55
+      },
+      {
+       "date": "2026-12-18",
+       "price": 80.45
       }
      ],
      "returns": {
       "1w": -5.52,
       "2w": -15.25,
-      "4w": -25.9
+      "4w": -25.9,
+      "8w": -6.3
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "kategorie": null,
@@ -13773,17 +16038,23 @@
       {
        "date": "2026-12-11",
        "price": 18.9
+      },
+      {
+       "date": "2026-12-18",
+       "price": 17.87
       }
      ],
      "returns": {
       "1w": 6.54,
       "2w": 15.1,
-      "4w": 6.26
+      "4w": 6.26,
+      "8w": 2.58
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ano",
      "kategorie": null,
@@ -13997,17 +16268,23 @@
       {
        "date": "2026-12-11",
        "price": 73.3
+      },
+      {
+       "date": "2026-12-18",
+       "price": 71.93
       }
      ],
      "returns": {
       "1w": -0.52,
       "2w": 1.47,
-      "4w": -16.08
+      "4w": -16.08,
+      "8w": -3.62
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "kategorie": null,
@@ -14221,17 +16498,23 @@
       {
        "date": "2026-12-11",
        "price": 103.6
+      },
+      {
+       "date": "2026-12-18",
+       "price": 112.6
       }
      ],
      "returns": {
       "1w": -3.31,
       "2w": -23.88,
-      "4w": -29.86
+      "4w": -29.86,
+      "8w": -18.99
      },
      "bench_returns": {
       "1w": 1.73,
       "2w": 1.98,
-      "4w": -1.59
+      "4w": -1.59,
+      "8w": 0.12
      },
      "verdict": "ne",
      "kategorie": null,
@@ -14445,17 +16728,23 @@
       {
        "date": "2026-12-11",
        "price": 4.44
+      },
+      {
+       "date": "2026-12-18",
+       "price": 4.6
       }
      ],
      "returns": {
       "1w": -12.52,
       "2w": -31.29,
-      "4w": -45.5
+      "4w": -45.5,
+      "8w": -40.03
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "kategorie": null,
@@ -14669,17 +16958,23 @@
       {
        "date": "2026-12-11",
        "price": 180.63
+      },
+      {
+       "date": "2026-12-18",
+       "price": 173.3
       }
      ],
      "returns": {
       "1w": 4.92,
       "2w": 7.48,
-      "4w": -4.08
+      "4w": -4.08,
+      "8w": 0.32
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ano",
      "kategorie": null,
@@ -14895,17 +17190,23 @@
       {
        "date": "2026-12-11",
        "price": 46.55
+      },
+      {
+       "date": "2026-12-18",
+       "price": 46.54
       }
      ],
      "returns": {
       "1w": -0.28,
       "2w": -0.2,
-      "4w": 0.87
+      "4w": 0.87,
+      "8w": 1.44
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ano",
      "typ": null,
@@ -14956,17 +17257,23 @@
       {
        "date": "2026-12-11",
        "price": 34.14
+      },
+      {
+       "date": "2026-12-18",
+       "price": 34.75
       }
      ],
      "returns": {
       "1w": -4.67,
       "2w": -8.79,
-      "4w": -18.38
+      "4w": -18.38,
+      "8w": -24.24
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "typ": null,
@@ -15017,17 +17324,23 @@
       {
        "date": "2026-12-11",
        "price": 300.7
+      },
+      {
+       "date": "2026-12-18",
+       "price": 289.5
       }
      ],
      "returns": {
       "1w": 3.19,
       "2w": 6.67,
-      "4w": 2.53
+      "4w": 2.53,
+      "8w": 6.16
      },
      "bench_returns": {
       "1w": 1.73,
       "2w": 1.98,
-      "4w": -1.59
+      "4w": -1.59,
+      "8w": 0.12
      },
      "verdict": "ano",
      "typ": null,
@@ -15078,17 +17391,23 @@
       {
        "date": "2026-12-11",
        "price": 82.68
+      },
+      {
+       "date": "2026-12-18",
+       "price": 84.35
       }
      ],
      "returns": {
       "1w": 8.5,
       "2w": 5.91,
-      "4w": 0.85
+      "4w": 0.85,
+      "8w": 13.21
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ano",
      "typ": null,
@@ -15139,17 +17458,23 @@
       {
        "date": "2026-12-11",
        "price": 13.45
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.11
       }
      ],
      "returns": {
       "1w": 11.1,
       "2w": 4.32,
-      "4w": -10.73
+      "4w": -10.73,
+      "8w": 1.66
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "typ": null,
@@ -15200,17 +17525,23 @@
       {
        "date": "2026-12-11",
        "price": 33.51
+      },
+      {
+       "date": "2026-12-18",
+       "price": 36.04
       }
      ],
      "returns": {
       "1w": 0.08,
       "2w": -12.27,
-      "4w": -1.44
+      "4w": -1.44,
+      "8w": 48.43
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ano",
      "typ": null,
@@ -15261,17 +17592,23 @@
       {
        "date": "2026-12-11",
        "price": 127.3
+      },
+      {
+       "date": "2026-12-18",
+       "price": 148.83
       }
      ],
      "returns": {
       "1w": 0.66,
       "2w": 0.0,
-      "4w": -13.88
+      "4w": -13.88,
+      "8w": 7.24
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ne",
      "typ": null,
@@ -15322,17 +17659,23 @@
       {
        "date": "2026-12-11",
        "price": 55.09
+      },
+      {
+       "date": "2026-12-18",
+       "price": 56.49
       }
      ],
      "returns": {
       "1w": -6.21,
       "2w": -1.43,
-      "4w": -1.07
+      "4w": -1.07,
+      "8w": 7.91
      },
      "bench_returns": {
       "1w": -0.56,
       "2w": -3.25,
-      "4w": -9.23
+      "4w": -9.23,
+      "8w": -5.37
      },
      "verdict": "ano",
      "typ": null,
@@ -15392,6 +17735,10 @@
       {
        "date": "2026-12-11",
        "price": 6.62
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.44
       }
      ],
      "returns": {
@@ -15622,6 +17969,10 @@
       {
        "date": "2026-12-11",
        "price": 34.99
+      },
+      {
+       "date": "2026-12-18",
+       "price": 37.24
       }
      ],
      "returns": {
@@ -15852,6 +18203,10 @@
       {
        "date": "2026-12-11",
        "price": 12.07
+      },
+      {
+       "date": "2026-12-18",
+       "price": 18.08
       }
      ],
      "returns": {
@@ -16082,6 +18437,10 @@
       {
        "date": "2026-12-11",
        "price": 27.84
+      },
+      {
+       "date": "2026-12-18",
+       "price": 29.0
       }
      ],
      "returns": {
@@ -16312,6 +18671,10 @@
       {
        "date": "2026-12-11",
        "price": 127.33
+      },
+      {
+       "date": "2026-12-18",
+       "price": 146.65
       }
      ],
      "returns": {
@@ -16542,6 +18905,10 @@
       {
        "date": "2026-12-11",
        "price": 104.2
+      },
+      {
+       "date": "2026-12-18",
+       "price": 123.62
       }
      ],
      "returns": {
@@ -16772,6 +19139,10 @@
       {
        "date": "2026-12-11",
        "price": 74.01
+      },
+      {
+       "date": "2026-12-18",
+       "price": 83.75
       }
      ],
      "returns": {
@@ -17002,6 +19373,10 @@
       {
        "date": "2026-12-11",
        "price": 31.38
+      },
+      {
+       "date": "2026-12-18",
+       "price": 36.94
       }
      ],
      "returns": {
@@ -17234,6 +19609,10 @@
       {
        "date": "2026-12-11",
        "price": 4.44
+      },
+      {
+       "date": "2026-12-18",
+       "price": 4.6
       }
      ],
      "returns": {
@@ -17301,6 +19680,10 @@
       {
        "date": "2026-12-11",
        "price": 60.98
+      },
+      {
+       "date": "2026-12-18",
+       "price": 65.5
       }
      ],
      "returns": {
@@ -17368,6 +19751,10 @@
       {
        "date": "2026-12-11",
        "price": 40.87
+      },
+      {
+       "date": "2026-12-18",
+       "price": 40.4
       }
      ],
      "returns": {
@@ -17435,6 +19822,10 @@
       {
        "date": "2026-12-11",
        "price": 22.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 22.16
       }
      ],
      "returns": {
@@ -17502,6 +19893,10 @@
       {
        "date": "2026-12-11",
        "price": 59.7
+      },
+      {
+       "date": "2026-12-18",
+       "price": 56.05
       }
      ],
      "returns": {
@@ -17569,6 +19964,10 @@
       {
        "date": "2026-12-11",
        "price": 15.88
+      },
+      {
+       "date": "2026-12-18",
+       "price": 14.37
       }
      ],
      "returns": {
@@ -17636,6 +20035,10 @@
       {
        "date": "2026-12-11",
        "price": 811.0
+      },
+      {
+       "date": "2026-12-18",
+       "price": 787.3
       }
      ],
      "returns": {
@@ -17703,6 +20106,10 @@
       {
        "date": "2026-12-11",
        "price": 611.59
+      },
+      {
+       "date": "2026-12-18",
+       "price": 633.13
       }
      ],
      "returns": {
@@ -17779,6 +20186,10 @@
       {
        "date": "2026-12-11",
        "price": 44.78
+      },
+      {
+       "date": "2026-12-18",
+       "price": 55.01
       }
      ],
      "returns": {
@@ -18013,6 +20424,10 @@
       {
        "date": "2026-12-11",
        "price": 33.66
+      },
+      {
+       "date": "2026-12-18",
+       "price": 38.56
       }
      ],
      "returns": {
@@ -18247,6 +20662,10 @@
       {
        "date": "2026-12-11",
        "price": 16.13
+      },
+      {
+       "date": "2026-12-18",
+       "price": 18.13
       }
      ],
      "returns": {
@@ -18481,6 +20900,10 @@
       {
        "date": "2026-12-11",
        "price": 4.585
+      },
+      {
+       "date": "2026-12-18",
+       "price": 5.075
       }
      ],
      "returns": {
@@ -18715,6 +21138,10 @@
       {
        "date": "2026-12-11",
        "price": 151.81
+      },
+      {
+       "date": "2026-12-18",
+       "price": 139.03
       }
      ],
      "returns": {
@@ -18949,6 +21376,10 @@
       {
        "date": "2026-12-11",
        "price": 8.42
+      },
+      {
+       "date": "2026-12-18",
+       "price": 9.95
       }
      ],
      "returns": {
@@ -19183,6 +21614,10 @@
       {
        "date": "2026-12-11",
        "price": 12.06
+      },
+      {
+       "date": "2026-12-18",
+       "price": 13.19
       }
      ],
      "returns": {
@@ -19417,6 +21852,10 @@
       {
        "date": "2026-12-11",
        "price": 15.17
+      },
+      {
+       "date": "2026-12-18",
+       "price": 20.64
       }
      ],
      "returns": {
@@ -19653,6 +22092,10 @@
       {
        "date": "2026-12-11",
        "price": 14.85
+      },
+      {
+       "date": "2026-12-18",
+       "price": 15.64
       }
      ],
      "returns": {
@@ -19723,6 +22166,10 @@
       },
       {
        "date": "2026-12-11",
+       "price": 4.0
+      },
+      {
+       "date": "2026-12-18",
        "price": 4.0
       }
      ],
@@ -19795,6 +22242,10 @@
       {
        "date": "2026-12-11",
        "price": 31.56
+      },
+      {
+       "date": "2026-12-18",
+       "price": 31.45
       }
      ],
      "returns": {
@@ -19866,6 +22317,10 @@
       {
        "date": "2026-12-11",
        "price": 196.2
+      },
+      {
+       "date": "2026-12-18",
+       "price": 196.69
       }
      ],
      "returns": {
@@ -19937,6 +22392,10 @@
       {
        "date": "2026-12-11",
        "price": 7.36
+      },
+      {
+       "date": "2026-12-18",
+       "price": 7.29
       }
      ],
      "returns": {
@@ -20008,6 +22467,10 @@
       {
        "date": "2026-12-11",
        "price": 47.49
+      },
+      {
+       "date": "2026-12-18",
+       "price": 49.35
       }
      ],
      "returns": {
@@ -20079,6 +22542,10 @@
       {
        "date": "2026-12-11",
        "price": 4.76
+      },
+      {
+       "date": "2026-12-18",
+       "price": 4.88
       }
      ],
      "returns": {
@@ -20150,6 +22617,10 @@
       {
        "date": "2026-12-11",
        "price": 29.3
+      },
+      {
+       "date": "2026-12-18",
+       "price": 29.67
       }
      ],
      "returns": {

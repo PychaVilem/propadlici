@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "fields": [
   "ticker",
   "name",
@@ -124,6 +124,12 @@
   [
    "AARD",
    "Aardvark Therapeutics, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "AASE",
+   "Agassi Sports Entertainment Corp.",
    "USD",
    "NASDAQ"
   ],
@@ -3332,6 +3338,12 @@
    "NASDAQ"
   ],
   [
+   "AVRX",
+   "Avere Therapeutics, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "AVT",
    "Avnet, Inc.",
    "USD",
@@ -3486,12 +3498,6 @@
    "Acuity Inc.",
    "USD",
    "NYSE"
-  ],
-  [
-   "AYTU",
-   "Aytu BioPharma, Inc.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "AZ",
@@ -5295,7 +5301,7 @@
   ],
   [
    "BRK-B",
-   "Berkshire Hathaway Inc. New",
+   "Berkshire Hathaway Inc.",
    "USD",
    "NYSE"
   ],
@@ -9722,12 +9728,6 @@
    "NASDAQ"
   ],
   [
-   "DRMA",
-   "Dermata Therapeutics, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "DRS",
    "Leonardo DRS, Inc.",
    "USD",
@@ -11648,6 +11648,12 @@
    "NASDAQ"
   ],
   [
+   "FBLL",
+   "Football Manager SPAC Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "FBNC",
    "First Bancorp",
    "USD",
@@ -11914,6 +11920,12 @@
   [
    "FFIV",
    "F5, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "FFM",
+   "Fairmount Biotech Opportunities Corp.",
    "USD",
    "NASDAQ"
   ],
@@ -12304,6 +12316,12 @@
   [
    "FMNB",
    "Farmers National Banc Corp.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "FMND",
+   "Formind Group Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -12852,12 +12870,6 @@
    "H. B. Fuller Company",
    "USD",
    "NYSE"
-  ],
-  [
-   "FULC",
-   "Fulcrum Therapeutics, Inc.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "FULT",
@@ -16736,12 +16748,6 @@
    "NASDAQ"
   ],
   [
-   "IRDM",
-   "Iridium Communications Inc",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "IREN",
    "IREN Limited",
    "USD",
@@ -17016,12 +17022,6 @@
    "Jack In The Box Inc.",
    "USD",
    "NASDAQ"
-  ],
-  [
-   "JACS",
-   "Jackson Acquisition Company II Ordinary Shares",
-   "USD",
-   "NYSE"
   ],
   [
    "JAGU",
@@ -18814,6 +18814,12 @@
   [
    "LIQT",
    "LiqTech International, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "LIS",
+   "LIS Technologies Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -22976,12 +22982,6 @@
    "Londýn"
   ],
   [
-   "NXTC",
-   "NextCure, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "NXTS",
    "Nexentis Technologies Inc.",
    "USD",
@@ -23238,12 +23238,6 @@
    "Organigram Global Inc.",
    "USD",
    "NASDAQ"
-  ],
-  [
-   "OGN",
-   "Organon & Co.",
-   "USD",
-   "NYSE"
   ],
   [
    "OGS",
@@ -27434,12 +27428,6 @@
    "NYSE American"
   ],
   [
-   "RYET",
-   "Ruanyun Edai Technology Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "RYM",
    "RYTHM, Inc.",
    "USD",
@@ -28886,6 +28874,12 @@
    "NYSE American"
   ],
   [
+   "SLTE",
+   "Slate Medicines, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "SLVM",
    "Sylvamo Corporation",
    "USD",
@@ -29822,12 +29816,6 @@
    "NYSE"
   ],
   [
-   "STEM",
-   "Stem, Inc.",
-   "USD",
-   "NYSE"
-  ],
-  [
    "STEP",
    "StepStone Group Inc.",
    "USD",
@@ -30393,7 +30381,7 @@
   ],
   [
    "SYY",
-   "Sysco Corporation",
+   "Sysco Holdings Corporation",
    "USD",
    "NYSE"
   ],
@@ -31558,12 +31546,6 @@
   [
    "TRI",
    "Thomson Reuters Corp",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "TRIB",
-   "Trinity Biotech plc",
    "USD",
    "NASDAQ"
   ],
