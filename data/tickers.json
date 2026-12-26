@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "fields": [
   "ticker",
   "name",
@@ -138,6 +138,12 @@
    "American Assets Trust, Inc.",
    "USD",
    "NYSE"
+  ],
+  [
+   "AATD",
+   "Serapha Bio, Inc.",
+   "USD",
+   "NASDAQ"
   ],
   [
    "AAUC",
@@ -1203,7 +1209,7 @@
   ],
   [
    "AIN",
-   "Albany International Corporation",
+   "Albany Innovative Materials, Inc.",
    "USD",
    "NYSE"
   ],
@@ -4226,8 +4232,8 @@
    "NASDAQ"
   ],
   [
-   "BEPC",
-   "Brookfield Renewable Corporation Brookfield Renewable Corporation Subordinate Voting Shares",
+   "BEP",
+   "Brookfield Renewable Partners Inc. Subordinate Voting Shares",
    "USD",
    "NYSE"
   ],
@@ -5102,12 +5108,6 @@
    "Stockholm"
   ],
   [
-   "BOLD",
-   "Boundless Bio, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "BOLT",
    "Bolt Biotherapeutics, Inc.",
    "USD",
@@ -5220,12 +5220,6 @@
    "Broadridge Financial Solutions, Inc.",
    "USD",
    "NYSE"
-  ],
-  [
-   "BRAG",
-   "Bragg Gaming Group Inc.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "BRAI",
@@ -5856,12 +5850,6 @@
    "CaixaBank, S.A.",
    "EUR",
    "Madrid"
-  ],
-  [
-   "CABO",
-   "Cable One, Inc.",
-   "USD",
-   "NYSE"
   ],
   [
    "CABR",
@@ -6828,12 +6816,6 @@
    "Chemung Financial Corp",
    "USD",
    "NASDAQ"
-  ],
-  [
-   "CHMI",
-   "Cherry Hill Mortgage Investment Corporation",
-   "USD",
-   "NYSE"
   ],
   [
    "CHNR",
@@ -8120,12 +8102,6 @@
    "NYSE"
   ],
   [
-   "CRIS",
-   "Curis, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "CRK",
    "Comstock Resources, Inc.",
    "USD",
@@ -8322,12 +8298,6 @@
    "D/B/A Centerspace",
    "USD",
    "NYSE"
-  ],
-  [
-   "CSTE",
-   "Caesarstone Ltd.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "CSTL",
@@ -10678,6 +10648,12 @@
   [
    "ENGS",
    "Energys Group Limited",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "ENGY",
+   "Expion Energy, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -16700,6 +16676,12 @@
    "NASDAQ"
   ],
   [
+   "IPXX",
+   "Inflection Point Mach X Bleichroeder Corp",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "IQ",
    "iQIYI, Inc.",
    "USD",
@@ -18332,12 +18314,6 @@
    "NYSE"
   ],
   [
-   "LAWR",
-   "Robot Consulting Co., Ltd.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "LAZ",
    "Lazard, Inc.",
    "USD",
@@ -18519,7 +18495,7 @@
   ],
   [
    "LEN-B",
-   "Lennar Corporation Class B",
+   "Lennar Corporation",
    "USD",
    "NYSE"
   ],
@@ -19190,12 +19166,6 @@
    "NASDAQ"
   ],
   [
-   "LRE",
-   "Lead Real Estate Co., Ltd",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "LRMR",
    "Larimar Therapeutics, Inc.",
    "USD",
@@ -19396,12 +19366,6 @@
   [
    "LVS",
    "Las Vegas Sands Corp.",
-   "USD",
-   "NYSE"
-  ],
-  [
-   "LVWR",
-   "LiveWire Group, Inc.",
    "USD",
    "NYSE"
   ],
@@ -20422,12 +20386,6 @@
   [
    "MKTW",
    "MarketWise, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "MKTX",
-   "MarketAxess Holdings, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -22047,7 +22005,7 @@
   ],
   [
    "NIVF",
-   "NewGenIvf Group Limited",
+   "NewGen Global Limited",
    "USD",
    "NASDAQ"
   ],
@@ -22646,6 +22604,12 @@
    "NASDAQ"
   ],
   [
+   "NTZ",
+   "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)",
+   "USD",
+   "NYSE"
+  ],
+  [
    "NU",
    "Nu Holdings Ltd. Ordinary Shares",
    "USD",
@@ -23026,6 +22990,12 @@
   [
    "OABI",
    "OmniAb, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "OAKH",
+   "Oak Hill Bio Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -26078,12 +26048,6 @@
    "Xetra"
   ],
   [
-   "RACC",
-   "Research Alliance Corporation III",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "RACD",
    "Research Alliance Corporation IV",
    "USD",
@@ -28551,7 +28515,7 @@
   ],
   [
    "SILO",
-   "Silo Pharma, Inc.",
+   "Silo Innovations, Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -34782,12 +34746,6 @@
    "Xponential Fitness, Inc.",
    "USD",
    "NYSE"
-  ],
-  [
-   "XPON",
-   "Expion Energy, Inc.",
-   "USD",
-   "NASDAQ"
   ],
   [
    "XPRO",

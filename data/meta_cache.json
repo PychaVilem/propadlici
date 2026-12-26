@@ -24658,7 +24658,7 @@
   "fetched": "2026-11-30"
  },
  "DPU": {
-  "shares_tried": "2026-12-19"
+  "shares_tried": "2026-12-26"
  },
  "HLP": {
   "shares_tried": "2026-11-30",
@@ -26853,7 +26853,12 @@
   "shares_tried": "2026-11-30",
   "shares": 285670318,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2026-12-26",
+  "name": "Almonty Industries Inc.",
+  "sector": "Basic Materials",
+  "industry": "Other Industrial Metals & Mining",
+  "exchange": "NasdaqCM"
  },
  "STKS": {
   "shares_tried": "2026-11-30",
@@ -27766,7 +27771,10 @@
   "exchange": "NasdaqGS"
  },
  "SLTE": {
-  "shares_tried": "2026-12-19"
+  "shares_tried": "2026-12-26",
+  "shares": 50878942,
+  "currency": "USD",
+  "fetched": "2026-12-26"
  },
  "AGXI": {
   "shares_tried": "2026-12-19",
@@ -27845,5 +27853,37 @@
   "shares": 158790885,
   "currency": "USD",
   "fetched": "2026-12-19"
+ },
+ "AATD": {
+  "shares_tried": "2026-12-26",
+  "shares": 10902740,
+  "currency": "USD",
+  "fetched": "2026-12-26"
+ },
+ "LIS": {
+  "shares_tried": "2026-12-26",
+  "shares": 74811408,
+  "currency": "USD",
+  "fetched": "2026-12-26"
+ },
+ "CDNS": {
+  "shares_tried": "2026-12-26",
+  "shares": 274379000,
+  "currency": "USD",
+  "fetched": "2026-12-26",
+  "profile_tried": "2026-12-26",
+  "name": "Cadence Design Systems, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "exchange": "NasdaqGS"
+ },
+ "OAKH": {
+  "shares_tried": "2026-12-26"
+ },
+ "FFM": {
+  "shares_tried": "2026-12-26",
+  "shares": 7800000,
+  "currency": "USD",
+  "fetched": "2026-12-26"
  }
 }
