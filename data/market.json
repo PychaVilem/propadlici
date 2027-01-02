@@ -1,7 +1,513 @@
 {
- "updated": "2026-12-26T01:49+00:00",
- "week": "2026-12-25",
+ "updated": "2027-01-02T02:25+00:00",
+ "week": "2027-01-01",
  "indices": [
+  {
+   "ticker": "^GSPC",
+   "name": "S&P 500",
+   "change_pct": -2.22,
+   "close": 7265.61
+  },
+  {
+   "ticker": "^NDX",
+   "name": "Nasdaq 100",
+   "change_pct": -2.64,
+   "close": 27264.36
+  },
+  {
+   "ticker": "^STOXX",
+   "name": "STOXX Europe 600",
+   "change_pct": 0.85,
+   "close": 662.68
+  },
+  {
+   "ticker": "^GDAXI",
+   "name": "DAX",
+   "change_pct": 1.06,
+   "close": 26585.06
+  },
+  {
+   "ticker": "FPXAA.PR",
+   "name": "PX (Praha)",
+   "change_pct": 0.72,
+   "close": 2628.22
+  }
+ ],
+ "sectors": [
+  {
+   "ticker": "XLK",
+   "name": "Technologie",
+   "change_pct": -2.73
+  },
+  {
+   "ticker": "XLF",
+   "name": "Finance",
+   "change_pct": -2.14
+  },
+  {
+   "ticker": "XLE",
+   "name": "Energie",
+   "change_pct": 1.06
+  },
+  {
+   "ticker": "XLV",
+   "name": "Zdravotnictví",
+   "change_pct": -1.0
+  },
+  {
+   "ticker": "XLI",
+   "name": "Průmysl",
+   "change_pct": -2.52
+  },
+  {
+   "ticker": "XLY",
+   "name": "Zbytná spotřeba",
+   "change_pct": -1.83
+  },
+  {
+   "ticker": "XLP",
+   "name": "Základní spotřeba",
+   "change_pct": -1.27
+  },
+  {
+   "ticker": "XLU",
+   "name": "Utility",
+   "change_pct": -2.45
+  },
+  {
+   "ticker": "XLB",
+   "name": "Materiály",
+   "change_pct": -1.63
+  },
+  {
+   "ticker": "XLRE",
+   "name": "Nemovitosti",
+   "change_pct": -3.25
+  },
+  {
+   "ticker": "XLC",
+   "name": "Komunikace",
+   "change_pct": -3.48
+  }
+ ],
+ "summary": "AI shrnutí týdne selhalo.",
+ "summary_week": "2027-01-01",
+ "heatmap": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Technology",
+   "mc_bn": 4902.1,
+   "chg": -2.41
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc.",
+   "sector": "Technology",
+   "mc_bn": 3457.7,
+   "chg": -3.98
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corporation",
+   "sector": "Technology",
+   "mc_bn": 3396.1,
+   "chg": -2.0
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "Technology",
+   "mc_bn": 3256.2,
+   "chg": -4.92
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 2919.8,
+   "chg": -1.53
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "sector": "Technology",
+   "mc_bn": 1846.7,
+   "chg": -2.89
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms, Inc.",
+   "sector": "Technology",
+   "mc_bn": 1797.4,
+   "chg": -4.58
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Industrials",
+   "mc_bn": 1541.5,
+   "chg": -0.9
+  },
+  {
+   "ticker": "BRK-B",
+   "name": "Berkshire Hathaway Inc.",
+   "sector": "Financial Services",
+   "mc_bn": 1247.1,
+   "chg": -0.14
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly and Company",
+   "sector": "Healthcare",
+   "mc_bn": 1181.8,
+   "chg": -1.71
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart Inc.",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 977.5,
+   "chg": -1.2
+  },
+  {
+   "ticker": "JPM",
+   "name": "JP Morgan Chase & Co.",
+   "sector": "Financial Services",
+   "mc_bn": 810.7,
+   "chg": -1.99
+  },
+  {
+   "ticker": "V",
+   "name": "Visa Inc.",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 810.2,
+   "chg": -2.94
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "sector": "Technology",
+   "mc_bn": 771.9,
+   "chg": -3.06
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil Holdings Corporation",
+   "sector": "Energy",
+   "mc_bn": 667.9,
+   "chg": 2.23
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Healthcare",
+   "mc_bn": 618.9,
+   "chg": -0.26
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard Incorporated",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 578.1,
+   "chg": -3.19
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "sector": "Communication Services",
+   "mc_bn": 529.5,
+   "chg": 0.81
+  },
+  {
+   "ticker": "ASML.AS",
+   "name": "ASML Holding N.V.",
+   "sector": "Technology",
+   "mc_bn": 527.0,
+   "chg": 1.45
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie Inc.",
+   "sector": "Healthcare",
+   "mc_bn": 514.0,
+   "chg": -0.63
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco Wholesale Corporation",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 465.9,
+   "chg": -0.04
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron Corporation",
+   "sector": "Energy",
+   "mc_bn": 421.2,
+   "chg": 2.93
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola Company (The)",
+   "sector": "Consumer Defensive",
+   "mc_bn": 401.1,
+   "chg": -0.88
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble Company (The)",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 400.1,
+   "chg": -2.19
+  },
+  {
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "sector": "Technology",
+   "mc_bn": 352.3,
+   "chg": -5.32
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Technology",
+   "mc_bn": 346.2,
+   "chg": -7.5
+  },
+  {
+   "ticker": "MRK",
+   "name": "Merck & Company, Inc. (new)",
+   "sector": "Healthcare",
+   "mc_bn": 338.7,
+   "chg": -1.06
+  },
+  {
+   "ticker": "BAC",
+   "name": "Bank of America Corporation",
+   "sector": "Financial Services",
+   "mc_bn": 320.8,
+   "chg": -2.02
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot, Inc. (The)",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 319.2,
+   "chg": -3.77
+  },
+  {
+   "ticker": "UNH",
+   "name": "UnitedHealth Group Incorporated (DE)",
+   "sector": "Healthcare",
+   "mc_bn": 313.7,
+   "chg": -0.07
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel Corporation",
+   "sector": "Technology",
+   "mc_bn": 295.1,
+   "chg": -2.72
+  },
+  {
+   "ticker": "NOVN.SW",
+   "name": "Novartis AG",
+   "sector": "Healthcare",
+   "mc_bn": 284.6,
+   "chg": 0.12
+  },
+  {
+   "ticker": "SHEL.L",
+   "name": "Shell plc",
+   "sector": "Energy",
+   "mc_bn": 280.7,
+   "chg": 2.29
+  },
+  {
+   "ticker": "AZN.L",
+   "name": "AstraZeneca PLC",
+   "sector": "Healthcare",
+   "mc_bn": 273.3,
+   "chg": -0.3
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific Inc",
+   "sector": "Industrials",
+   "mc_bn": 266.9,
+   "chg": -1.09
+  },
+  {
+   "ticker": "IBM",
+   "name": "International Business Machines Corporation",
+   "sector": "Technology",
+   "mc_bn": 263.9,
+   "chg": -1.87
+  },
+  {
+   "ticker": "HSBA.L",
+   "name": "HSBC Holdings plc",
+   "sector": "Financial Services",
+   "mc_bn": 263.7,
+   "chg": -1.22
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar, Inc.",
+   "sector": "Industrials",
+   "mc_bn": 259.8,
+   "chg": -3.57
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "sector": "Technology",
+   "mc_bn": 259.2,
+   "chg": -3.43
+  },
+  {
+   "ticker": "NESN.SW",
+   "name": "Nestlé S.A.",
+   "sector": "Consumer Defensive",
+   "mc_bn": 257.5,
+   "chg": 0.17
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix, Inc.",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 256.0,
+   "chg": -4.96
+  },
+  {
+   "ticker": "OR.PA",
+   "name": "L'Oréal S.A.",
+   "sector": "Consumer Defensive",
+   "mc_bn": 255.7,
+   "chg": -0.77
+  },
+  {
+   "ticker": "SAP.DE",
+   "name": "SAP SE",
+   "sector": "Technology",
+   "mc_bn": 239.1,
+   "chg": 3.05
+  },
+  {
+   "ticker": "SIE.DE",
+   "name": "Siemens Aktiengesellschaft",
+   "sector": "Industrials",
+   "mc_bn": 215.9,
+   "chg": 1.18
+  },
+  {
+   "ticker": "MCD",
+   "name": "McDonald's Corporation",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 203.7,
+   "chg": 0.53
+  },
+  {
+   "ticker": "ALV.DE",
+   "name": "Allianz SE",
+   "sector": "Financial Services",
+   "mc_bn": 192.8,
+   "chg": 0.79
+  },
+  {
+   "ticker": "MC.PA",
+   "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+   "sector": "Consumer Cyclical",
+   "mc_bn": 191.0,
+   "chg": -1.54
+  },
+  {
+   "ticker": "PEP",
+   "name": "PepsiCo, Inc.",
+   "sector": "Consumer Defensive",
+   "mc_bn": 189.8,
+   "chg": -1.88
+  },
+  {
+   "ticker": "TTE.PA",
+   "name": "TotalEnergies SE",
+   "sector": "Energy",
+   "mc_bn": 186.8,
+   "chg": 1.98
+  },
+  {
+   "ticker": "NOVO-B.CO",
+   "name": "Novo Nordisk A/S",
+   "sector": "Healthcare",
+   "mc_bn": 176.9,
+   "chg": 3.38
+  },
+  {
+   "ticker": "AIR.PA",
+   "name": "Airbus SE",
+   "sector": "Industrials",
+   "mc_bn": 175.2,
+   "chg": -0.36
+  },
+  {
+   "ticker": "QCOM",
+   "name": "QUALCOMM Incorporated",
+   "sector": "Technology",
+   "mc_bn": 169.4,
+   "chg": -3.99
+  },
+  {
+   "ticker": "DTE.DE",
+   "name": "Deutsche Telekom AG",
+   "sector": "Communication Services",
+   "mc_bn": 148.9,
+   "chg": 0.69
+  },
+  {
+   "ticker": "SU.PA",
+   "name": "Schneider Electric S.E.",
+   "sector": "Industrials",
+   "mc_bn": 148.1,
+   "chg": 0.81
+  },
+  {
+   "ticker": "ULVR.L",
+   "name": "Unilever PLC",
+   "sector": "Consumer Defensive",
+   "mc_bn": 138.8,
+   "chg": -0.72
+  },
+  {
+   "ticker": "SAN.PA",
+   "name": "Sanofi",
+   "sector": "Healthcare",
+   "mc_bn": 128.2,
+   "chg": -0.02
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce, Inc.",
+   "sector": "Technology",
+   "mc_bn": 125.5,
+   "chg": -2.64
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Technology",
+   "mc_bn": 78.7,
+   "chg": -3.39
+  },
+  {
+   "ticker": "CEZ.PR",
+   "name": "CEZ, a. s.",
+   "sector": "Utilities",
+   "mc_bn": 29.7,
+   "chg": 0.39
+  }
+ ],
+ "prev_indices": [
   {
    "ticker": "^GSPC",
    "name": "S&P 500",
@@ -31,512 +537,6 @@
    "name": "PX (Praha)",
    "change_pct": 1.78,
    "close": 2609.31
-  }
- ],
- "sectors": [
-  {
-   "ticker": "XLK",
-   "name": "Technologie",
-   "change_pct": -0.42
-  },
-  {
-   "ticker": "XLF",
-   "name": "Finance",
-   "change_pct": 2.17
-  },
-  {
-   "ticker": "XLE",
-   "name": "Energie",
-   "change_pct": 3.38
-  },
-  {
-   "ticker": "XLV",
-   "name": "Zdravotnictví",
-   "change_pct": 1.93
-  },
-  {
-   "ticker": "XLI",
-   "name": "Průmysl",
-   "change_pct": 2.22
-  },
-  {
-   "ticker": "XLY",
-   "name": "Zbytná spotřeba",
-   "change_pct": 1.14
-  },
-  {
-   "ticker": "XLP",
-   "name": "Základní spotřeba",
-   "change_pct": -0.15
-  },
-  {
-   "ticker": "XLU",
-   "name": "Utility",
-   "change_pct": 1.68
-  },
-  {
-   "ticker": "XLB",
-   "name": "Materiály",
-   "change_pct": 1.57
-  },
-  {
-   "ticker": "XLRE",
-   "name": "Nemovitosti",
-   "change_pct": 1.96
-  },
-  {
-   "ticker": "XLC",
-   "name": "Komunikace",
-   "change_pct": 3.54
-  }
- ],
- "summary": "AI shrnutí týdne selhalo.",
- "summary_week": "2026-12-25",
- "heatmap": [
-  {
-   "ticker": "AAPL",
-   "name": "Apple Inc.",
-   "sector": "Technology",
-   "mc_bn": 5023.3,
-   "chg": 2.34
-  },
-  {
-   "ticker": "GOOGL",
-   "name": "Alphabet Inc.",
-   "sector": "Technology",
-   "mc_bn": 3601.0,
-   "chg": 3.69
-  },
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft Corporation",
-   "sector": "Technology",
-   "mc_bn": 3465.3,
-   "chg": 3.2
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVIDIA Corporation",
-   "sector": "Technology",
-   "mc_bn": 3424.8,
-   "chg": 0.43
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon.com, Inc.",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 2965.1,
-   "chg": 3.72
-  },
-  {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc.",
-   "sector": "Technology",
-   "mc_bn": 1901.7,
-   "chg": 1.87
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms, Inc.",
-   "sector": "Technology",
-   "mc_bn": 1883.7,
-   "chg": 3.43
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla, Inc.",
-   "sector": "Industrials",
-   "mc_bn": 1555.5,
-   "chg": 0.05
-  },
-  {
-   "ticker": "BRK-B",
-   "name": "Berkshire Hathaway Inc.",
-   "sector": "Financial Services",
-   "mc_bn": 1248.9,
-   "chg": 2.03
-  },
-  {
-   "ticker": "LLY",
-   "name": "Eli Lilly and Company",
-   "sector": "Healthcare",
-   "mc_bn": 1202.3,
-   "chg": 2.65
-  },
-  {
-   "ticker": "WMT",
-   "name": "Walmart Inc.",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 989.4,
-   "chg": 2.41
-  },
-  {
-   "ticker": "V",
-   "name": "Visa Inc.",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 834.8,
-   "chg": 4.48
-  },
-  {
-   "ticker": "JPM",
-   "name": "JP Morgan Chase & Co.",
-   "sector": "Financial Services",
-   "mc_bn": 827.2,
-   "chg": 2.39
-  },
-  {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices, Inc.",
-   "sector": "Technology",
-   "mc_bn": 796.3,
-   "chg": -6.19
-  },
-  {
-   "ticker": "XOM",
-   "name": "ExxonMobil Holdings Corporation",
-   "sector": "Energy",
-   "mc_bn": 653.3,
-   "chg": 3.79
-  },
-  {
-   "ticker": "JNJ",
-   "name": "Johnson & Johnson",
-   "sector": "Healthcare",
-   "mc_bn": 620.5,
-   "chg": 1.44
-  },
-  {
-   "ticker": "MA",
-   "name": "Mastercard Incorporated",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 597.2,
-   "chg": 4.69
-  },
-  {
-   "ticker": "CSCO",
-   "name": "Cisco Systems, Inc.",
-   "sector": "Communication Services",
-   "mc_bn": 525.3,
-   "chg": 1.73
-  },
-  {
-   "ticker": "ASML.AS",
-   "name": "ASML Holding N.V.",
-   "sector": "Technology",
-   "mc_bn": 523.2,
-   "chg": -3.84
-  },
-  {
-   "ticker": "ABBV",
-   "name": "AbbVie Inc.",
-   "sector": "Healthcare",
-   "mc_bn": 517.2,
-   "chg": 2.61
-  },
-  {
-   "ticker": "COST",
-   "name": "Costco Wholesale Corporation",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 466.1,
-   "chg": 1.04
-  },
-  {
-   "ticker": "CVX",
-   "name": "Chevron Corporation",
-   "sector": "Energy",
-   "mc_bn": 409.2,
-   "chg": 4.57
-  },
-  {
-   "ticker": "PG",
-   "name": "Procter & Gamble Company (The)",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 409.1,
-   "chg": 1.27
-  },
-  {
-   "ticker": "KO",
-   "name": "Coca-Cola Company (The)",
-   "sector": "Consumer Defensive",
-   "mc_bn": 404.7,
-   "chg": 0.74
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle Corporation",
-   "sector": "Technology",
-   "mc_bn": 374.2,
-   "chg": -0.35
-  },
-  {
-   "ticker": "GE",
-   "name": "GE Aerospace",
-   "sector": "Technology",
-   "mc_bn": 372.1,
-   "chg": 6.09
-  },
-  {
-   "ticker": "MRK",
-   "name": "Merck & Company, Inc. (new)",
-   "sector": "Healthcare",
-   "mc_bn": 342.3,
-   "chg": 2.09
-  },
-  {
-   "ticker": "HD",
-   "name": "Home Depot, Inc. (The)",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 331.7,
-   "chg": 0.06
-  },
-  {
-   "ticker": "BAC",
-   "name": "Bank of America Corporation",
-   "sector": "Financial Services",
-   "mc_bn": 327.4,
-   "chg": 1.91
-  },
-  {
-   "ticker": "UNH",
-   "name": "UnitedHealth Group Incorporated (DE)",
-   "sector": "Healthcare",
-   "mc_bn": 313.9,
-   "chg": 0.88
-  },
-  {
-   "ticker": "INTC",
-   "name": "Intel Corporation",
-   "sector": "Technology",
-   "mc_bn": 303.3,
-   "chg": -2.94
-  },
-  {
-   "ticker": "NOVN.SW",
-   "name": "Novartis AG",
-   "sector": "Healthcare",
-   "mc_bn": 285.4,
-   "chg": 0.55
-  },
-  {
-   "ticker": "SHEL.L",
-   "name": "Shell plc",
-   "sector": "Energy",
-   "mc_bn": 275.5,
-   "chg": 4.67
-  },
-  {
-   "ticker": "AZN.L",
-   "name": "AstraZeneca PLC",
-   "sector": "Healthcare",
-   "mc_bn": 275.2,
-   "chg": 1.93
-  },
-  {
-   "ticker": "TMO",
-   "name": "Thermo Fisher Scientific Inc",
-   "sector": "Industrials",
-   "mc_bn": 269.8,
-   "chg": 2.23
-  },
-  {
-   "ticker": "CAT",
-   "name": "Caterpillar, Inc.",
-   "sector": "Industrials",
-   "mc_bn": 269.4,
-   "chg": 3.09
-  },
-  {
-   "ticker": "NFLX",
-   "name": "Netflix, Inc.",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 269.3,
-   "chg": 6.6
-  },
-  {
-   "ticker": "IBM",
-   "name": "International Business Machines Corporation",
-   "sector": "Technology",
-   "mc_bn": 268.9,
-   "chg": 2.87
-  },
-  {
-   "ticker": "TXN",
-   "name": "Texas Instruments Incorporated",
-   "sector": "Technology",
-   "mc_bn": 268.4,
-   "chg": -2.07
-  },
-  {
-   "ticker": "HSBA.L",
-   "name": "HSBC Holdings plc",
-   "sector": "Financial Services",
-   "mc_bn": 268.1,
-   "chg": 3.24
-  },
-  {
-   "ticker": "OR.PA",
-   "name": "L'Oréal S.A.",
-   "sector": "Consumer Defensive",
-   "mc_bn": 259.6,
-   "chg": 0.96
-  },
-  {
-   "ticker": "NESN.SW",
-   "name": "Nestlé S.A.",
-   "sector": "Consumer Defensive",
-   "mc_bn": 258.1,
-   "chg": 2.02
-  },
-  {
-   "ticker": "SAP.DE",
-   "name": "SAP SE",
-   "sector": "Technology",
-   "mc_bn": 233.7,
-   "chg": 1.35
-  },
-  {
-   "ticker": "SIE.DE",
-   "name": "Siemens Aktiengesellschaft",
-   "sector": "Industrials",
-   "mc_bn": 215.0,
-   "chg": 3.05
-  },
-  {
-   "ticker": "MCD",
-   "name": "McDonald's Corporation",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 202.6,
-   "chg": 1.57
-  },
-  {
-   "ticker": "MC.PA",
-   "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
-   "sector": "Consumer Cyclical",
-   "mc_bn": 195.5,
-   "chg": 1.4
-  },
-  {
-   "ticker": "PEP",
-   "name": "PepsiCo, Inc.",
-   "sector": "Consumer Defensive",
-   "mc_bn": 193.4,
-   "chg": 1.84
-  },
-  {
-   "ticker": "ALV.DE",
-   "name": "Allianz SE",
-   "sector": "Financial Services",
-   "mc_bn": 192.7,
-   "chg": 4.21
-  },
-  {
-   "ticker": "TTE.PA",
-   "name": "TotalEnergies SE",
-   "sector": "Energy",
-   "mc_bn": 184.5,
-   "chg": 3.03
-  },
-  {
-   "ticker": "AIR.PA",
-   "name": "Airbus SE",
-   "sector": "Industrials",
-   "mc_bn": 177.1,
-   "chg": 5.37
-  },
-  {
-   "ticker": "QCOM",
-   "name": "QUALCOMM Incorporated",
-   "sector": "Technology",
-   "mc_bn": 176.4,
-   "chg": -2.36
-  },
-  {
-   "ticker": "NOVO-B.CO",
-   "name": "Novo Nordisk A/S",
-   "sector": "Healthcare",
-   "mc_bn": 172.4,
-   "chg": 0.37
-  },
-  {
-   "ticker": "DTE.DE",
-   "name": "Deutsche Telekom AG",
-   "sector": "Communication Services",
-   "mc_bn": 148.9,
-   "chg": 4.36
-  },
-  {
-   "ticker": "SU.PA",
-   "name": "Schneider Electric S.E.",
-   "sector": "Industrials",
-   "mc_bn": 147.9,
-   "chg": 2.19
-  },
-  {
-   "ticker": "ULVR.L",
-   "name": "Unilever PLC",
-   "sector": "Consumer Defensive",
-   "mc_bn": 140.4,
-   "chg": 2.0
-  },
-  {
-   "ticker": "SAN.PA",
-   "name": "Sanofi",
-   "sector": "Healthcare",
-   "mc_bn": 129.2,
-   "chg": 4.0
-  },
-  {
-   "ticker": "CRM",
-   "name": "Salesforce, Inc.",
-   "sector": "Technology",
-   "mc_bn": 128.9,
-   "chg": -0.63
-  },
-  {
-   "ticker": "ADBE",
-   "name": "Adobe Inc.",
-   "sector": "Technology",
-   "mc_bn": 81.5,
-   "chg": 2.05
-  },
-  {
-   "ticker": "CEZ.PR",
-   "name": "CEZ, a. s.",
-   "sector": "Utilities",
-   "mc_bn": 29.9,
-   "chg": -2.08
-  }
- ],
- "prev_indices": [
-  {
-   "ticker": "^GSPC",
-   "name": "S&P 500",
-   "change_pct": 3.33,
-   "close": 7301.33
-  },
-  {
-   "ticker": "^NDX",
-   "name": "Nasdaq 100",
-   "change_pct": 5.75,
-   "close": 27826.76
-  },
-  {
-   "ticker": "^STOXX",
-   "name": "STOXX Europe 600",
-   "change_pct": -1.11,
-   "close": 636.55
-  },
-  {
-   "ticker": "^GDAXI",
-   "name": "DAX",
-   "change_pct": -0.55,
-   "close": 25175.51
-  },
-  {
-   "ticker": "FPXAA.PR",
-   "name": "PX (Praha)",
-   "change_pct": 1.59,
-   "close": 2563.68
   }
  ]
 }

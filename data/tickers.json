@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "fields": [
   "ticker",
   "name",
@@ -1784,6 +1784,12 @@
    "Kodaň"
   ],
   [
+   "AMBX",
+   "Ambros Therapeutics, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "AMC",
    "AMC Entertainment Holdings, Inc.",
    "USD",
@@ -3444,6 +3450,12 @@
    "AXIL Brands, Inc.",
    "USD",
    "NYSE American"
+  ],
+  [
+   "AXMVV",
+   "Axiom Solutions International, Inc.",
+   "USD",
+   "NASDAQ"
   ],
   [
    "AXNX",
@@ -7850,12 +7862,6 @@
    "NYSE"
   ],
   [
-   "CPAC",
-   "Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares)",
-   "USD",
-   "NYSE"
-  ],
-  [
    "CPAY",
    "Corpay, Inc.",
    "USD",
@@ -10328,6 +10334,12 @@
    "NYSE"
   ],
   [
+   "EIGQ",
+   "EigenQ Holdings, Inc.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "EIKN",
    "Eikon Therapeutics, Inc.",
    "USD",
@@ -11618,12 +11630,6 @@
    "NASDAQ"
   ],
   [
-   "FBLG",
-   "FibroBiologics, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "FBLL",
    "Football Manager SPAC Inc.",
    "USD",
@@ -12123,6 +12129,12 @@
   ],
   [
    "FLEX",
+   "Flex Ltd.",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "FLEXV",
    "Flex Ltd.",
    "USD",
    "NASDAQ"
@@ -13688,6 +13700,12 @@
    "NASDAQ"
   ],
   [
+   "GLTK",
+   "GlobalTech Corporation",
+   "USD",
+   "NASDAQ"
+  ],
+  [
    "GLU",
    "Gabelli Global Utility Common Shares of Beneficial Ownership",
    "USD",
@@ -15158,12 +15176,6 @@
    "NASDAQ"
   ],
   [
-   "HOWL",
-   "Werewolf Therapeutics, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "HP",
    "Helmerich & Payne, Inc.",
    "USD",
@@ -15350,12 +15362,6 @@
    "NYSE"
   ],
   [
-   "HTCO",
-   "High-Trend International Group",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "HTCR",
    "Heartcore Enterprises, Inc.",
    "USD",
@@ -15382,6 +15388,12 @@
   [
    "HTHT",
    "H World Group Limited",
+   "USD",
+   "NASDAQ"
+  ],
+  [
+   "HTI",
+   "High-Trend International Group",
    "USD",
    "NASDAQ"
   ],
@@ -18593,7 +18605,7 @@
    "LGCY",
    "Legacy Education Inc.",
    "USD",
-   "NYSE American"
+   "NASDAQ"
   ],
   [
    "LGEN.L",
@@ -19002,12 +19014,6 @@
    "LOBO TECHNOLOGIES LTD.",
    "USD",
    "NASDAQ"
-  ],
-  [
-   "LOCL",
-   "Local Bounti Corporation",
-   "USD",
-   "NYSE"
   ],
   [
    "LOCO",
@@ -21192,6 +21198,12 @@
    "MTU Aero Engines AG",
    "EUR",
    "Xetra"
+  ],
+  [
+   "MTXL",
+   "Eos SENOLYTIX, Inc.",
+   "USD",
+   "NASDAQ"
   ],
   [
    "MTZ",
@@ -25652,12 +25664,6 @@
    "NYSE"
   ],
   [
-   "PULM",
-   "Pulmatrix, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "PUM.DE",
    "PUMA SE",
    "EUR",
@@ -28755,7 +28761,7 @@
   ],
   [
    "SLGL",
-   "Sol-Gel Technologies Ltd.",
+   "Sol-Gel Therapeutics Ltd.",
    "USD",
    "NASDAQ"
   ],
@@ -28978,12 +28984,6 @@
   [
    "SMTC",
    "Semtech Corporation",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "SMTI",
-   "Sanara MedTech Inc.",
    "USD",
    "NASDAQ"
   ],
@@ -32516,12 +32516,6 @@
    "NASDAQ"
   ],
   [
-   "UPLD",
-   "Upland Software, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
    "UPM.HE",
    "UPM-Kymmene Oyj",
    "EUR",
@@ -33454,12 +33448,6 @@
   [
    "VRM",
    "Vroom, Inc.",
-   "USD",
-   "NASDAQ"
-  ],
-  [
-   "VRNS",
-   "Varonis Systems, Inc.",
    "USD",
    "NASDAQ"
   ],

@@ -3665,7 +3665,12 @@
   "shares_tried": "2026-11-30",
   "shares": 356831142,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2027-01-02",
+  "name": "SES AI Corporation",
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts",
+  "exchange": "NYSE"
  },
  "JANX": {
   "shares_tried": "2026-11-30",
@@ -13880,7 +13885,12 @@
   "shares_tried": "2026-11-30",
   "shares": 366775669,
   "currency": "USD",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2027-01-02",
+  "name": "Trekor Metals Limited",
+  "sector": "Basic Materials",
+  "industry": "Copper",
+  "exchange": "NYSE American"
  },
  "HAIN": {
   "shares_tried": "2026-11-30",
@@ -15688,7 +15698,12 @@
   "shares_tried": "2026-11-30",
   "shares": 222622889,
   "currency": "NOK",
-  "fetched": "2026-11-30"
+  "fetched": "2026-11-30",
+  "profile_tried": "2027-01-02",
+  "name": "Frontline plc",
+  "sector": "Energy",
+  "industry": "Oil & Gas Midstream",
+  "exchange": "Oslo"
  },
  "TNK": {
   "shares_tried": "2026-11-30",
@@ -27885,5 +27900,114 @@
   "shares": 7800000,
   "currency": "USD",
   "fetched": "2026-12-26"
+ },
+ "NTZ": {
+  "shares_tried": "2027-01-02",
+  "shares": 11014609,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "ENGY": {
+  "shares_tried": "2027-01-02",
+  "shares": 1012498,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "BGIN": {
+  "shares_tried": "2027-01-02",
+  "shares": 113135941,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "ASPE": {
+  "shares_tried": "2027-01-02",
+  "shares": 29585322,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "KARD": {
+  "shares_tried": "2027-01-02",
+  "shares": 93597398,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "ETRA": {
+  "shares_tried": "2027-01-02",
+  "shares": 62866792,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "ADRX": {
+  "shares_tried": "2027-01-02",
+  "shares": 111193446,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "GIXI": {
+  "shares_tried": "2027-01-02",
+  "shares": 2492351,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "WTF": {
+  "shares_tried": "2027-01-02",
+  "shares": 48237472,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "COPR": {
+  "shares_tried": "2027-01-02",
+  "shares": 18778604,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "AOMC": {
+  "shares_tried": "2027-01-02",
+  "shares": 32144428,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "RBRK": {
+  "shares_tried": "2027-01-02",
+  "shares": 209173762,
+  "currency": "USD",
+  "fetched": "2027-01-02",
+  "profile_tried": "2027-01-02",
+  "name": "Rubrik, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NYSE"
+ },
+ "AVPT": {
+  "shares_tried": "2027-01-02",
+  "shares": 210076688,
+  "currency": "USD",
+  "fetched": "2027-01-02",
+  "profile_tried": "2027-01-02",
+  "name": "AvePoint, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "exchange": "NasdaqGS"
+ },
+ "TONT": {
+  "shares_tried": "2027-01-02",
+  "shares": 11288494,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "GVAI": {
+  "shares_tried": "2027-01-02",
+  "shares": 22235749,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "NRP": {
+  "shares_tried": "2027-01-02",
+  "shares": 13250412,
+  "currency": "USD",
+  "fetched": "2027-01-02"
+ },
+ "EIGQ": {
+  "shares_tried": "2027-01-02"
  }
 }
